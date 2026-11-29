@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-11-29T17:46:25.392078Z",
-  "checked_at": "2026-11-29T17:46:25.392078Z",
+  "as_of": "2026-11-29T21:38:41.151755Z",
+  "checked_at": "2026-11-29T21:38:41.151755Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -229,7 +229,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_ATL_MIN"
+      ]
     },
     {
       "team": "Baltimore Ravens",
@@ -343,7 +345,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_BAL_HOU"
+      ]
     },
     {
       "team": "Buffalo Bills",
@@ -799,7 +803,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_NO_CIN"
+      ]
     },
     {
       "team": "Cleveland Browns",
@@ -1483,7 +1489,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_BAL_HOU"
+      ]
     },
     {
       "team": "Indianapolis Colts",
@@ -1597,7 +1605,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_NYG_IND"
+      ]
     },
     {
       "team": "Jacksonville Jaguars",
@@ -1711,7 +1721,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_TEN_JAX"
+      ]
     },
     {
       "team": "Kansas City Chiefs",
@@ -2281,7 +2293,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_NYJ_MIA"
+      ]
     },
     {
       "team": "Minnesota Vikings",
@@ -2395,7 +2409,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_ATL_MIN"
+      ]
     },
     {
       "team": "New England Patriots",
@@ -2623,7 +2639,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_NO_CIN"
+      ]
     },
     {
       "team": "New York Giants",
@@ -2737,7 +2755,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_NYG_IND"
+      ]
     },
     {
       "team": "New York Jets",
@@ -2851,7 +2871,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_NYJ_MIA"
+      ]
     },
     {
       "team": "Philadelphia Eagles",
@@ -3535,7 +3557,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_12_TEN_JAX"
+      ]
     },
     {
       "team": "Washington Commanders",
@@ -3822,7 +3846,14 @@
     "2026_12_KC_BUF",
     "2026_12_PHI_DAL"
   ],
-  "missing_game_ids": [],
+  "missing_game_ids": [
+    "2026_12_ATL_MIN",
+    "2026_12_BAL_HOU",
+    "2026_12_NO_CIN",
+    "2026_12_NYG_IND",
+    "2026_12_NYJ_MIA",
+    "2026_12_TEN_JAX"
+  ],
   "metric_method": {
     "version": "nflverse-pbp-1",
     "season_type": "REG",
@@ -3834,44 +3865,8 @@
     "return_coverage": "Team-perspective EPA per punt/kickoff opportunity; provisional combined return/coverage metric",
     "opponent_adjusted": false
   },
-  "coverage_note": "Current-season nflverse play data for 168 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
+  "coverage_note": "Current-season nflverse play data for 168 completed games; 6 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
-    "6a05021bdb6bab24b9bb381ffff10f0c": {
-      "neutral_site": false,
-      "rest_days_difference": -7.0
-    },
-    "60d0c074801985c1062795362a24200e": {
-      "neutral_site": false,
-      "rest_days_difference": 3.0
-    },
-    "f7d3ae7a8fe2438cef7d7d7bc67e31db": {
-      "neutral_site": false,
-      "rest_days_difference": -1.0
-    },
-    "e9da808e36e1b7475698a57465ad4519": {
-      "neutral_site": false,
-      "rest_days_difference": 3.0
-    },
-    "81a8fee5b649a3ad5ad59e9528f2f376": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
-    },
-    "5ea0e3ea5944b0ad5169f21c0787b331": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
-    },
-    "c64ceba13ede564e8658693e3171e7f9": {
-      "neutral_site": false,
-      "rest_days_difference": -7.0
-    },
-    "69a1dbe9de3d3212c3a7a55be5d204ab": {
-      "neutral_site": false,
-      "rest_days_difference": 1.0
-    },
-    "d68dced0b26726890b9c79bd19a5ffe5": {
-      "neutral_site": false,
-      "rest_days_difference": -7.0
-    },
     "eaa993c3d62d6b5aeb6142cdd7862fd5": {
       "neutral_site": false,
       "rest_days_difference": 7.0
@@ -3884,35 +3879,35 @@
       "neutral_site": false,
       "rest_days_difference": 1.0
     },
-    "c94419ba8fb818fc36a5b21b526aab75": {
+    "nflverse-2026_13_DET_ATL": {
       "neutral_site": false,
       "rest_days_difference": -3.0
     },
-    "0236f9aa68d65ea03bd1ca025b749c20": {
+    "nflverse-2026_13_JAX_CHI": {
       "neutral_site": false,
       "rest_days_difference": 3.0
     },
-    "b447fab53534af892f98a74eae26c1c6": {
+    "nflverse-2026_13_CIN_CLE": {
       "neutral_site": false,
       "rest_days_difference": 0.0
     },
-    "1ccb61b811b7aae4270df22a67e6459f": {
+    "nflverse-2026_13_GB_NO": {
       "neutral_site": false,
       "rest_days_difference": -4.0
-    },
-    "f8a92363386bd337975650879086cca6": {
-      "neutral_site": false,
-      "rest_days_difference": -1.0
-    },
-    "ae3429e95ee704c7fd001cade20072d0": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
     },
     "nflverse-2026_13_SF_NYG": {
       "neutral_site": false,
       "rest_days_difference": 0.0
     },
-    "f4897f48a5351881280f7598bd826408": {
+    "nflverse-2026_13_LAC_TB": {
+      "neutral_site": false,
+      "rest_days_difference": -1.0
+    },
+    "nflverse-2026_13_WAS_TEN": {
+      "neutral_site": false,
+      "rest_days_difference": 0.0
+    },
+    "nflverse-2026_13_PHI_ARI": {
       "neutral_site": false,
       "rest_days_difference": -3.0
     },
@@ -3920,13 +3915,13 @@
       "neutral_site": false,
       "rest_days_difference": 2.0
     },
-    "4116dbff75ab7957b69c2152f204b74d": {
-      "neutral_site": false,
-      "rest_days_difference": -3.0
-    },
-    "c186c605febd6370b292469c9151cfb3": {
+    "nflverse-2026_13_CAR_MIN": {
       "neutral_site": false,
       "rest_days_difference": 1.0
+    },
+    "nflverse-2026_13_BUF_NE": {
+      "neutral_site": false,
+      "rest_days_difference": -3.0
     },
     "nflverse-2026_13_HOU_PIT": {
       "neutral_site": false,
@@ -3934,60 +3929,6 @@
     }
   },
   "findings": [
-    {
-      "game_id": "6a05021bdb6bab24b9bb381ffff10f0c",
-      "title": "Current-season scores: Atlanta Falcons 10 games, 20.1 points for and 25.8 allowed per game; Minnesota Vikings 10 games, 18.6 points for and 16.1 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "60d0c074801985c1062795362a24200e",
-      "title": "Current-season scores: Baltimore Ravens 11 games, 22.0 points for and 26.7 allowed per game; Houston Texans 10 games, 25.9 points for and 22.2 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
-      "title": "Current-season scores: New Orleans Saints 10 games, 21.5 points for and 25.7 allowed per game; Cincinnati Bengals 10 games, 29.8 points for and 21.5 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "e9da808e36e1b7475698a57465ad4519",
-      "title": "Current-season scores: New York Giants 10 games, 22.6 points for and 21.4 allowed per game; Indianapolis Colts 11 games, 19.2 points for and 27.0 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "81a8fee5b649a3ad5ad59e9528f2f376",
-      "title": "Current-season scores: Tennessee Titans 10 games, 19.7 points for and 29.0 allowed per game; Jacksonville Jaguars 10 games, 28.7 points for and 16.7 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "5ea0e3ea5944b0ad5169f21c0787b331",
-      "title": "Current-season scores: New York Jets 11 games, 20.1 points for and 25.3 allowed per game; Miami Dolphins 10 games, 15.7 points for and 25.0 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "c64ceba13ede564e8658693e3171e7f9",
-      "title": "Current-season scores: New England Patriots 10 games, 22.1 points for and 24.2 allowed per game; Los Angeles Chargers 10 games, 16.8 points for and 26.6 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "69a1dbe9de3d3212c3a7a55be5d204ab",
-      "title": "Current-season scores: Washington Commanders 10 games, 21.8 points for and 24.3 allowed per game; Arizona Cardinals 11 games, 17.4 points for and 29.4 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "d68dced0b26726890b9c79bd19a5ffe5",
-      "title": "Current-season scores: Seattle Seahawks 10 games, 22.3 points for and 17.5 allowed per game; San Francisco 49ers 10 games, 31.6 points for and 20.6 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
     {
       "game_id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
       "title": "Current-season scores: Las Vegas Raiders 11 games, 25.0 points for and 29.7 allowed per game; Cleveland Browns 10 games, 18.8 points for and 22.0 allowed per game",
@@ -4007,38 +3948,26 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "c94419ba8fb818fc36a5b21b526aab75",
+      "game_id": "nflverse-2026_13_DET_ATL",
       "title": "Current-season scores: Detroit Lions 11 games, 29.4 points for and 23.5 allowed per game; Atlanta Falcons 10 games, 20.1 points for and 25.8 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "0236f9aa68d65ea03bd1ca025b749c20",
+      "game_id": "nflverse-2026_13_JAX_CHI",
       "title": "Current-season scores: Jacksonville Jaguars 10 games, 28.7 points for and 16.7 allowed per game; Chicago Bears 11 games, 27.4 points for and 21.1 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "b447fab53534af892f98a74eae26c1c6",
+      "game_id": "nflverse-2026_13_CIN_CLE",
       "title": "Current-season scores: Cincinnati Bengals 10 games, 29.8 points for and 21.5 allowed per game; Cleveland Browns 10 games, 18.8 points for and 22.0 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "1ccb61b811b7aae4270df22a67e6459f",
+      "game_id": "nflverse-2026_13_GB_NO",
       "title": "Current-season scores: Green Bay Packers 11 games, 21.7 points for and 22.5 allowed per game; New Orleans Saints 10 games, 21.5 points for and 25.7 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "f8a92363386bd337975650879086cca6",
-      "title": "Current-season scores: Los Angeles Chargers 10 games, 16.8 points for and 26.6 allowed per game; Tampa Bay Buccaneers 10 games, 22.3 points for and 20.9 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "ae3429e95ee704c7fd001cade20072d0",
-      "title": "Current-season scores: Washington Commanders 10 games, 21.8 points for and 24.3 allowed per game; Tennessee Titans 10 games, 19.7 points for and 29.0 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
@@ -4049,7 +3978,19 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "f4897f48a5351881280f7598bd826408",
+      "game_id": "nflverse-2026_13_LAC_TB",
+      "title": "Current-season scores: Los Angeles Chargers 10 games, 16.8 points for and 26.6 allowed per game; Tampa Bay Buccaneers 10 games, 22.3 points for and 20.9 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "nflverse-2026_13_WAS_TEN",
+      "title": "Current-season scores: Washington Commanders 10 games, 21.8 points for and 24.3 allowed per game; Tennessee Titans 10 games, 19.7 points for and 29.0 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "nflverse-2026_13_PHI_ARI",
       "title": "Current-season scores: Philadelphia Eagles 11 games, 18.7 points for and 25.0 allowed per game; Arizona Cardinals 11 games, 17.4 points for and 29.4 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
@@ -4061,14 +4002,14 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "4116dbff75ab7957b69c2152f204b74d",
-      "title": "Current-season scores: Buffalo Bills 11 games, 29.6 points for and 19.8 allowed per game; New England Patriots 10 games, 22.1 points for and 24.2 allowed per game",
+      "game_id": "nflverse-2026_13_CAR_MIN",
+      "title": "Current-season scores: Carolina Panthers 10 games, 25.4 points for and 26.9 allowed per game; Minnesota Vikings 10 games, 18.6 points for and 16.1 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "c186c605febd6370b292469c9151cfb3",
-      "title": "Current-season scores: Carolina Panthers 10 games, 25.4 points for and 26.9 allowed per game; Minnesota Vikings 10 games, 18.6 points for and 16.1 allowed per game",
+      "game_id": "nflverse-2026_13_BUF_NE",
+      "title": "Current-season scores: Buffalo Bills 11 games, 29.6 points for and 19.8 allowed per game; New England Patriots 10 games, 22.1 points for and 24.2 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
