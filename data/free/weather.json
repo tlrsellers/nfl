@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-30T04:05:31Z",
+  "checked_at": "2026-11-30T08:12:51Z",
   "findings": [
     {
       "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-      "title": "Kickoff forecast near Raymond James Stadium: 66°F, wind 3 mph NNW, precipitation 9%",
+      "title": "Kickoff forecast near Raymond James Stadium: 67°F, wind 3 mph N, precipitation 10%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/TBW/69,99/forecast/hourly"
     },
@@ -14,10 +14,46 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
+      "game_id": "0236f9aa68d65ea03bd1ca025b749c20",
+      "title": "Kickoff forecast near Soldier Field: 46°F, wind 5 mph SE, precipitation 25%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/LOT/76,72/forecast/hourly"
+    },
+    {
+      "game_id": "9a55467e1cd6310ae2af20d8154612e1",
+      "title": "Kickoff forecast near Empower Field at Mile High: 42°F, wind 3 mph NNE, precipitation 10%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/BOU/62,62/forecast/hourly"
+    },
+    {
       "game_id": "1ccb61b811b7aae4270df22a67e6459f",
       "title": "Caesars Superdome: enclosed roof listed in schedule; outdoor forecast not applied",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "f8a92363386bd337975650879086cca6",
+      "title": "Kickoff forecast near Raymond James Stadium: 79°F, wind 6 mph SSE, precipitation 7%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/TBW/69,99/forecast/hourly"
+    },
+    {
+      "game_id": "a5495c3360b3bb13da76ba23a675c9ef",
+      "title": "Kickoff forecast near MetLife Stadium: 48°F, wind 8 mph NW, precipitation 4%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly"
+    },
+    {
+      "game_id": "ae3429e95ee704c7fd001cade20072d0",
+      "title": "Kickoff forecast near Nissan Stadium: 59°F, wind 10 mph SSE, precipitation 44%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/OHX/51,57/forecast/hourly"
+    },
+    {
+      "game_id": "nflverse-2026_13_CIN_CLE",
+      "title": "Kickoff forecast near Huntington Bank Field: 46°F, wind 9 mph E, precipitation 11%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/CLE/83,65/forecast/hourly"
     },
     {
       "game_id": "c186c605febd6370b292469c9151cfb3",
@@ -26,5 +62,5 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
   ],
-  "coverage_note": "NWS hourly forecasts for 4 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
+  "coverage_note": "NWS hourly forecasts for 10 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
 }
