@@ -16,20 +16,20 @@
  ],
  "note": "Walk-forward: each season predicted by a model trained only on earlier seasons, settled at nflverse closing lines and prices (consensus market, not Bovada).",
  "accuracy": {
-  "model_margin_mae": 9.806,
-  "line_margin_mae": 9.788,
-  "model_total_mae": 10.46,
-  "line_total_mae": 10.43
+  "model_margin_mae": 9.804,
+  "line_margin_mae": 9.786,
+  "model_total_mae": 10.458,
+  "line_total_mae": 10.427
  },
  "markets": {
   "spread": {
-   "bets": 861,
-   "wins": 423,
+   "bets": 862,
+   "wins": 424,
    "losses": 410,
    "pushes": 28,
-   "win_rate": 0.5078,
-   "roi": -0.0002,
-   "units": -0.19,
+   "win_rate": 0.5084,
+   "roi": 0.0009,
+   "units": 0.74,
    "seasons_profitable": 0.583,
    "by_value_score": {
     "3": {
@@ -69,13 +69,13 @@
      "units": 0.63
     },
     "7": {
-     "bets": 83,
-     "wins": 44,
+     "bets": 84,
+     "wins": 45,
      "losses": 37,
      "pushes": 2,
-     "win_rate": 0.5432,
-     "roi": 0.0719,
-     "units": 5.97
+     "win_rate": 0.5488,
+     "roi": 0.0822,
+     "units": 6.9
     },
     "8": {
      "bets": 136,
@@ -106,17 +106,17 @@
     }
    },
    "roi_standard_error": 0.033,
-   "roi_lower_bound": -0.0544,
+   "roi_lower_bound": -0.0533,
    "enabled": false
   },
   "total": {
-   "bets": 681,
+   "bets": 682,
    "wins": 338,
-   "losses": 332,
+   "losses": 333,
    "pushes": 11,
-   "win_rate": 0.5045,
-   "roi": -0.0077,
-   "units": -5.24,
+   "win_rate": 0.5037,
+   "roi": -0.0092,
+   "units": -6.24,
    "seasons_profitable": 0.333,
    "by_value_score": {
     "3": {
@@ -156,13 +156,13 @@
      "units": -7.37
     },
     "7": {
-     "bets": 68,
+     "bets": 69,
      "wins": 38,
-     "losses": 29,
+     "losses": 30,
      "pushes": 1,
-     "win_rate": 0.5672,
-     "roi": 0.1117,
-     "units": 7.6
+     "win_rate": 0.5588,
+     "roi": 0.0956,
+     "units": 6.6
     },
     "8": {
      "bets": 97,
@@ -193,17 +193,17 @@
     }
    },
    "roi_standard_error": 0.0374,
-   "roi_lower_bound": -0.0691,
+   "roi_lower_bound": -0.0705,
    "enabled": false
   },
   "moneyline": {
-   "bets": 760,
-   "wins": 445,
+   "bets": 761,
+   "wins": 446,
    "losses": 314,
    "pushes": 1,
-   "win_rate": 0.5863,
-   "roi": 0.0042,
-   "units": 3.21,
+   "win_rate": 0.5868,
+   "roi": 0.0065,
+   "units": 4.94,
    "seasons_profitable": 0.667,
    "by_value_score": {
     "3": {
@@ -261,13 +261,13 @@
      "units": -4.8
     },
     "9": {
-     "bets": 70,
-     "wins": 36,
+     "bets": 71,
+     "wins": 37,
      "losses": 34,
      "pushes": 0,
-     "win_rate": 0.5143,
-     "roi": -0.0015,
-     "units": -0.11
+     "win_rate": 0.5211,
+     "roi": 0.0228,
+     "units": 1.62
     },
     "10": {
      "bets": 104,
@@ -280,7 +280,7 @@
     }
    },
    "roi_standard_error": 0.0347,
-   "roi_lower_bound": -0.0527,
+   "roi_lower_bound": -0.0505,
    "enabled": false
   }
  },
@@ -628,33 +628,33 @@
   },
   {
    "season": 2026,
-   "games": 180,
+   "games": 187,
    "spread": {
-    "bets": 37,
-    "wins": 20,
+    "bets": 38,
+    "wins": 21,
     "losses": 17,
     "pushes": 0,
-    "win_rate": 0.5405,
-    "roi": 0.0494,
-    "units": 1.83
+    "win_rate": 0.5526,
+    "roi": 0.0726,
+    "units": 2.76
    },
    "total": {
-    "bets": 22,
+    "bets": 23,
     "wins": 10,
-    "losses": 12,
+    "losses": 13,
     "pushes": 0,
-    "win_rate": 0.4545,
-    "roi": -0.1144,
-    "units": -2.52
+    "win_rate": 0.4348,
+    "roi": -0.1529,
+    "units": -3.52
    },
    "moneyline": {
-    "bets": 35,
-    "wins": 18,
+    "bets": 36,
+    "wins": 19,
     "losses": 17,
     "pushes": 0,
-    "win_rate": 0.5143,
-    "roi": 0.0637,
-    "units": 2.23
+    "win_rate": 0.5278,
+    "roi": 0.11,
+    "units": 3.96
    }
   }
  ],
