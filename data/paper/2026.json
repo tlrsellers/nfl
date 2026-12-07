@@ -4241,7 +4241,18 @@
       },
       "status": "paper_only_uncalibrated",
       "origin": "prospective",
-      "injury_adjustments_applied": false
+      "injury_adjustments_applied": false,
+      "settlement": {
+        "home_score": 13,
+        "away_score": 10,
+        "actual_margin": 3,
+        "actual_total": 23,
+        "outcome": "home",
+        "margin_error": 9.743144479229617,
+        "total_error": -22.449471075063308,
+        "three_outcome_brier": 0.9881416420768981,
+        "settled_at": "2026-12-07T15:13:41.576953Z"
+      }
     },
     "2026_13_DAL_SEA": {
       "game_id": "0db4646c964ecdff19957373fe707546",
