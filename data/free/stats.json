@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-08T03:27:17.918031Z",
-  "checked_at": "2026-12-08T03:27:17.918031Z",
+  "as_of": "2026-12-08T04:22:16.844763Z",
+  "checked_at": "2026-12-08T04:22:16.844763Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -1027,7 +1027,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_13_DAL_SEA"
+      ]
     },
     {
       "team": "Denver Broncos",
@@ -3193,7 +3195,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_13_DAL_SEA"
+      ]
     },
     {
       "team": "San Francisco 49ers",
@@ -3846,7 +3850,9 @@
     "2026_13_SF_NYG",
     "2026_13_WAS_TEN"
   ],
-  "missing_game_ids": [],
+  "missing_game_ids": [
+    "2026_13_DAL_SEA"
+  ],
   "metric_method": {
     "version": "nflverse-pbp-1",
     "season_type": "REG",
@@ -3858,7 +3864,7 @@
     "return_coverage": "Team-perspective EPA per punt/kickoff opportunity; provisional combined return/coverage metric",
     "opponent_adjusted": false
   },
-  "coverage_note": "Current-season nflverse play data for 192 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
+  "coverage_note": "Current-season nflverse play data for 192 completed games; 1 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
     "01548e41e7ba5318bb25c9bc2a32f73d": {
       "neutral_site": false,
@@ -3908,6 +3914,10 @@
       "neutral_site": false,
       "rest_days_difference": -3.0
     },
+    "nflverse-2026_14_NYG_SEA": {
+      "neutral_site": false,
+      "rest_days_difference": -1.0
+    },
     "c4877c048defcb80e0ab37c0688f37f6": {
       "neutral_site": false,
       "rest_days_difference": 0.0
@@ -3915,10 +3925,6 @@
     "690e2ee2ed5f0875f7cbaecdc51373f5": {
       "neutral_site": false,
       "rest_days_difference": 0.0
-    },
-    "nflverse-2026_14_NYG_SEA": {
-      "neutral_site": false,
-      "rest_days_difference": -1.0
     }
   },
   "findings": [
@@ -3995,6 +4001,12 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
+      "game_id": "nflverse-2026_14_NYG_SEA",
+      "title": "Current-season scores: New York Giants 12 games, 23.6 points for and 23.1 allowed per game; Seattle Seahawks 12 games, 23.0 points for and 17.1 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
       "game_id": "c4877c048defcb80e0ab37c0688f37f6",
       "title": "Current-season scores: Buffalo Bills 12 games, 29.2 points for and 20.3 allowed per game; Green Bay Packers 12 games, 22.7 points for and 22.2 allowed per game",
       "publisher": "nflverse schedule",
@@ -4003,12 +4015,6 @@
     {
       "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
       "title": "Current-season scores: Pittsburgh Steelers 12 games, 21.2 points for and 18.0 allowed per game; Jacksonville Jaguars 12 games, 27.8 points for and 17.8 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "nflverse-2026_14_NYG_SEA",
-      "title": "Current-season scores: New York Giants 12 games, 23.6 points for and 23.1 allowed per game; Seattle Seahawks 11 games, 21.8 points for and 17.7 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
