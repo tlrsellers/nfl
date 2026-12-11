@@ -1,15 +1,9 @@
 {
-  "checked_at": "2026-12-11T00:05:19Z",
+  "checked_at": "2026-12-11T07:03:31Z",
   "findings": [
     {
-      "game_id": "01548e41e7ba5318bb25c9bc2a32f73d",
-      "title": "Kickoff forecast near Gillette Stadium: 37°F, wind 2 mph NE, precipitation 1%",
-      "publisher": "National Weather Service",
-      "url": "https://api.weather.gov/gridpoints/BOX/67,88/forecast/hourly"
-    },
-    {
       "game_id": "f7fba6b1804e02292ee0ce4738484258",
-      "title": "Kickoff forecast near Huntington Bank Field: 50°F, wind 14 mph S, precipitation 80%",
+      "title": "Kickoff forecast near Huntington Bank Field: 49°F, wind 14 mph S, precipitation 89%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/CLE/83,65/forecast/hourly"
     },
@@ -27,19 +21,19 @@
     },
     {
       "game_id": "2c6added7199a59f1e9dae8492c29da4",
-      "title": "Kickoff forecast near Hard Rock Stadium: 81°F, wind 20 mph SE, precipitation 40%",
+      "title": "Kickoff forecast near Hard Rock Stadium: 81°F, wind 21 mph SE, precipitation 46%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/MFL/107,58/forecast/hourly"
     },
     {
       "game_id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
-      "title": "Kickoff forecast near Paycor Stadium: 49°F, wind 7 mph S, precipitation 89%",
+      "title": "Kickoff forecast near Paycor Stadium: 49°F, wind 7 mph S, precipitation 96%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/ILN/35,38/forecast/hourly"
     },
     {
       "game_id": "5185ace33aebc87d39074147940f2fa5",
-      "title": "Kickoff forecast near MetLife Stadium: 53°F, wind 7 mph S, precipitation 0%",
+      "title": "Kickoff forecast near MetLife Stadium: 54°F, wind 8 mph S, precipitation 0%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly"
     },
@@ -69,13 +63,13 @@
     },
     {
       "game_id": "6174916c7e2df8d1b80a88cfbd259d44",
-      "title": "Kickoff forecast near Levi's Stadium: 57°F, wind 5 mph NNW, precipitation 0%",
+      "title": "Kickoff forecast near Levi's Stadium: 57°F, wind 5 mph N, precipitation 0%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/MTR/97,86/forecast/hourly"
     },
     {
       "game_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
-      "title": "Kickoff forecast near Lumen Field: 48°F, wind 9 mph S, precipitation 87%",
+      "title": "Kickoff forecast near Lumen Field: 48°F, wind 9 mph S, precipitation 88%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/SEW/124,67/forecast/hourly"
     },
@@ -87,9 +81,15 @@
     },
     {
       "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
-      "title": "Kickoff forecast near EverBank Stadium: 68°F, wind 13 mph SW, precipitation 55%",
+      "title": "Kickoff forecast near EverBank Stadium: 68°F, wind 13 mph SW, precipitation 62%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/JAX/66,64/forecast/hourly"
+    },
+    {
+      "game_id": "790af233087803c297861901ffa271d7",
+      "title": "SoFi Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
   ],
   "coverage_note": "NWS hourly forecasts for 15 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
