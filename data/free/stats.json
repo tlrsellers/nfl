@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-14T04:56:12.490916Z",
-  "checked_at": "2026-12-14T04:56:12.490916Z",
+  "as_of": "2026-12-14T05:01:58.029975Z",
+  "checked_at": "2026-12-14T05:01:58.029975Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -3892,6 +3892,10 @@
       "neutral_site": false,
       "rest_days_difference": 0.0
     },
+    "nflverse-2026_15_CHI_BUF": {
+      "neutral_site": false,
+      "rest_days_difference": 0.0
+    },
     "5931eee49f5f2656a5344e1388a68816": {
       "neutral_site": false,
       "rest_days_difference": 0.0
@@ -3920,6 +3924,10 @@
       "neutral_site": false,
       "rest_days_difference": 0.0
     },
+    "nflverse-2026_15_MIA_GB": {
+      "neutral_site": false,
+      "rest_days_difference": 0.0
+    },
     "d8cd12e7684fa2aa39f5b188ef6e62e0": {
       "neutral_site": false,
       "rest_days_difference": 7.0
@@ -3939,14 +3947,6 @@
     "b2759105c27a25289ea1938f290c50fd": {
       "neutral_site": false,
       "rest_days_difference": -3.0
-    },
-    "nflverse-2026_15_CHI_BUF": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
-    },
-    "nflverse-2026_15_MIA_GB": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
     }
   },
   "findings": [
@@ -3965,6 +3965,12 @@
     {
       "game_id": "171aba127aaad3dcbe32a02fc194eb32",
       "title": "Current-season scores: Seattle Seahawks 13 games, 24.2 points for and 16.5 allowed per game; Philadelphia Eagles 13 games, 18.8 points for and 26.2 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "nflverse-2026_15_CHI_BUF",
+      "title": "Current-season scores: Chicago Bears 13 games, 27.5 points for and 20.3 allowed per game; Buffalo Bills 13 games, 30.0 points for and 21.6 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
@@ -4011,6 +4017,12 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
+      "game_id": "nflverse-2026_15_MIA_GB",
+      "title": "Current-season scores: Miami Dolphins 13 games, 15.5 points for and 26.4 allowed per game; Green Bay Packers 13 games, 23.8 points for and 23.6 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
       "game_id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
       "title": "Current-season scores: New York Jets 13 games, 20.5 points for and 24.2 allowed per game; Arizona Cardinals 13 games, 19.0 points for and 29.8 allowed per game",
       "publisher": "nflverse schedule",
@@ -4037,18 +4049,6 @@
     {
       "game_id": "b2759105c27a25289ea1938f290c50fd",
       "title": "Current-season scores: New England Patriots 13 games, 22.4 points for and 22.0 allowed per game; Kansas City Chiefs 13 games, 24.5 points for and 16.6 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "nflverse-2026_15_CHI_BUF",
-      "title": "Current-season scores: Chicago Bears 13 games, 27.5 points for and 20.3 allowed per game; Buffalo Bills 13 games, 30.0 points for and 21.6 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "nflverse-2026_15_MIA_GB",
-      "title": "Current-season scores: Miami Dolphins 13 games, 15.5 points for and 26.4 allowed per game; Green Bay Packers 13 games, 23.8 points for and 23.6 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }

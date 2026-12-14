@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T04:56:17Z",
+  "checked_at": "2026-12-14T05:02:00Z",
   "findings": [
     {
       "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
@@ -20,6 +20,12 @@
       "url": "https://api.weather.gov/gridpoints/PHI/50,76/forecast/hourly"
     },
     {
+      "game_id": "nflverse-2026_15_CHI_BUF",
+      "title": "Kickoff forecast near Highmark Stadium: 33°F, wind 5 mph SW, precipitation 16%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/BUF/39,42/forecast/hourly"
+    },
+    {
       "game_id": "77396e9d565860fbfd05779028223a8a",
       "title": "SoFi Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
       "publisher": "nflverse schedule",
@@ -36,12 +42,6 @@
       "title": "U.S. Bank Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "nflverse-2026_15_CHI_BUF",
-      "title": "Kickoff forecast near Highmark Stadium: 33°F, wind 5 mph SW, precipitation 16%",
-      "publisher": "National Weather Service",
-      "url": "https://api.weather.gov/gridpoints/BUF/39,42/forecast/hourly"
     }
   ],
   "coverage_note": "NWS hourly forecasts for 7 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
