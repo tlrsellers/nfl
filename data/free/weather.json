@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T11:18:32Z",
+  "checked_at": "2026-12-15T16:46:18Z",
   "findings": [
     {
       "game_id": "790af233087803c297861901ffa271d7",
@@ -45,7 +45,7 @@
     },
     {
       "game_id": "99719df35bc2efdcc72096f865ed8841",
-      "title": "Kickoff forecast near Lambeau Field: 39°F, wind 13 mph WSW, precipitation 5%",
+      "title": "Kickoff forecast near Lambeau Field: 39°F, wind 14 mph W, precipitation 5%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/GRB/78,31/forecast/hourly"
     },
@@ -78,7 +78,13 @@
       "title": "U.S. Bank Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "b2759105c27a25289ea1938f290c50fd",
+      "title": "Kickoff forecast near GEHA Field at Arrowhead Stadium: 54°F, wind 14 mph S, precipitation 0%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/EAX/47,48/forecast/hourly"
     }
   ],
-  "coverage_note": "NWS hourly forecasts for 13 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
+  "coverage_note": "NWS hourly forecasts for 14 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
 }
