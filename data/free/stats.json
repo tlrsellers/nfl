@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-17T19:43:36.513602Z",
-  "checked_at": "2026-12-17T19:43:36.513602Z",
+  "as_of": "2026-12-17T23:36:49.301572Z",
+  "checked_at": "2026-12-17T23:36:49.301572Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -3947,6 +3947,10 @@
     "2828c07018dfafbe96aba205809cc7ac": {
       "neutral_site": false,
       "rest_days_difference": 1.0
+    },
+    "126f27c71e8130ef87de0d137e833d9b": {
+      "neutral_site": false,
+      "rest_days_difference": -1.0
     }
   },
   "findings": [
@@ -4055,6 +4059,12 @@
     {
       "game_id": "2828c07018dfafbe96aba205809cc7ac",
       "title": "Current-season scores: Green Bay Packers 13 games, 23.8 points for and 23.6 allowed per game; Chicago Bears 13 games, 27.5 points for and 20.3 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "126f27c71e8130ef87de0d137e833d9b",
+      "title": "Current-season scores: Buffalo Bills 13 games, 30.0 points for and 21.6 allowed per game; Denver Broncos 13 games, 23.5 points for and 20.7 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
