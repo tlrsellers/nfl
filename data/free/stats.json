@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-18T02:02:08.933528Z",
-  "checked_at": "2026-12-18T02:02:08.933528Z",
+  "as_of": "2026-12-18T05:16:10.540464Z",
+  "checked_at": "2026-12-18T05:16:10.540464Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -2053,7 +2053,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_15_SF_LAC"
+      ]
     },
     {
       "team": "Las Vegas Raiders",
@@ -3307,7 +3309,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_15_SF_LAC"
+      ]
     },
     {
       "team": "Tampa Bay Buccaneers",
@@ -3862,7 +3866,9 @@
     "2026_14_TB_BAL",
     "2026_14_TEN_DET"
   ],
-  "missing_game_ids": [],
+  "missing_game_ids": [
+    "2026_15_SF_LAC"
+  ],
   "metric_method": {
     "version": "nflverse-pbp-1",
     "season_type": "REG",
@@ -3874,7 +3880,7 @@
     "return_coverage": "Team-perspective EPA per punt/kickoff opportunity; provisional combined return/coverage metric",
     "opponent_adjusted": false
   },
-  "coverage_note": "Current-season nflverse play data for 208 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
+  "coverage_note": "Current-season nflverse play data for 208 completed games; 1 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
     "171aba127aaad3dcbe32a02fc194eb32": {
       "neutral_site": false,
