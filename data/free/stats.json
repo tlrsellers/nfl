@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-17T23:36:49.301572Z",
-  "checked_at": "2026-12-17T23:36:49.301572Z",
+  "as_of": "2026-12-18T02:02:08.933528Z",
+  "checked_at": "2026-12-18T02:02:08.933528Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -3876,10 +3876,6 @@
   },
   "coverage_note": "Current-season nflverse play data for 208 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
-    "790af233087803c297861901ffa271d7": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
-    },
     "171aba127aaad3dcbe32a02fc194eb32": {
       "neutral_site": false,
       "rest_days_difference": 0.0
@@ -3951,15 +3947,13 @@
     "126f27c71e8130ef87de0d137e833d9b": {
       "neutral_site": false,
       "rest_days_difference": -1.0
+    },
+    "f1af9705dbd2bbe4f1555f080ad06ba2": {
+      "neutral_site": false,
+      "rest_days_difference": 1.0
     }
   },
   "findings": [
-    {
-      "game_id": "790af233087803c297861901ffa271d7",
-      "title": "Current-season scores: San Francisco 49ers 13 games, 30.5 points for and 19.8 allowed per game; Los Angeles Chargers 13 games, 17.8 points for and 26.1 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
     {
       "game_id": "171aba127aaad3dcbe32a02fc194eb32",
       "title": "Current-season scores: Seattle Seahawks 13 games, 24.2 points for and 16.5 allowed per game; Philadelphia Eagles 13 games, 18.8 points for and 26.2 allowed per game",
@@ -4065,6 +4059,12 @@
     {
       "game_id": "126f27c71e8130ef87de0d137e833d9b",
       "title": "Current-season scores: Buffalo Bills 13 games, 30.0 points for and 21.6 allowed per game; Denver Broncos 13 games, 23.5 points for and 20.7 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+      "title": "Current-season scores: Los Angeles Rams 13 games, 22.8 points for and 18.8 allowed per game; Seattle Seahawks 13 games, 24.2 points for and 16.5 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
