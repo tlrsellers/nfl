@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "snapshot",
-  "generated_at": "2026-12-19T06:14:25Z",
+  "generated_at": "2026-12-19T12:06:27Z",
   "season": "2026",
   "coverage": {
     "games": 31,
@@ -160,7 +160,7 @@
           "role": "news"
         },
         {
-          "title": "Kickoff forecast near Lincoln Financial Field: 38\u00b0F, wind 5 mph NW, precipitation 0%",
+          "title": "Kickoff forecast near Lincoln Financial Field: 39\u00b0F, wind 5 mph NW, precipitation 0%",
           "url": "https://api.weather.gov/gridpoints/PHI/50,76/forecast/hourly",
           "publisher": "National Weather Service",
           "published_at": null,
@@ -260,20 +260,20 @@
         "home": "Philadelphia Eagles",
         "away": "Seattle Seahawks",
         "kickoff": "2026-12-19T22:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -14.57507292402014,
+          "margin": -14.575072924020143,
           "total": 45.21175429238542,
           "projected_home_points": 15.31834068418264,
           "projected_away_points": 29.89341360820278,
-          "fair_home_spread": 14.57507292402014,
+          "fair_home_spread": 14.575072924020143,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.11907760546170165,
-          "tie": 0.016292111475360138,
+          "home": 0.11907760546170154,
+          "tie": 0.01629211147536025,
           "away": 0.8646302830629382
         },
         "status": "paper_only_uncalibrated",
@@ -553,9 +553,9 @@
         "home": "Buffalo Bills",
         "away": "Chicago Bears",
         "kickoff": "2026-12-20T01:20:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -0.6665936691754977,
           "total": 48.83957447995017,
@@ -620,13 +620,6 @@
       ],
       "evidence": [
         {
-          "title": "Sleeper lists Amik Robertson (CB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
           "title": "Sleeper lists Antonio Williams (WR) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
@@ -634,56 +627,14 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Beaux Collins (WR) as Questionable; verify the official team report",
+          "title": "Sleeper lists Billy Bowman Jr. (DB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Billy Bowman Jr. (DB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Brandon Aiyuk (WR) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Brandon Dorlus (DE) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists C.J. Henderson (CB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Cameron Thomas (DL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Charles Omenihu (DE) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Colson Yankoff (TE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Charles Omenihu (DE) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -698,6 +649,55 @@
         },
         {
           "title": "Sleeper lists Dyami Brown (WR) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Josh Woods (LB) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists LaCale London (DT) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Sam Cosmi (OL) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Tyrone Wheatley (OL) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Ale Kaho (LB) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Anterio Thompson (DT) as PUP; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Brian Robinson Jr. (RB) as IR; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -839,9 +839,9 @@
         "home": "Washington Commanders",
         "away": "Atlanta Falcons",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 8.516172254942983,
           "total": 44.96857407876199,
@@ -920,28 +920,21 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Chuma Edoga (OT) as Questionable; verify the official team report",
+          "title": "Sleeper lists Devontez Walker (WR) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Devontez Walker (WR) as Questionable; verify the official team report",
+          "title": "Sleeper lists Jack Sawyer (DL) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Jack Sawyer (DL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Keyon Martin (CB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Keyon Martin (CB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -955,35 +948,42 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Nate Wiggins (CB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Nate Wiggins (CB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Nnamdi Madubuike (DT) as Questionable; verify the official team report",
+          "title": "Sleeper lists Sean Murphy-Bunting (CB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Sean Murphy-Bunting (CB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Ben Skowronek (WR) as IR; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Trey Hendrickson (DE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Bilhal Kone (CB) as IR; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Zach Frazier (OL) as Questionable; verify the official team report",
+          "title": "Sleeper lists Danny Pinter (G) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists DeShon Elliott (DB) as IR; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -1118,9 +1118,9 @@
         "home": "Pittsburgh Steelers",
         "away": "Baltimore Ravens",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 3.611262075854131,
           "total": 43.60567788583443,
@@ -1185,13 +1185,6 @@
       ],
       "evidence": [
         {
-          "title": "Sleeper lists B.J. Hill (DT) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
           "title": "Sleeper lists Claudin Cherelus (LB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
@@ -1213,13 +1206,6 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Derrick Brown (DT) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
           "title": "Sleeper lists Devin Lloyd (LB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
@@ -1227,21 +1213,14 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Feleipe Franks (TE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Feleipe Franks (TE) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Joe Burrow (QB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Patrick Jones II (DE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Patrick Jones II (DE) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -1269,17 +1248,31 @@
           "role": "injuries"
         },
         {
+          "title": "Sleeper lists Cam Jackson (DT) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Cashius Howell (DL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Chris Brazzell II (WR) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
           "title": "NFL Week 15 best bets: Lots of points in Bills-Bears, Joe Burrow goes off as Bengals grab back-to-back wins",
           "url": "https://www.cbssports.com/nfl/news/nfl-week-15-best-bets-bills-bears-joe-burrow-bengals/",
           "publisher": "CBS Sports",
           "published_at": "2026-12-19T05:35:52Z",
-          "role": "news"
-        },
-        {
-          "title": "Panthers list Darren Waller as doubtful to face Bengals",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-list-darren-waller-as-doubtful-to-face-bengals",
-          "publisher": "NBC Sports",
-          "published_at": "2026-12-18T17:33:33Z",
           "role": "news"
         },
         {
@@ -1383,15 +1376,15 @@
         "home": "Carolina Panthers",
         "away": "Cincinnati Bengals",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 0.0823179474774769,
+          "margin": 0.08231794747747723,
           "total": 54.47052785296038,
           "projected_home_points": 27.27642290021893,
           "projected_away_points": 27.19410495274145,
-          "fair_home_spread": -0.0823179474774769,
+          "fair_home_spread": -0.08231794747747723,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -1457,7 +1450,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Darnell Mooney (WR) as Questionable; verify the official team report",
+          "title": "Sleeper lists Darnell Mooney (WR) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -1471,35 +1464,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Elgton Jenkins (G) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Francis Mauigoa (OT) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Harold Fannin Jr. (TE) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Jermaine Eluemunor (OL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Jev\u00f3n Holland (DB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Francis Mauigoa (OT) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -1513,14 +1478,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Maliek Collins (DT) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Mike Hall Jr. (DT) as Questionable; verify the official team report",
+          "title": "Sleeper lists Mike Hall Jr. (DT) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -1528,6 +1486,41 @@
         },
         {
           "title": "Sleeper lists Nathaniel Watson (LB) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Quinshon Judkins (RB) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Alex Wright (DL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Braxton Berrios (WR) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Brian Burns (DE) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Bryan Hudson (OL) as IR; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -1569,7 +1562,7 @@
           "role": "news"
         },
         {
-          "title": "Kickoff forecast near MetLife Stadium: 41\u00b0F, wind 8 mph W, precipitation 0%",
+          "title": "Kickoff forecast near MetLife Stadium: 40\u00b0F, wind 7 mph W, precipitation 0%",
           "url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly",
           "publisher": "National Weather Service",
           "published_at": null,
@@ -1669,9 +1662,9 @@
         "home": "New York Giants",
         "away": "Cleveland Browns",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -6.542036183903797,
           "total": 46.876297729642104,
@@ -1750,42 +1743,21 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Dante Trader Jr. (DB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Dante Trader Jr. (DB) as Doubtful; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Greg Dulcich (TE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Kamal Hadden (DB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Josh Jacobs (RB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Karl Brooks (DT) as Doubtful; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Lukas Van Ness (DL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Micah Parsons (LB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Karl Brooks (DT) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -1806,7 +1778,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Will Kacmarek (TE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Zayne Anderson (DB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -1820,7 +1792,28 @@
           "role": "injuries"
         },
         {
-          "title": "Kickoff forecast near Lambeau Field: 37\u00b0F, wind 10 mph W, precipitation 35%",
+          "title": "Sleeper lists Chris Johnson (DB) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Chukwuebuka Godrick (OL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Cole Turner (TE) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Kickoff forecast near Lambeau Field: 37\u00b0F, wind 10 mph W, precipitation 6%",
           "url": "https://api.weather.gov/gridpoints/GRB/78,31/forecast/hourly",
           "publisher": "National Weather Service",
           "published_at": null,
@@ -1920,9 +1913,9 @@
         "home": "Green Bay Packers",
         "away": "Miami Dolphins",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 15.128976983826389,
           "total": 47.23461316395832,
@@ -1994,20 +1987,6 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Antonio Johnson (DB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Bhayshul Tuten (RB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
           "title": "Sleeper lists Chris Braswell (LB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
@@ -2022,14 +2001,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Dennis Gardeck (LB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Ed Ingram (G) as Questionable; verify the official team report",
+          "title": "Sleeper lists Ed Ingram (G) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2050,7 +2022,14 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Jalen McLeod (DE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Jalen McLeod (DE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Kaevon Merriweather (DB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2064,7 +2043,21 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Marlin Klein (TE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Marlin Klein (TE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Noah Whittington (RB) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Trent Brown (OL) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2185,15 +2178,15 @@
         "home": "Houston Texans",
         "away": "Jacksonville Jaguars",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -5.548285061415307,
+          "margin": -5.548285061415308,
           "total": 46.44507865161159,
           "projected_home_points": 20.44839679509814,
           "projected_away_points": 25.996681856513447,
-          "fair_home_spread": 5.548285061415307,
+          "fair_home_spread": 5.548285061415308,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -2252,14 +2245,7 @@
       ],
       "evidence": [
         {
-          "title": "Sleeper lists Arden Key (DE) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Dan Moore Jr. (OT) as Questionable; verify the official team report",
+          "title": "Sleeper lists Arden Key (DE) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2273,7 +2259,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Drew Ogletree (TE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Drew Ogletree (TE) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2287,14 +2273,28 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Truman Jones (DE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Johnathan Edwards (DB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Will Mallory (TE) as Questionable; verify the official team report",
+          "title": "Sleeper lists Justin Walley (CB) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Truman Jones (DE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Will Mallory (TE) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2329,21 +2329,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Chimere Dike (WR) as IR; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-18T21:24:08Z",
-          "role": "news"
-        },
-        {
-          "title": "Kickoff forecast near Nissan Stadium: 54\u00b0F, wind 10 mph SSW, precipitation 0%",
+          "title": "Kickoff forecast near Nissan Stadium: 54\u00b0F, wind 10 mph SW, precipitation 0%",
           "url": "https://api.weather.gov/gridpoints/OHX/51,57/forecast/hourly",
           "publisher": "National Weather Service",
           "published_at": null,
@@ -2443,15 +2429,15 @@
         "home": "Tennessee Titans",
         "away": "Indianapolis Colts",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -3.5131889155404643,
+          "margin": -3.513188915540465,
           "total": 48.00009961134347,
           "projected_home_points": 22.243455347901502,
           "projected_away_points": 25.75664426344197,
-          "fair_home_spread": 3.5131889155404643,
+          "fair_home_spread": 3.513188915540465,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -2517,14 +2503,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Alvin Kamara (RB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Antoine Winfield Jr. (DB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Antoine Winfield Jr. (DB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2538,14 +2517,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Bucky Irving (RB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Charlie Smyth (K) as Questionable; verify the official team report",
+          "title": "Sleeper lists Bucky Irving (RB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2566,7 +2538,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Justin Skule (OT) as Questionable; verify the official team report",
+          "title": "Sleeper lists Justin Skule (OT) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2580,14 +2552,28 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Kelvin Banks Jr. (OL) as Questionable; verify the official team report",
+          "title": "Sleeper lists Martin Emerson Jr. (DB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Martin Emerson Jr. (DB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Pete Werner (LB) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Stone Smartt (TE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Tyler Shough (QB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2701,21 +2687,21 @@
         "home": "Tampa Bay Buccaneers",
         "away": "New Orleans Saints",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 9.302381265358704,
+          "margin": 9.302381265358706,
           "total": 42.94653641413453,
           "projected_home_points": 26.124458839746616,
           "projected_away_points": 16.82207757438791,
-          "fair_home_spread": -9.302381265358704,
+          "fair_home_spread": -9.302381265358706,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.7545185458222424,
+          "home": 0.7545185458222425,
           "tie": 0.023948777530468757,
-          "away": 0.22153267664728882
+          "away": 0.22153267664728876
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -2775,35 +2761,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Cody Simon (LB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Eku Leota (LB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Harrison Phillips (DT) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Jon Gaines II (OL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Max Melton (DB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Teagan Quitoriano (TE) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2811,13 +2769,6 @@
         },
         {
           "title": "Sleeper lists Wydett Williams Jr. (DB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Zonovan Knight (RB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2846,6 +2797,41 @@
         },
         {
           "title": "Sleeper lists Blake Freeland (OL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Braiden McGregor (DE) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Chase Bisontis (G) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Gardner Minshew II (QB) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Jalen Brooks (WR) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists James Conner (RB) as IR; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -2952,15 +2938,15 @@
         "home": "Arizona Cardinals",
         "away": "New York Jets",
         "kickoff": "2026-12-20T21:05:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 0.3195426491598692,
+          "margin": 0.31954264915986896,
           "total": 43.71007984371135,
           "projected_home_points": 22.01481124643561,
           "projected_away_points": 21.69526859727574,
-          "fair_home_spread": -0.3195426491598692,
+          "fair_home_spread": -0.31954264915986896,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -3020,13 +3006,6 @@
       "evidence": [
         {
           "title": "Sleeper lists Jake Ferguson (TE) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Jonathan Mingo (WR) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -3231,15 +3210,15 @@
         "home": "Los Angeles Rams",
         "away": "Dallas Cowboys",
         "kickoff": "2026-12-20T21:25:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -2.365879912019975,
+          "margin": -2.3658799120199747,
           "total": 49.67757077520117,
           "projected_home_points": 23.655845431590595,
           "projected_away_points": 26.021725343610573,
-          "fair_home_spread": 2.365879912019975,
+          "fair_home_spread": 2.3658799120199747,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -3298,21 +3277,14 @@
       ],
       "evidence": [
         {
-          "title": "Sleeper lists Brock Bowers (TE) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Connor Heyward (RB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
           "title": "Sleeper lists Darrell Luter Jr. (CB) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists JJ Pegues (DT) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -3326,28 +3298,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Jalen Nailor (WR) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Jonathon Cooper (DL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Spencer Burford (OL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Taylor Rapp (DB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Jonathon Cooper (DL) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -3382,11 +3333,32 @@
           "role": "injuries"
         },
         {
-          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-18T21:24:08Z",
-          "role": "news"
+          "title": "Sleeper lists Frank Crum (OT) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Jackson Powers-Johnson (OL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Jonah Elliss (DE) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Justin Pickett (G) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
         },
         {
           "title": "Allegiant Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
@@ -3489,21 +3461,21 @@
         "home": "Las Vegas Raiders",
         "away": "Denver Broncos",
         "kickoff": "2026-12-20T21:25:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -8.02809470997246,
+          "margin": -8.028094709972462,
           "total": 47.165113288815775,
           "projected_home_points": 19.568509289421655,
           "projected_away_points": 27.59660399939412,
-          "fair_home_spread": 8.02809470997246,
+          "fair_home_spread": 8.028094709972462,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.2522853297060532,
+          "home": 0.2522853297060531,
           "tie": 0.02562304166487228,
-          "away": 0.7220916286290745
+          "away": 0.7220916286290746
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -3591,14 +3563,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Isiah Pacheco (RB) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Jahmyr Gibbs (RB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Isiah Pacheco (RB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -3612,21 +3577,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Myles Price (WR) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Seth McLaughlin (OL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Sione Vaki (RB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Sione Vaki (RB) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -3634,6 +3585,27 @@
         },
         {
           "title": "Sleeper lists T.J. Hockenson (TE) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Tyler Lacy (DE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Aidan Hutchinson (DL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Andrew Van Ginkel (LB) as IR; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -3782,15 +3754,15 @@
         "home": "Minnesota Vikings",
         "away": "Detroit Lions",
         "kickoff": "2026-12-21T01:20:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -1.3601949630798496,
+          "margin": -1.36019496307985,
           "total": 42.505048586211785,
           "projected_home_points": 20.57242681156597,
           "projected_away_points": 21.932621774645817,
-          "fair_home_spread": 1.3601949630798496,
+          "fair_home_spread": 1.36019496307985,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -3856,13 +3828,6 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Cory Durden (DT) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
           "title": "Sleeper lists Darius Muasau (LB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
@@ -3884,14 +3849,21 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Jeffrey Bassa (LB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Jaydn Ott (RB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Marcus Jones (DB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Jaylon Moore (OL) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Jeffrey Bassa (LB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -3933,7 +3905,7 @@
           "role": "injuries"
         },
         {
-          "title": "Kickoff forecast near GEHA Field at Arrowhead Stadium: 60\u00b0F, wind 20 mph S, precipitation 0%",
+          "title": "Kickoff forecast near GEHA Field at Arrowhead Stadium: 59\u00b0F, wind 20 mph S, precipitation 0%",
           "url": "https://api.weather.gov/gridpoints/EAX/47,48/forecast/hourly",
           "publisher": "National Weather Service",
           "published_at": null,
@@ -4033,9 +4005,9 @@
         "home": "Kansas City Chiefs",
         "away": "New England Patriots",
         "kickoff": "2026-12-22T01:15:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 8.474505318308793,
           "total": 44.07279568215912,
@@ -4142,7 +4114,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Ed Ingram (G) as Questionable; verify the official team report",
+          "title": "Sleeper lists Ed Ingram (G) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -4212,7 +4184,7 @@
           "role": "news"
         },
         {
-          "title": "Kickoff forecast near Lincoln Financial Field: 56\u00b0F, wind 5 mph SW, precipitation 65%",
+          "title": "Kickoff forecast near Lincoln Financial Field: 60\u00b0F, wind 5 mph SW, precipitation 77%",
           "url": "https://api.weather.gov/gridpoints/PHI/50,76/forecast/hourly",
           "publisher": "National Weather Service",
           "published_at": null,
@@ -4312,9 +4284,9 @@
         "home": "Philadelphia Eagles",
         "away": "Houston Texans",
         "kickoff": "2026-12-25T01:15:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -6.932676525783326,
           "total": 46.95446964401634,
@@ -4421,28 +4393,14 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Josh Jacobs (RB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Kamal Hadden (DB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Karl Brooks (DT) as Doubtful; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Lukas Van Ness (DL) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Micah Parsons (LB) as Questionable; verify the official team report",
+          "title": "Sleeper lists Karl Brooks (DT) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -4457,6 +4415,20 @@
         },
         {
           "title": "Sleeper lists Skyy Moore (WR) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Braxton Jones (OL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Brittain Brown (RB) as IR; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -4503,6 +4475,13 @@
           "publisher": "CBS Sports",
           "published_at": "2026-12-17T13:45:52Z",
           "role": "news"
+        },
+        {
+          "title": "Kickoff forecast near Soldier Field: 30\u00b0F, wind 15 mph W, precipitation 1%",
+          "url": "https://api.weather.gov/gridpoints/LOT/76,72/forecast/hourly",
+          "publisher": "National Weather Service",
+          "published_at": null,
+          "role": "weather"
         },
         {
           "title": "Rest: Green Bay Packers 5 days; Chicago Bears 6 days. Away-city to venue: about 184 straight-line miles (not team itinerary).",
@@ -4598,20 +4577,20 @@
         "home": "Chicago Bears",
         "away": "Green Bay Packers",
         "kickoff": "2026-12-25T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 7.0689806601189025,
+          "margin": 7.068980660118903,
           "total": 45.27534708136604,
           "projected_home_points": 26.172163870742473,
           "projected_away_points": 19.10318321062357,
-          "fair_home_spread": -7.0689806601189025,
+          "fair_home_spread": -7.068980660118903,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.6963798092537673,
-          "tie": 0.026783840875941822,
+          "home": 0.6963798092537674,
+          "tie": 0.026783840875941767,
           "away": 0.2768363498702909
         },
         "status": "paper_only_uncalibrated",
@@ -4672,7 +4651,7 @@
           "role": "injuries"
         },
         {
-          "title": "Sleeper lists Jonathon Cooper (DL) as Questionable; verify the official team report",
+          "title": "Sleeper lists Jonathon Cooper (DL) as Out; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -4680,13 +4659,6 @@
         },
         {
           "title": "Sleeper lists Keleki Latu (TE) as Out; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Taylor Rapp (DB) as Questionable; verify the official team report",
           "url": "https://api.sleeper.app/v1/players/nfl",
           "publisher": "Sleeper",
           "published_at": null,
@@ -4749,17 +4721,17 @@
           "role": "injuries"
         },
         {
+          "title": "Sleeper lists Michael Deiter (OL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
           "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
           "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
           "publisher": "CBS Sports",
           "published_at": "2026-12-19T00:37:43Z",
-          "role": "news"
-        },
-        {
-          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-18T21:24:08Z",
           "role": "news"
         },
         {
@@ -4789,6 +4761,13 @@
           "publisher": "CBS Sports",
           "published_at": "2026-12-17T13:45:52Z",
           "role": "news"
+        },
+        {
+          "title": "Kickoff forecast near Empower Field at Mile High: 50\u00b0F, wind 3 mph W, precipitation 0%",
+          "url": "https://api.weather.gov/gridpoints/BOU/62,62/forecast/hourly",
+          "publisher": "National Weather Service",
+          "published_at": null,
+          "role": "weather"
         },
         {
           "title": "Rest: Buffalo Bills 6 days; Denver Broncos 5 days. Away-city to venue: about 1,373 straight-line miles (not team itinerary).",
@@ -4884,9 +4863,9 @@
         "home": "Denver Broncos",
         "away": "Buffalo Bills",
         "kickoff": "2026-12-25T21:30:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -4.335813137987113,
           "total": 46.21644582626766,
@@ -5177,21 +5156,21 @@
         "home": "Seattle Seahawks",
         "away": "Los Angeles Rams",
         "kickoff": "2026-12-26T01:15:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 6.3100461272580555,
+          "margin": 6.310046127258055,
           "total": 42.1040334733478,
           "projected_home_points": 24.207039800302926,
           "projected_away_points": 17.89699367304487,
-          "fair_home_spread": -6.3100461272580555,
+          "fair_home_spread": -6.310046127258055,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
           "home": 0.6753125226737642,
           "tie": 0.027629066340083053,
-          "away": 0.29705841098615277
+          "away": 0.2970584109861528
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -5244,24 +5223,94 @@
       ],
       "evidence": [
         {
-          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-18T21:24:08Z",
-          "role": "news"
+          "title": "Sleeper lists Arden Key (DE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Drew Ogletree (TE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Johnathan Edwards (DB) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Justin Walley (CB) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Samaje Perine (RB) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Will Mallory (TE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Akeem Davis-Gaither (LB) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Alec Pierce (WR) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Caden Curry (DL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Carson Towt (TE) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Cashius Howell (DL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists D.J. Montgomery (WR) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
         },
         {
           "title": "NFL Week 15 best bets: Lots of points in Bills-Bears, Joe Burrow goes off as Bengals grab back-to-back wins",
           "url": "https://www.cbssports.com/nfl/news/nfl-week-15-best-bets-bills-bears-joe-burrow-bengals/",
           "publisher": "CBS Sports",
           "published_at": "2026-12-19T05:35:52Z",
-          "role": "news"
-        },
-        {
-          "title": "Panthers list Darren Waller as doubtful to face Bengals",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-list-darren-waller-as-doubtful-to-face-bengals",
-          "publisher": "NBC Sports",
-          "published_at": "2026-12-18T17:33:33Z",
           "role": "news"
         },
         {
@@ -5358,21 +5407,21 @@
         "home": "Indianapolis Colts",
         "away": "Cincinnati Bengals",
         "kickoff": "2026-12-26T21:30:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -1.7650882246530246,
+          "margin": -1.7650882246530242,
           "total": 46.719567864973506,
           "projected_home_points": 22.47723982016024,
           "projected_away_points": 24.242328044813267,
-          "fair_home_spread": 1.7650882246530246,
+          "fair_home_spread": 1.7650882246530242,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
           "home": 0.4296595306527925,
-          "tie": 0.0309127911884457,
-          "away": 0.5394276781587618
+          "tie": 0.03091279118844581,
+          "away": 0.5394276781587617
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -5424,6 +5473,90 @@
         }
       ],
       "evidence": [
+        {
+          "title": "Sleeper lists Antonio Williams (WR) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Charles Omenihu (DE) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Dyami Brown (WR) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Michael Briscoe (WR) as Out; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Sam Cosmi (OL) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists T.J. Hockenson (TE) as Questionable; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Ale Kaho (LB) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Andrew Van Ginkel (LB) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Bo Richter (DE) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Daron Payne (DT) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Demond Claiborne (RB) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
+        {
+          "title": "Sleeper lists Donovan Jackson (OL) as IR; verify the official team report",
+          "url": "https://api.sleeper.app/v1/players/nfl",
+          "publisher": "Sleeper",
+          "published_at": null,
+          "role": "injuries"
+        },
         {
           "title": "Vikings vs. Lions: How Jared Goff can overcome Brian Flores' blitz-heavy defense in pivotal NFC North clash",
           "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-jared-goff-brian-flores-blitz-nfc-north/",
@@ -5574,14 +5707,14 @@
         "home": "Minnesota Vikings",
         "away": "Washington Commanders",
         "kickoff": "2026-12-27T01:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 5.211221083391433,
-          "total": 40.43474954180882,
-          "projected_home_points": 22.822985312600128,
-          "projected_away_points": 17.611764229208692,
+          "total": 40.43474954180881,
+          "projected_home_points": 22.822985312600125,
+          "projected_away_points": 17.61176422920869,
           "fair_home_spread": -5.211221083391433,
           "model_status": "provisional_unapproved"
         },
@@ -5683,20 +5816,20 @@
         "home": "New Orleans Saints",
         "away": "Arizona Cardinals",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 0.9457793998503266,
+          "margin": 0.9457793998503259,
           "total": 47.55165234060889,
           "projected_home_points": 24.248715870229606,
           "projected_away_points": 23.302936470379283,
-          "fair_home_spread": -0.9457793998503266,
+          "fair_home_spread": -0.9457793998503259,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
           "home": 0.5139130121009234,
-          "tie": 0.031123594530701792,
+          "tie": 0.031123594530701848,
           "away": 0.45496339336837477
         },
         "status": "paper_only_uncalibrated",
@@ -5792,9 +5925,9 @@
         "home": "Atlanta Falcons",
         "away": "Tampa Bay Buccaneers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -8.499187744653119,
           "total": 41.79801903911758,
@@ -5901,9 +6034,9 @@
         "home": "Baltimore Ravens",
         "away": "Cleveland Browns",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -5.930424932226024,
           "total": 46.46265044168144,
@@ -6010,9 +6143,9 @@
         "home": "Pittsburgh Steelers",
         "away": "Carolina Panthers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 2.1660227912073333,
           "total": 46.63084462386612,
@@ -6119,20 +6252,20 @@
         "home": "Las Vegas Raiders",
         "away": "Tennessee Titans",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -1.1706823130785087,
-          "total": 56.33669498855712,
-          "projected_home_points": 27.583006337739306,
-          "projected_away_points": 28.753688650817814,
-          "fair_home_spread": 1.1706823130785087,
+          "margin": -1.1706823130785091,
+          "total": 56.33669498855713,
+          "projected_home_points": 27.58300633773931,
+          "projected_away_points": 28.753688650817818,
+          "fair_home_spread": 1.1706823130785091,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.4479947141477847,
-          "tie": 0.031078295830908598,
+          "home": 0.4479947141477846,
+          "tie": 0.03107829583090871,
           "away": 0.5209269900213067
         },
         "status": "paper_only_uncalibrated",
@@ -6228,15 +6361,15 @@
         "home": "Miami Dolphins",
         "away": "Los Angeles Chargers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -0.3203888060545206,
+          "margin": -0.3203888060545208,
           "total": 47.50628296372138,
           "projected_home_points": 23.59294707883343,
           "projected_away_points": 23.913335884887953,
-          "fair_home_spread": 0.3203888060545206,
+          "fair_home_spread": 0.3203888060545208,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -6337,9 +6470,9 @@
         "home": "New York Jets",
         "away": "New England Patriots",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 1.4739271521175716,
           "total": 47.48226905397621,
@@ -6446,15 +6579,15 @@
         "home": "Kansas City Chiefs",
         "away": "San Francisco 49ers",
         "kickoff": "2026-12-27T21:25:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -0.7612878595067374,
+          "margin": -0.7612878595067376,
           "total": 45.735912313549086,
           "projected_home_points": 22.487312227021174,
           "projected_away_points": 23.24860008652791,
-          "fair_home_spread": 0.7612878595067374,
+          "fair_home_spread": 0.7612878595067376,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -6555,9 +6688,9 @@
         "home": "Dallas Cowboys",
         "away": "Jacksonville Jaguars",
         "kickoff": "2026-12-28T01:20:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -5.0474886909800185,
           "total": 54.78239946138899,
@@ -6664,9 +6797,9 @@
         "home": "Detroit Lions",
         "away": "New York Giants",
         "kickoff": "2026-12-29T01:15:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 11.804828337372754,
           "total": 51.3548358063695,
@@ -9260,7 +9393,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": -0.0045936601839171075,
+            "blended_value": -0.004593660183917103,
             "peer_count": 32,
             "rank_score": 6.225806451612903,
             "missing": false
@@ -9280,7 +9413,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": 0.10318468142249003,
+            "blended_value": 0.10318468142249002,
             "peer_count": 32,
             "rank_score": 3.612903225806452,
             "missing": false
@@ -9365,7 +9498,7 @@
       "metric_details": {
         "pass_offense": {
           "epa": {
-            "blended_value": 0.04132802202674756,
+            "blended_value": 0.04132802202674757,
             "peer_count": 32,
             "rank_score": 5.064516129032258,
             "missing": false
@@ -9385,7 +9518,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": 0.0037093929828641674,
+            "blended_value": 0.0037093929828641648,
             "peer_count": 32,
             "rank_score": 6.516129032258064,
             "missing": false
@@ -9425,7 +9558,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": -0.0320371700310208,
+            "blended_value": -0.032037170031020794,
             "peer_count": 32,
             "rank_score": 5.935483870967742,
             "missing": false
@@ -9457,7 +9590,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": -0.01739739876097216,
+            "blended_value": -0.01739739876097215,
             "peer_count": 32,
             "rank_score": 5.064516129032258,
             "missing": false
@@ -9530,7 +9663,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": 0.05646703815814797,
+            "blended_value": 0.056467038158147964,
             "peer_count": 32,
             "rank_score": 5.935483870967742,
             "missing": false
@@ -9800,7 +9933,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": 0.02247856142242568,
+            "blended_value": 0.022478561422425672,
             "peer_count": 32,
             "rank_score": 3.32258064516129,
             "missing": false
@@ -10030,7 +10163,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": -0.028907483158825974,
+            "blended_value": -0.028907483158826016,
             "peer_count": 32,
             "rank_score": 8.258064516129032,
             "missing": false
@@ -10135,7 +10268,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": 0.05592274497639771,
+            "blended_value": 0.055922744976397716,
             "peer_count": 32,
             "rank_score": 9.419354838709678,
             "missing": false
@@ -10260,7 +10393,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": -0.07153007532315342,
+            "blended_value": -0.07153007532315343,
             "peer_count": 32,
             "rank_score": 3.612903225806452,
             "missing": false
@@ -10300,7 +10433,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": -0.07352643945349158,
+            "blended_value": -0.07352643945349159,
             "peer_count": 32,
             "rank_score": 8.548387096774194,
             "missing": false
@@ -10405,7 +10538,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": 0.02273528167729731,
+            "blended_value": 0.022735281677297315,
             "peer_count": 32,
             "rank_score": 6.516129032258064,
             "missing": false
@@ -10425,7 +10558,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": -0.0028910580787878497,
+            "blended_value": -0.0028910580787878566,
             "peer_count": 32,
             "rank_score": 3.903225806451613,
             "missing": false
@@ -10582,7 +10715,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": -0.021915914479904396,
+            "blended_value": -0.02191591447990436,
             "peer_count": 32,
             "rank_score": 4.774193548387097,
             "missing": false
@@ -10635,7 +10768,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": -0.11655277266932719,
+            "blended_value": -0.11655277266932718,
             "peer_count": 32,
             "rank_score": 2.161290322580645,
             "missing": false
@@ -10655,7 +10788,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": 0.05818974451977283,
+            "blended_value": 0.058189744519772824,
             "peer_count": 32,
             "rank_score": 5.645161290322581,
             "missing": false
@@ -10675,7 +10808,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": 0.027806739969474015,
+            "blended_value": 0.027806739969474012,
             "peer_count": 32,
             "rank_score": 2.161290322580645,
             "missing": false
@@ -10707,7 +10840,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": -0.036111477267828984,
+            "blended_value": -0.036111477267829,
             "peer_count": 32,
             "rank_score": 3.903225806451613,
             "missing": false
@@ -10885,7 +11018,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": 0.021019340336802018,
+            "blended_value": 0.021019340336802025,
             "peer_count": 32,
             "rank_score": 7.967741935483871,
             "missing": false
@@ -10957,7 +11090,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": 0.009098846783661435,
+            "blended_value": 0.009098846783661421,
             "peer_count": 32,
             "rank_score": 6.225806451612903,
             "missing": false
@@ -11240,7 +11373,7 @@
       "metric_details": {
         "pass_offense": {
           "epa": {
-            "blended_value": -0.07560079049306877,
+            "blended_value": -0.07560079049306875,
             "peer_count": 32,
             "rank_score": 2.451612903225806,
             "missing": false
@@ -11260,7 +11393,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": -0.14801816335925785,
+            "blended_value": -0.14801816335925788,
             "peer_count": 32,
             "rank_score": 1.0,
             "missing": false
@@ -11300,7 +11433,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": -0.035118359184432256,
+            "blended_value": -0.03511835918443227,
             "peer_count": 32,
             "rank_score": 6.225806451612903,
             "missing": false
@@ -11365,7 +11498,7 @@
       "metric_details": {
         "pass_offense": {
           "epa": {
-            "blended_value": 0.059768417375332325,
+            "blended_value": 0.059768417375332276,
             "peer_count": 32,
             "rank_score": 5.645161290322581,
             "missing": false
@@ -11385,7 +11518,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": -0.13074391692610593,
+            "blended_value": -0.1307439169261059,
             "peer_count": 32,
             "rank_score": 1.290322580645162,
             "missing": false
@@ -11425,7 +11558,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": -0.005878202878775595,
+            "blended_value": -0.005878202878775598,
             "peer_count": 32,
             "rank_score": 4.193548387096774,
             "missing": false
@@ -11457,7 +11590,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": 0.036175028027903976,
+            "blended_value": 0.03617502802790398,
             "peer_count": 32,
             "rank_score": 8.258064516129032,
             "missing": false
@@ -11707,7 +11840,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": 0.11363188184736378,
+            "blended_value": 0.11363188184736375,
             "peer_count": 32,
             "rank_score": 9.419354838709678,
             "missing": false
@@ -11780,7 +11913,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": 0.06075824554161731,
+            "blended_value": 0.06075824554161732,
             "peer_count": 32,
             "rank_score": 5.064516129032258,
             "missing": false
@@ -11832,7 +11965,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": 0.02624449388720118,
+            "blended_value": 0.026244493887201185,
             "peer_count": 32,
             "rank_score": 7.096774193548387,
             "missing": false
@@ -11905,7 +12038,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": 0.14389029992992158,
+            "blended_value": 0.1438902999299216,
             "peer_count": 32,
             "rank_score": 3.032258064516129,
             "missing": false
@@ -11925,7 +12058,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": 0.024666962249227764,
+            "blended_value": 0.02466696224922776,
             "peer_count": 32,
             "rank_score": 3.032258064516129,
             "missing": false
@@ -12050,7 +12183,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": -0.021237742363120416,
+            "blended_value": -0.021237742363120413,
             "peer_count": 32,
             "rank_score": 5.064516129032258,
             "missing": false
@@ -12260,7 +12393,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": -0.07670354215901119,
+            "blended_value": -0.0767035421590112,
             "peer_count": 32,
             "rank_score": 2.451612903225806,
             "missing": false
@@ -12332,7 +12465,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": 0.02185788780948065,
+            "blended_value": 0.02185788780948066,
             "peer_count": 32,
             "rank_score": 6.516129032258064,
             "missing": false
@@ -12405,7 +12538,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": -0.044822839957521884,
+            "blended_value": -0.0448228399575219,
             "peer_count": 32,
             "rank_score": 8.838709677419354,
             "missing": false
@@ -12425,7 +12558,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": -0.08276559100245,
+            "blended_value": -0.08276559100244998,
             "peer_count": 32,
             "rank_score": 8.838709677419354,
             "missing": false
@@ -12457,7 +12590,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": -0.016374294932671576,
+            "blended_value": -0.01637429493267157,
             "peer_count": 32,
             "rank_score": 5.645161290322581,
             "missing": false
@@ -12635,7 +12768,7 @@
         },
         "rush_offense": {
           "epa": {
-            "blended_value": 0.06609479635878956,
+            "blended_value": 0.06609479635878955,
             "peer_count": 32,
             "rank_score": 9.709677419354838,
             "missing": false
@@ -12655,7 +12788,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": -0.028827110835412725,
+            "blended_value": -0.028827110835412728,
             "peer_count": 32,
             "rank_score": 7.967741935483871,
             "missing": false
@@ -12707,7 +12840,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": -0.016874159866582996,
+            "blended_value": -0.016874159866583003,
             "peer_count": 32,
             "rank_score": 5.354838709677419,
             "missing": false
@@ -12800,7 +12933,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": -0.009720015939063829,
+            "blended_value": -0.009720015939063846,
             "peer_count": 32,
             "rank_score": 4.483870967741935,
             "missing": false
@@ -12865,7 +12998,7 @@
       "metric_details": {
         "pass_offense": {
           "epa": {
-            "blended_value": 0.06290419559172276,
+            "blended_value": 0.06290419559172278,
             "peer_count": 32,
             "rank_score": 5.935483870967742,
             "missing": false
@@ -12905,7 +13038,7 @@
         },
         "pass_defense": {
           "epa": {
-            "blended_value": 0.22244649129745486,
+            "blended_value": 0.2224464912974549,
             "peer_count": 32,
             "rank_score": 1.290322580645162,
             "missing": false
@@ -12925,7 +13058,7 @@
         },
         "rush_defense": {
           "epa": {
-            "blended_value": 0.02483777445546896,
+            "blended_value": 0.024837774455468958,
             "peer_count": 32,
             "rank_score": 2.741935483870968,
             "missing": false
@@ -12957,7 +13090,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": -0.049220191864251445,
+            "blended_value": -0.04922019186425144,
             "peer_count": 32,
             "rank_score": 2.741935483870968,
             "missing": false
@@ -13082,7 +13215,7 @@
             "missing": false
           },
           "return_coverage_efficiency": {
-            "blended_value": 0.030534484020402694,
+            "blended_value": 0.030534484020402687,
             "peer_count": 32,
             "rank_score": 7.967741935483871,
             "missing": false
@@ -13106,27 +13239,27 @@
     },
     "Injuries": {
       "status": "ok",
-      "checked_at": "2026-12-18T11:22:39Z",
+      "checked_at": "2026-12-19T12:06:24Z",
       "detail": "Sleeper player-status metadata, refreshed daily; not an official game injury report."
     },
     "News": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:14:22Z",
+      "checked_at": "2026-12-19T12:06:23Z",
       "detail": "NFL RSS headlines from CBS Sports, NBC Sports matched to teams; player-only stories may be missed."
     },
     "Weather": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:14:19Z",
-      "detail": "NWS hourly forecasts for 14 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
+      "checked_at": "2026-12-19T12:06:21Z",
+      "detail": "NWS hourly forecasts for 16 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
     },
     "Travel": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:14:15Z",
+      "checked_at": "2026-12-19T12:06:19Z",
       "detail": "Rest days and approximate distances from nflverse; no verified team itinerary."
     },
     "Statistics": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:14:15.425451Z",
+      "checked_at": "2026-12-19T12:06:19.301477Z",
       "detail": "Current-season nflverse play data for 209 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties."
     },
     "Historical Bovada": {
@@ -13136,7 +13269,7 @@
     },
     "Matchup": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:14:25Z",
+      "checked_at": "2026-12-19T12:06:27Z",
       "detail": "Deterministic team matchup ratings active. Paid AI narrative agents remain disabled."
     },
     "Player props": {
@@ -13151,17 +13284,17 @@
     },
     "Scoring engine": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:14:25Z",
+      "checked_at": "2026-12-19T12:06:27Z",
       "detail": "Calculated 32 team ratings; missing components are explicitly flagged."
     },
     "Probability & value": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:14:25Z",
+      "checked_at": "2026-12-19T12:06:27Z",
       "detail": "Internal model market-model-1.0: 31 games, 90 markets scored. No market type has passed the backtest gate; showing research leans only."
     },
     "Paper predictions": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:14:26.012866Z",
+      "checked_at": "2026-12-19T12:06:27.567591Z",
       "detail": "Uncalibrated point forecasts; first pregame predictions are frozen for prospective evaluation. No bets recommended."
     }
   },
@@ -13169,7 +13302,7 @@
   "changed_market_count": 0,
   "paper_tracking": {
     "status": "paper_only_uncalibrated",
-    "model_version": "paper-2026-w14-c887149648",
+    "model_version": "paper-2026-w14-6ef6cd9df4",
     "forecast_count": 31,
     "forecasts": [
       {
@@ -13179,20 +13312,20 @@
         "home": "Philadelphia Eagles",
         "away": "Seattle Seahawks",
         "kickoff": "2026-12-19T22:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -14.57507292402014,
+          "margin": -14.575072924020143,
           "total": 45.21175429238542,
           "projected_home_points": 15.31834068418264,
           "projected_away_points": 29.89341360820278,
-          "fair_home_spread": 14.57507292402014,
+          "fair_home_spread": 14.575072924020143,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.11907760546170165,
-          "tie": 0.016292111475360138,
+          "home": 0.11907760546170154,
+          "tie": 0.01629211147536025,
           "away": 0.8646302830629382
         },
         "status": "paper_only_uncalibrated",
@@ -13206,9 +13339,9 @@
         "home": "Buffalo Bills",
         "away": "Chicago Bears",
         "kickoff": "2026-12-20T01:20:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -0.6665936691754977,
           "total": 48.83957447995017,
@@ -13233,9 +13366,9 @@
         "home": "Washington Commanders",
         "away": "Atlanta Falcons",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 8.516172254942983,
           "total": 44.96857407876199,
@@ -13260,9 +13393,9 @@
         "home": "Pittsburgh Steelers",
         "away": "Baltimore Ravens",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 3.611262075854131,
           "total": 43.60567788583443,
@@ -13287,15 +13420,15 @@
         "home": "Carolina Panthers",
         "away": "Cincinnati Bengals",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 0.0823179474774769,
+          "margin": 0.08231794747747723,
           "total": 54.47052785296038,
           "projected_home_points": 27.27642290021893,
           "projected_away_points": 27.19410495274145,
-          "fair_home_spread": -0.0823179474774769,
+          "fair_home_spread": -0.08231794747747723,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -13314,9 +13447,9 @@
         "home": "New York Giants",
         "away": "Cleveland Browns",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -6.542036183903797,
           "total": 46.876297729642104,
@@ -13341,9 +13474,9 @@
         "home": "Green Bay Packers",
         "away": "Miami Dolphins",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 15.128976983826389,
           "total": 47.23461316395832,
@@ -13368,15 +13501,15 @@
         "home": "Houston Texans",
         "away": "Jacksonville Jaguars",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -5.548285061415307,
+          "margin": -5.548285061415308,
           "total": 46.44507865161159,
           "projected_home_points": 20.44839679509814,
           "projected_away_points": 25.996681856513447,
-          "fair_home_spread": 5.548285061415307,
+          "fair_home_spread": 5.548285061415308,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -13395,15 +13528,15 @@
         "home": "Tennessee Titans",
         "away": "Indianapolis Colts",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -3.5131889155404643,
+          "margin": -3.513188915540465,
           "total": 48.00009961134347,
           "projected_home_points": 22.243455347901502,
           "projected_away_points": 25.75664426344197,
-          "fair_home_spread": 3.5131889155404643,
+          "fair_home_spread": 3.513188915540465,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -13422,21 +13555,21 @@
         "home": "Tampa Bay Buccaneers",
         "away": "New Orleans Saints",
         "kickoff": "2026-12-20T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 9.302381265358704,
+          "margin": 9.302381265358706,
           "total": 42.94653641413453,
           "projected_home_points": 26.124458839746616,
           "projected_away_points": 16.82207757438791,
-          "fair_home_spread": -9.302381265358704,
+          "fair_home_spread": -9.302381265358706,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.7545185458222424,
+          "home": 0.7545185458222425,
           "tie": 0.023948777530468757,
-          "away": 0.22153267664728882
+          "away": 0.22153267664728876
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -13449,15 +13582,15 @@
         "home": "Arizona Cardinals",
         "away": "New York Jets",
         "kickoff": "2026-12-20T21:05:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 0.3195426491598692,
+          "margin": 0.31954264915986896,
           "total": 43.71007984371135,
           "projected_home_points": 22.01481124643561,
           "projected_away_points": 21.69526859727574,
-          "fair_home_spread": -0.3195426491598692,
+          "fair_home_spread": -0.31954264915986896,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -13476,15 +13609,15 @@
         "home": "Los Angeles Rams",
         "away": "Dallas Cowboys",
         "kickoff": "2026-12-20T21:25:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -2.365879912019975,
+          "margin": -2.3658799120199747,
           "total": 49.67757077520117,
           "projected_home_points": 23.655845431590595,
           "projected_away_points": 26.021725343610573,
-          "fair_home_spread": 2.365879912019975,
+          "fair_home_spread": 2.3658799120199747,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -13503,21 +13636,21 @@
         "home": "Las Vegas Raiders",
         "away": "Denver Broncos",
         "kickoff": "2026-12-20T21:25:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -8.02809470997246,
+          "margin": -8.028094709972462,
           "total": 47.165113288815775,
           "projected_home_points": 19.568509289421655,
           "projected_away_points": 27.59660399939412,
-          "fair_home_spread": 8.02809470997246,
+          "fair_home_spread": 8.028094709972462,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.2522853297060532,
+          "home": 0.2522853297060531,
           "tie": 0.02562304166487228,
-          "away": 0.7220916286290745
+          "away": 0.7220916286290746
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -13530,15 +13663,15 @@
         "home": "Minnesota Vikings",
         "away": "Detroit Lions",
         "kickoff": "2026-12-21T01:20:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -1.3601949630798496,
+          "margin": -1.36019496307985,
           "total": 42.505048586211785,
           "projected_home_points": 20.57242681156597,
           "projected_away_points": 21.932621774645817,
-          "fair_home_spread": 1.3601949630798496,
+          "fair_home_spread": 1.36019496307985,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -13557,9 +13690,9 @@
         "home": "Kansas City Chiefs",
         "away": "New England Patriots",
         "kickoff": "2026-12-22T01:15:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 8.474505318308793,
           "total": 44.07279568215912,
@@ -13584,9 +13717,9 @@
         "home": "Philadelphia Eagles",
         "away": "Houston Texans",
         "kickoff": "2026-12-25T01:15:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -6.932676525783326,
           "total": 46.95446964401634,
@@ -13611,20 +13744,20 @@
         "home": "Chicago Bears",
         "away": "Green Bay Packers",
         "kickoff": "2026-12-25T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 7.0689806601189025,
+          "margin": 7.068980660118903,
           "total": 45.27534708136604,
           "projected_home_points": 26.172163870742473,
           "projected_away_points": 19.10318321062357,
-          "fair_home_spread": -7.0689806601189025,
+          "fair_home_spread": -7.068980660118903,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.6963798092537673,
-          "tie": 0.026783840875941822,
+          "home": 0.6963798092537674,
+          "tie": 0.026783840875941767,
           "away": 0.2768363498702909
         },
         "status": "paper_only_uncalibrated",
@@ -13638,9 +13771,9 @@
         "home": "Denver Broncos",
         "away": "Buffalo Bills",
         "kickoff": "2026-12-25T21:30:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -4.335813137987113,
           "total": 46.21644582626766,
@@ -13665,21 +13798,21 @@
         "home": "Seattle Seahawks",
         "away": "Los Angeles Rams",
         "kickoff": "2026-12-26T01:15:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 6.3100461272580555,
+          "margin": 6.310046127258055,
           "total": 42.1040334733478,
           "projected_home_points": 24.207039800302926,
           "projected_away_points": 17.89699367304487,
-          "fair_home_spread": -6.3100461272580555,
+          "fair_home_spread": -6.310046127258055,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
           "home": 0.6753125226737642,
           "tie": 0.027629066340083053,
-          "away": 0.29705841098615277
+          "away": 0.2970584109861528
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -13692,21 +13825,21 @@
         "home": "Indianapolis Colts",
         "away": "Cincinnati Bengals",
         "kickoff": "2026-12-26T21:30:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -1.7650882246530246,
+          "margin": -1.7650882246530242,
           "total": 46.719567864973506,
           "projected_home_points": 22.47723982016024,
           "projected_away_points": 24.242328044813267,
-          "fair_home_spread": 1.7650882246530246,
+          "fair_home_spread": 1.7650882246530242,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
           "home": 0.4296595306527925,
-          "tie": 0.0309127911884457,
-          "away": 0.5394276781587618
+          "tie": 0.03091279118844581,
+          "away": 0.5394276781587617
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -13719,14 +13852,14 @@
         "home": "Minnesota Vikings",
         "away": "Washington Commanders",
         "kickoff": "2026-12-27T01:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 5.211221083391433,
-          "total": 40.43474954180882,
-          "projected_home_points": 22.822985312600128,
-          "projected_away_points": 17.611764229208692,
+          "total": 40.43474954180881,
+          "projected_home_points": 22.822985312600125,
+          "projected_away_points": 17.61176422920869,
           "fair_home_spread": -5.211221083391433,
           "model_status": "provisional_unapproved"
         },
@@ -13746,20 +13879,20 @@
         "home": "New Orleans Saints",
         "away": "Arizona Cardinals",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": 0.9457793998503266,
+          "margin": 0.9457793998503259,
           "total": 47.55165234060889,
           "projected_home_points": 24.248715870229606,
           "projected_away_points": 23.302936470379283,
-          "fair_home_spread": -0.9457793998503266,
+          "fair_home_spread": -0.9457793998503259,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
           "home": 0.5139130121009234,
-          "tie": 0.031123594530701792,
+          "tie": 0.031123594530701848,
           "away": 0.45496339336837477
         },
         "status": "paper_only_uncalibrated",
@@ -13773,9 +13906,9 @@
         "home": "Atlanta Falcons",
         "away": "Tampa Bay Buccaneers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -8.499187744653119,
           "total": 41.79801903911758,
@@ -13800,9 +13933,9 @@
         "home": "Baltimore Ravens",
         "away": "Cleveland Browns",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -5.930424932226024,
           "total": 46.46265044168144,
@@ -13827,9 +13960,9 @@
         "home": "Pittsburgh Steelers",
         "away": "Carolina Panthers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 2.1660227912073333,
           "total": 46.63084462386612,
@@ -13854,20 +13987,20 @@
         "home": "Las Vegas Raiders",
         "away": "Tennessee Titans",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -1.1706823130785087,
-          "total": 56.33669498855712,
-          "projected_home_points": 27.583006337739306,
-          "projected_away_points": 28.753688650817814,
-          "fair_home_spread": 1.1706823130785087,
+          "margin": -1.1706823130785091,
+          "total": 56.33669498855713,
+          "projected_home_points": 27.58300633773931,
+          "projected_away_points": 28.753688650817818,
+          "fair_home_spread": 1.1706823130785091,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.4479947141477847,
-          "tie": 0.031078295830908598,
+          "home": 0.4479947141477846,
+          "tie": 0.03107829583090871,
           "away": 0.5209269900213067
         },
         "status": "paper_only_uncalibrated",
@@ -13881,15 +14014,15 @@
         "home": "Miami Dolphins",
         "away": "Los Angeles Chargers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -0.3203888060545206,
+          "margin": -0.3203888060545208,
           "total": 47.50628296372138,
           "projected_home_points": 23.59294707883343,
           "projected_away_points": 23.913335884887953,
-          "fair_home_spread": 0.3203888060545206,
+          "fair_home_spread": 0.3203888060545208,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -13908,9 +14041,9 @@
         "home": "New York Jets",
         "away": "New England Patriots",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 1.4739271521175716,
           "total": 47.48226905397621,
@@ -13935,15 +14068,15 @@
         "home": "Kansas City Chiefs",
         "away": "San Francisco 49ers",
         "kickoff": "2026-12-27T21:25:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
-          "margin": -0.7612878595067374,
+          "margin": -0.7612878595067376,
           "total": 45.735912313549086,
           "projected_home_points": 22.487312227021174,
           "projected_away_points": 23.24860008652791,
-          "fair_home_spread": 0.7612878595067374,
+          "fair_home_spread": 0.7612878595067376,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
@@ -13962,9 +14095,9 @@
         "home": "Dallas Cowboys",
         "away": "Jacksonville Jaguars",
         "kickoff": "2026-12-28T01:20:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": -5.0474886909800185,
           "total": 54.78239946138899,
@@ -13989,9 +14122,9 @@
         "home": "Detroit Lions",
         "away": "New York Giants",
         "kickoff": "2026-12-29T01:15:00Z",
-        "forecast_as_of": "2026-12-19T06:14:26.012866Z",
-        "statistics_as_of": "2026-12-19T06:14:15.425451Z",
-        "model_version": "paper-2026-w14-c887149648",
+        "forecast_as_of": "2026-12-19T12:06:27.567591Z",
+        "statistics_as_of": "2026-12-19T12:06:19.301477Z",
+        "model_version": "paper-2026-w14-6ef6cd9df4",
         "projection": {
           "margin": 11.804828337372754,
           "total": 51.3548358063695,
@@ -14014,8 +14147,8 @@
       "origin": "reconstructed_historical_features",
       "training_games": 208,
       "validation_games": 176,
-      "margin_rmse": 12.779705167712192,
-      "total_rmse": 14.568993322951856,
+      "margin_rmse": 12.77970516771219,
+      "total_rmse": 14.568993322951854,
       "moneyline_three_outcome_brier": 0.4529250242868295
     },
     "evaluation": {
@@ -14030,7 +14163,7 @@
   },
   "prediction_results": {
     "season": 2026,
-    "updated_at": "2026-12-19T06:14:26.012866Z",
+    "updated_at": "2026-12-19T12:06:27.567591Z",
     "basis": "first_saved_pregame_forecast",
     "records": [
       {
