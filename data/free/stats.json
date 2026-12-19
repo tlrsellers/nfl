@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-19T20:14:58.425284Z",
-  "checked_at": "2026-12-19T20:14:58.425284Z",
+  "as_of": "2026-12-19T23:02:52.255587Z",
+  "checked_at": "2026-12-19T23:02:52.255587Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -3877,10 +3877,6 @@
   },
   "coverage_note": "Current-season nflverse play data for 209 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
-    "171aba127aaad3dcbe32a02fc194eb32": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
-    },
     "784568b1df055bf7eb8780c110d5e910": {
       "neutral_site": false,
       "rest_days_difference": 0.0
@@ -3988,15 +3984,13 @@
     "669a7b568c2a64f9a136dadb0eda1da8": {
       "neutral_site": false,
       "rest_days_difference": 1.0
+    },
+    "fc7cce3ae7c73cc7151357829e11b6d5": {
+      "neutral_site": false,
+      "rest_days_difference": -4.0
     }
   },
   "findings": [
-    {
-      "game_id": "171aba127aaad3dcbe32a02fc194eb32",
-      "title": "Current-season scores: Seattle Seahawks 13 games, 24.2 points for and 16.5 allowed per game; Philadelphia Eagles 13 games, 18.8 points for and 26.2 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
     {
       "game_id": "784568b1df055bf7eb8780c110d5e910",
       "title": "Current-season scores: Chicago Bears 13 games, 27.5 points for and 20.3 allowed per game; Buffalo Bills 13 games, 30.0 points for and 21.6 allowed per game",
@@ -4156,6 +4150,12 @@
     {
       "game_id": "669a7b568c2a64f9a136dadb0eda1da8",
       "title": "Current-season scores: New England Patriots 13 games, 22.4 points for and 22.0 allowed per game; New York Jets 13 games, 20.5 points for and 24.2 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "title": "Current-season scores: San Francisco 49ers 14 games, 30.5 points for and 19.9 allowed per game; Kansas City Chiefs 13 games, 24.5 points for and 16.6 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
