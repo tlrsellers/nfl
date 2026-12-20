@@ -16,20 +16,20 @@
  ],
  "note": "Walk-forward: each season predicted by a model trained only on earlier seasons, settled at nflverse closing lines and prices (consensus market, not Bovada).",
  "accuracy": {
-  "model_margin_mae": 9.805,
-  "line_margin_mae": 9.788,
-  "model_total_mae": 10.466,
-  "line_total_mae": 10.437
+  "model_margin_mae": 9.804,
+  "line_margin_mae": 9.786,
+  "model_total_mae": 10.463,
+  "line_total_mae": 10.434
  },
  "markets": {
   "spread": {
-   "bets": 869,
+   "bets": 870,
    "wins": 428,
-   "losses": 413,
+   "losses": 414,
    "pushes": 28,
-   "win_rate": 0.5089,
-   "roi": 0.0018,
-   "units": 1.61,
+   "win_rate": 0.5083,
+   "roi": 0.0007,
+   "units": 0.61,
    "seasons_profitable": 0.583,
    "by_value_score": {
     "3": {
@@ -78,13 +78,13 @@
      "units": 7.87
     },
     "8": {
-     "bets": 137,
+     "bets": 138,
      "wins": 65,
-     "losses": 68,
+     "losses": 69,
      "pushes": 4,
-     "win_rate": 0.4887,
-     "roi": -0.0359,
-     "units": -4.91
+     "win_rate": 0.4851,
+     "roi": -0.0428,
+     "units": -5.91
     },
     "9": {
      "bets": 85,
@@ -106,7 +106,7 @@
     }
    },
    "roi_standard_error": 0.0329,
-   "roi_lower_bound": -0.0522,
+   "roi_lower_bound": -0.0532,
    "enabled": false
   },
   "total": {
@@ -628,15 +628,15 @@
   },
   {
    "season": 2026,
-   "games": 209,
+   "games": 210,
    "spread": {
-    "bets": 45,
+    "bets": 46,
     "wins": 25,
-    "losses": 20,
+    "losses": 21,
     "pushes": 0,
-    "win_rate": 0.5556,
-    "roi": 0.0806,
-    "units": 3.63
+    "win_rate": 0.5435,
+    "roi": 0.0571,
+    "units": 2.63
    },
    "total": {
     "bets": 27,

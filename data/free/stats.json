@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-19T23:02:52.255587Z",
-  "checked_at": "2026-12-19T23:02:52.255587Z",
+  "as_of": "2026-12-20T01:46:43.194810Z",
+  "checked_at": "2026-12-20T01:46:43.194810Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -2965,7 +2965,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_15_SEA_PHI"
+      ]
     },
     {
       "team": "Pittsburgh Steelers",
@@ -3193,7 +3195,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 1,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_15_SEA_PHI"
+      ]
     },
     {
       "team": "San Francisco 49ers",
@@ -3863,7 +3867,9 @@
     "2026_14_TEN_DET",
     "2026_15_SF_LAC"
   ],
-  "missing_game_ids": [],
+  "missing_game_ids": [
+    "2026_15_SEA_PHI"
+  ],
   "metric_method": {
     "version": "nflverse-pbp-1",
     "season_type": "REG",
@@ -3875,12 +3881,8 @@
     "return_coverage": "Team-perspective EPA per punt/kickoff opportunity; provisional combined return/coverage metric",
     "opponent_adjusted": false
   },
-  "coverage_note": "Current-season nflverse play data for 209 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
+  "coverage_note": "Current-season nflverse play data for 209 completed games; 1 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
-    "784568b1df055bf7eb8780c110d5e910": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
-    },
     "5931eee49f5f2656a5344e1388a68816": {
       "neutral_site": false,
       "rest_days_difference": 0.0
@@ -3933,22 +3935,6 @@
       "neutral_site": false,
       "rest_days_difference": -3.0
     },
-    "3f226ec5402c6ec4d84a59be80c2fa67": {
-      "neutral_site": false,
-      "rest_days_difference": 1.0
-    },
-    "2828c07018dfafbe96aba205809cc7ac": {
-      "neutral_site": false,
-      "rest_days_difference": 1.0
-    },
-    "126f27c71e8130ef87de0d137e833d9b": {
-      "neutral_site": false,
-      "rest_days_difference": -1.0
-    },
-    "f1af9705dbd2bbe4f1555f080ad06ba2": {
-      "neutral_site": false,
-      "rest_days_difference": 1.0
-    },
     "ca8982dccb6c3ae01525800317287f02": {
       "neutral_site": false,
       "rest_days_difference": 0.0
@@ -3988,15 +3974,29 @@
     "fc7cce3ae7c73cc7151357829e11b6d5": {
       "neutral_site": false,
       "rest_days_difference": -4.0
+    },
+    "b1c4ec04c3398a9efa25492000858384": {
+      "neutral_site": false,
+      "rest_days_difference": 0.0
+    },
+    "nflverse-2026_16_HOU_PHI": {
+      "neutral_site": false,
+      "rest_days_difference": 1.0
+    },
+    "nflverse-2026_16_GB_CHI": {
+      "neutral_site": false,
+      "rest_days_difference": 1.0
+    },
+    "nflverse-2026_16_BUF_DEN": {
+      "neutral_site": false,
+      "rest_days_difference": -1.0
+    },
+    "nflverse-2026_16_LA_SEA": {
+      "neutral_site": false,
+      "rest_days_difference": 1.0
     }
   },
   "findings": [
-    {
-      "game_id": "784568b1df055bf7eb8780c110d5e910",
-      "title": "Current-season scores: Chicago Bears 13 games, 27.5 points for and 20.3 allowed per game; Buffalo Bills 13 games, 30.0 points for and 21.6 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
     {
       "game_id": "5931eee49f5f2656a5344e1388a68816",
       "title": "Current-season scores: Atlanta Falcons 13 games, 18.5 points for and 25.6 allowed per game; Washington Commanders 13 games, 22.1 points for and 23.5 allowed per game",
@@ -4076,30 +4076,6 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-      "title": "Current-season scores: Houston Texans 13 games, 24.2 points for and 21.5 allowed per game; Philadelphia Eagles 13 games, 18.8 points for and 26.2 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "2828c07018dfafbe96aba205809cc7ac",
-      "title": "Current-season scores: Green Bay Packers 13 games, 23.8 points for and 23.6 allowed per game; Chicago Bears 13 games, 27.5 points for and 20.3 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "title": "Current-season scores: Buffalo Bills 13 games, 30.0 points for and 21.6 allowed per game; Denver Broncos 13 games, 23.5 points for and 20.7 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-      "title": "Current-season scores: Los Angeles Rams 13 games, 22.8 points for and 18.8 allowed per game; Seattle Seahawks 13 games, 24.2 points for and 16.5 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
       "game_id": "ca8982dccb6c3ae01525800317287f02",
       "title": "Current-season scores: Cincinnati Bengals 13 games, 27.5 points for and 20.8 allowed per game; Indianapolis Colts 13 games, 20.6 points for and 25.5 allowed per game",
       "publisher": "nflverse schedule",
@@ -4156,6 +4132,36 @@
     {
       "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
       "title": "Current-season scores: San Francisco 49ers 14 games, 30.5 points for and 19.9 allowed per game; Kansas City Chiefs 13 games, 24.5 points for and 16.6 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "b1c4ec04c3398a9efa25492000858384",
+      "title": "Current-season scores: Jacksonville Jaguars 13 games, 27.7 points for and 17.2 allowed per game; Dallas Cowboys 13 games, 29.6 points for and 29.8 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "nflverse-2026_16_HOU_PHI",
+      "title": "Current-season scores: Houston Texans 13 games, 24.2 points for and 21.5 allowed per game; Philadelphia Eagles 14 games, 18.6 points for and 26.1 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "nflverse-2026_16_GB_CHI",
+      "title": "Current-season scores: Green Bay Packers 13 games, 23.8 points for and 23.6 allowed per game; Chicago Bears 13 games, 27.5 points for and 20.3 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "nflverse-2026_16_BUF_DEN",
+      "title": "Current-season scores: Buffalo Bills 13 games, 30.0 points for and 21.6 allowed per game; Denver Broncos 13 games, 23.5 points for and 20.7 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "nflverse-2026_16_LA_SEA",
+      "title": "Current-season scores: Los Angeles Rams 13 games, 22.8 points for and 18.8 allowed per game; Seattle Seahawks 14 games, 24.2 points for and 16.6 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
