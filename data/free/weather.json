@@ -1,18 +1,6 @@
 {
-  "checked_at": "2026-12-20T19:18:36Z",
+  "checked_at": "2026-12-20T23:30:17Z",
   "findings": [
-    {
-      "game_id": "77396e9d565860fbfd05779028223a8a",
-      "title": "SoFi Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "9f507007b9c0a7082c1471a5fa841336",
-      "title": "Allegiant Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
     {
       "game_id": "b34897a0368d570291d44e176c0c2331",
       "title": "U.S. Bank Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
@@ -27,7 +15,7 @@
     },
     {
       "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-      "title": "Kickoff forecast near Lincoln Financial Field: 53°F, wind 5 mph W, precipitation 21%",
+      "title": "Kickoff forecast near Lincoln Financial Field: 55°F, wind 5 mph SW, precipitation 64%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/PHI/50,76/forecast/hourly"
     },
@@ -68,5 +56,5 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
   ],
-  "coverage_note": "NWS hourly forecasts for 11 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
+  "coverage_note": "NWS hourly forecasts for 9 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
 }
