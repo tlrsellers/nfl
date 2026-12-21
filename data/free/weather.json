@@ -1,33 +1,33 @@
 {
-  "checked_at": "2026-12-21T05:33:12Z",
+  "checked_at": "2026-12-21T15:08:19Z",
   "findings": [
     {
       "game_id": "b2759105c27a25289ea1938f290c50fd",
-      "title": "Kickoff forecast near GEHA Field at Arrowhead Stadium: 59°F, wind 20 mph S, precipitation 0%",
+      "title": "Kickoff forecast near GEHA Field at Arrowhead Stadium: 60°F, wind 20 mph S, precipitation 0%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/EAX/47,48/forecast/hourly"
     },
     {
       "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-      "title": "Kickoff forecast near Lincoln Financial Field: 55°F, wind 5 mph SW, precipitation 64%",
+      "title": "Kickoff forecast near Lincoln Financial Field: 59°F, wind 10 mph SW, precipitation 76%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/PHI/50,76/forecast/hourly"
     },
     {
       "game_id": "2828c07018dfafbe96aba205809cc7ac",
-      "title": "Kickoff forecast near Soldier Field: 31°F, wind 15 mph WSW, precipitation 1%",
+      "title": "Kickoff forecast near Soldier Field: 29°F, wind 15 mph WSW, precipitation 2%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/LOT/76,72/forecast/hourly"
     },
     {
       "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "title": "Kickoff forecast near Empower Field at Mile High: 50°F, wind 3 mph W, precipitation 0%",
+      "title": "Kickoff forecast near Empower Field at Mile High: 50°F, wind 3 mph WSW, precipitation 0%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/BOU/62,62/forecast/hourly"
     },
     {
       "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-      "title": "Kickoff forecast near Lumen Field: 46°F, wind 6 mph S, precipitation 14%",
+      "title": "Kickoff forecast near Lumen Field: 46°F, wind 6 mph S, precipitation 18%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/SEW/124,67/forecast/hourly"
     },
@@ -44,11 +44,41 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
+      "game_id": "0f23afce92c2f0af28973c0a7533763e",
+      "title": "Kickoff forecast near M&T Bank Stadium: 49°F, wind 7 mph NW, precipitation 6%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/LWX/109,90/forecast/hourly"
+    },
+    {
+      "game_id": "74cb0e112d069cdbda1671ae85531f43",
+      "title": "Kickoff forecast near Acrisure Stadium: 41°F, wind 8 mph W, precipitation 21%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/PBZ/77,66/forecast/hourly"
+    },
+    {
       "game_id": "29425f5c68826d615277cf9be2b82e00",
       "title": "Allegiant Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+      "title": "Kickoff forecast near Hard Rock Stadium: 72°F, wind 12 mph N, precipitation 25%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/MFL/107,58/forecast/hourly"
+    },
+    {
+      "game_id": "669a7b568c2a64f9a136dadb0eda1da8",
+      "title": "Kickoff forecast near MetLife Stadium: 47°F, wind 5 mph NW, precipitation 15%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly"
+    },
+    {
+      "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "title": "Kickoff forecast near GEHA Field at Arrowhead Stadium: 45°F, wind 5 mph W, precipitation 0%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/EAX/47,48/forecast/hourly"
     }
   ],
-  "coverage_note": "NWS hourly forecasts for 8 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
+  "coverage_note": "NWS hourly forecasts for 13 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
 }
