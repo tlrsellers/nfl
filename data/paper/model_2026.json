@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "training_games": 208,
-  "training_max_week": 14,
-  "validation_games": 176,
+  "training_games": 223,
+  "training_max_week": 15,
+  "validation_games": 191,
   "validation_status": "unapproved",
   "walk_forward": [
     {
@@ -2468,73 +2468,283 @@
         "loss": 0.28582863284069515
       },
       "brier_three_outcome": 0.18061410697736574
+    },
+    {
+      "game_id": "2026_15_SF_LAC",
+      "week": 15,
+      "margin_prediction": -18.288944467338478,
+      "total_prediction": 48.28540438187222,
+      "actual_margin": -10,
+      "actual_total": 52,
+      "moneyline_probabilities": {
+        "win": 0.07075144643919917,
+        "push": 0.011214552421516366,
+        "loss": 0.9180340011392845
+      },
+      "brier_three_outcome": 0.011849958328488628
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "week": 15,
+      "margin_prediction": -14.85759190176732,
+      "total_prediction": 45.48223869379899,
+      "actual_margin": -8,
+      "actual_total": 42,
+      "moneyline_probabilities": {
+        "win": 0.11473655149663453,
+        "push": 0.015882805598320893,
+        "loss": 0.8693806429050446
+      },
+      "brier_three_outcome": 0.0304781562109134
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "week": 15,
+      "margin_prediction": -0.7316779252825858,
+      "total_prediction": 48.94199449139248,
+      "actual_margin": 6,
+      "actual_total": 62,
+      "moneyline_probabilities": {
+        "win": 0.4616103219210367,
+        "push": 0.031157816600410615,
+        "loss": 0.5072318614785527
+      },
+      "brier_three_outcome": 0.5481184162962722
+    },
+    {
+      "game_id": "2026_15_ATL_WAS",
+      "week": 15,
+      "margin_prediction": 8.64897734179177,
+      "total_prediction": 45.118352060927776,
+      "actual_margin": -1,
+      "actual_total": 43,
+      "moneyline_probabilities": {
+        "win": 0.7381491877061692,
+        "push": 0.024823934781584345,
+        "loss": 0.23702687751224644
+      },
+      "brier_three_outcome": 1.1276084366880306
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "week": 15,
+      "margin_prediction": 3.782295066757893,
+      "total_prediction": 43.7282082038033,
+      "actual_margin": 0,
+      "actual_total": 26,
+      "moneyline_probabilities": {
+        "win": 0.6013475136649066,
+        "push": 0.029872225617722625,
+        "loss": 0.3687802607173708
+      },
+      "brier_three_outcome": 1.438765611513648
+    },
+    {
+      "game_id": "2026_15_CIN_CAR",
+      "week": 15,
+      "margin_prediction": 0.039983979823860816,
+      "total_prediction": 54.49356070673406,
+      "actual_margin": 25,
+      "actual_total": 65,
+      "moneyline_probabilities": {
+        "win": 0.485642844313396,
+        "push": 0.031208746108302543,
+        "loss": 0.48314840957830146
+      },
+      "brier_three_outcome": 0.498969655117708
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "week": 15,
+      "margin_prediction": -6.392184602285131,
+      "total_prediction": 46.88592326331391,
+      "actual_margin": 8,
+      "actual_total": 34,
+      "moneyline_probabilities": {
+        "win": 0.2948375158101004,
+        "push": 0.02754100069644494,
+        "loss": 0.6776214834934546
+      },
+      "brier_three_outcome": 0.9571835107201021
+    },
+    {
+      "game_id": "2026_15_IND_TEN",
+      "week": 15,
+      "margin_prediction": -3.579839921225547,
+      "total_prediction": 48.04281655497025,
+      "actual_margin": 6,
+      "actual_total": 34,
+      "moneyline_probabilities": {
+        "win": 0.37477087382258856,
+        "push": 0.030008777485114324,
+        "loss": 0.5952203486922971
+      },
+      "brier_three_outcome": 0.7460992504441004
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "week": 15,
+      "margin_prediction": -5.795208410180744,
+      "total_prediction": 46.21234882844956,
+      "actual_margin": -6,
+      "actual_total": 26,
+      "moneyline_probabilities": {
+        "win": 0.31114967996633536,
+        "push": 0.0281610089817379,
+        "loss": 0.6606893110519267
+      },
+      "brier_three_outcome": 0.21273890940443857
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "week": 15,
+      "margin_prediction": 15.588039544059178,
+      "total_prediction": 47.46023493154178,
+      "actual_margin": 21,
+      "actual_total": 35,
+      "moneyline_probabilities": {
+        "win": 0.8811241381939489,
+        "push": 0.014837952518127917,
+        "loss": 0.10403790928792322
+      },
+      "brier_three_outcome": 0.025175521924063728
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "week": 15,
+      "margin_prediction": 9.558937201056402,
+      "total_prediction": 43.16776744380729,
+      "actual_margin": -12,
+      "actual_total": 52,
+      "moneyline_probabilities": {
+        "win": 0.7607922658496837,
+        "push": 0.023596785428192046,
+        "loss": 0.21561094872212416
+      },
+      "brier_three_outcome": 1.1946278638238461
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "week": 15,
+      "margin_prediction": 0.12311849560665866,
+      "total_prediction": 43.85910722150764,
+      "actual_margin": -21,
+      "actual_total": 49,
+      "moneyline_probabilities": {
+        "win": 0.4882366475641645,
+        "push": 0.031207451268732977,
+        "loss": 0.4805559011671025
+      },
+      "brier_three_outcome": 0.5091711008517055
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "week": 15,
+      "margin_prediction": -2.1703978927205556,
+      "total_prediction": 49.70258741578589,
+      "actual_margin": 7,
+      "actual_total": 53,
+      "moneyline_probabilities": {
+        "win": 0.4172412380490379,
+        "push": 0.03076227927629205,
+        "loss": 0.55199648267467
+      },
+      "brier_three_outcome": 0.645254209342098
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "week": 15,
+      "margin_prediction": -8.497633975481346,
+      "total_prediction": 46.93721219412963,
+      "actual_margin": -1,
+      "actual_total": 61,
+      "moneyline_probabilities": {
+        "win": 0.24069880684748912,
+        "push": 0.025021834170763757,
+        "loss": 0.7342793589817471
+      },
+      "brier_three_outcome": 0.1291694668662253
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "week": 15,
+      "margin_prediction": -1.2596308972645676,
+      "total_prediction": 42.49275287667416,
+      "actual_margin": -3,
+      "actual_total": 51,
+      "moneyline_probabilities": {
+        "win": 0.4452429188868027,
+        "push": 0.03105774536917494,
+        "loss": 0.5236993357440224
+      },
+      "brier_three_outcome": 0.42606816313694196
     }
   ],
-  "mean_three_outcome_moneyline_brier": 0.4529250242868295,
+  "mean_three_outcome_moneyline_brier": 0.4618643063096888,
   "margin": {
     "mean": [
-      -0.007990743747567614,
-      -0.04142836149582423,
-      -0.035621717767344255,
-      -0.0018058980411647108,
-      0.10329124871199931,
-      0.9567307692307693,
-      0.09134615384615384
+      -0.0673863681098133,
+      -0.08224752404869146,
+      -0.07762791513674323,
+      -0.0264740371480868,
+      0.1452257342842089,
+      0.9596412556053812,
+      0.1031390134529148
     ],
     "scale": [
-      2.0308944890024856,
-      2.0032787777465204,
-      1.8938987285150504,
-      1.8367934540002522,
-      1.5875844892007636,
-      0.20346253816825846,
-      2.8328977613622714
+      2.1080891509203057,
+      2.054616031266006,
+      2.0170139966801615,
+      1.9265156241730492,
+      1.5958716029527664,
+      0.19679917719723522,
+      2.813028467692332
     ],
     "coef": [
-      3.080545917861766,
-      1.6376367050986722,
-      3.3372890987182204,
-      0.33348806657246116,
-      0.2320743754494107,
-      0.5630037174769721,
-      2.267782985674285
+      3.170613074198939,
+      1.654484656813171,
+      3.168047918157511,
+      0.06335906481161589,
+      0.09891740143052502,
+      0.5909635387680475,
+      1.9509110337073217
     ],
-    "intercept": 1.0625,
-    "sigma": 12.77970516771219,
-    "walk_forward_rmse": 12.77970516771219
+    "intercept": 1.0403587443946187,
+    "sigma": 12.743643265067767,
+    "walk_forward_rmse": 12.743643265067767
   },
   "total": {
     "mean": [
-      -0.003079774598850389,
-      -0.006238013304933409,
-      0.014114108983448215,
-      0.00801290869490297,
-      -0.0031025120196181743,
-      0.9567307692307693,
-      1.5240384615384615
+      -0.00884601537110461,
+      -0.007709992821994228,
+      0.008286452381528897,
+      -0.0028301920550328633,
+      -0.00025557098341970905,
+      0.9596412556053812,
+      1.5022421524663676
     ],
     "scale": [
-      0.9990330155710138,
-      0.9746640418058983,
-      0.9983403949739728,
-      0.9739320612879157,
-      0.729291933804949,
-      0.20346253816825846,
-      2.389761622820427
+      1.0163354622380654,
+      0.9957556990674145,
+      0.996977011177982,
+      0.9742196214796386,
+      0.7710529732773979,
+      0.19679917719723522,
+      2.3805535766910833
     ],
     "coef": [
-      1.7511071206763138,
-      0.5867027724845139,
-      -2.755762903320562,
-      -0.35268983230323725,
-      0.5894694308064319,
-      0.49985820907810197,
-      -1.1979869564415184
+      1.8470784800378812,
+      0.8646558662532322,
+      -2.691636889181484,
+      -0.5410364055087539,
+      1.0225744472471852,
+      0.46560565565220846,
+      -1.1062560903557777
     ],
-    "intercept": 46.28365384615385,
-    "sigma": 14.568993322951854,
-    "walk_forward_rmse": 14.568993322951854
+    "intercept": 46.24215246636771,
+    "sigma": 14.343407367304728,
+    "walk_forward_rmse": 14.343407367304728
   },
-  "model_version": "paper-2026-w14-6ef6cd9df4",
+  "model_version": "paper-2026-w15-9f3ec4d939",
   "feature_origin": "reconstructed_earlier_week_statistics_no_historical_injury_adjustments"
 }
