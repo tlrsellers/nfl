@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T08:58:09Z",
+  "checked_at": "2026-12-25T16:32:53Z",
   "findings": [
     {
       "game_id": "2828c07018dfafbe96aba205809cc7ac",
@@ -15,7 +15,7 @@
     },
     {
       "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-      "title": "Kickoff forecast near Lumen Field: 47°F, wind 7 mph SSE, precipitation 3%",
+      "title": "Kickoff forecast near Lumen Field: 47°F, wind 5 mph S, precipitation 1%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/SEW/124,67/forecast/hourly"
     },
@@ -51,7 +51,7 @@
     },
     {
       "game_id": "669a7b568c2a64f9a136dadb0eda1da8",
-      "title": "Kickoff forecast near MetLife Stadium: 47°F, wind 2 mph SE, precipitation 14%",
+      "title": "Kickoff forecast near MetLife Stadium: 46°F, wind 2 mph SE, precipitation 11%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly"
     },
@@ -72,7 +72,13 @@
       "title": "Ford Field: enclosed roof listed in schedule; outdoor forecast not applied",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
+      "title": "Kickoff forecast near Paycor Stadium: 37°F, wind 1 mph E, precipitation 14%",
+      "publisher": "National Weather Service",
+      "url": "https://api.weather.gov/gridpoints/ILN/35,38/forecast/hourly"
     }
   ],
-  "coverage_note": "NWS hourly forecasts for 12 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
+  "coverage_note": "NWS hourly forecasts for 13 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
 }
