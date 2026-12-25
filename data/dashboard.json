@@ -1,349 +1,14 @@
 {
   "schema_version": 1,
-  "mode": "live",
-  "generated_at": "2026-12-25T19:41:47Z",
+  "mode": "snapshot",
+  "generated_at": "2026-12-25T21:57:05Z",
   "season": "2026",
   "coverage": {
-    "games": 28,
-    "markets": 84,
-    "analyzed": 28
+    "games": 27,
+    "markets": 78,
+    "analyzed": 27
   },
   "games": [
-    {
-      "id": "126f27c71e8130ef87de0d137e833d9b",
-      "away": "Buffalo Bills",
-      "home": "Denver Broncos",
-      "kickoff": "2026-12-25T21:30:00Z",
-      "status": "scheduled",
-      "score": null,
-      "head_to_head": [
-        {
-          "date": "2026-01-17",
-          "score": "Buffalo Bills 30\u2013Denver Broncos 33",
-          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
-          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-          "bovada_lines": []
-        },
-        {
-          "date": "2025-01-12",
-          "score": "Denver Broncos 7\u2013Buffalo Bills 31",
-          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
-          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-          "bovada_lines": []
-        },
-        {
-          "date": "2023-11-13",
-          "score": "Denver Broncos 24\u2013Buffalo Bills 22",
-          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
-          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-          "bovada_lines": []
-        },
-        {
-          "date": "2020-12-19",
-          "score": "Buffalo Bills 48\u2013Denver Broncos 19",
-          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
-          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-          "bovada_lines": []
-        },
-        {
-          "date": "2019-11-24",
-          "score": "Denver Broncos 3\u2013Buffalo Bills 20",
-          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
-          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-          "bovada_lines": []
-        }
-      ],
-      "evidence": [
-        {
-          "title": "Sleeper lists Alex Singleton (LB) as Out; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Greg Rousseau (DE) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Jonathon Cooper (DL) as Out; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Keleki Latu (TE) as Out; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Landon Jackson (DL) as Out; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Malcolm Roach (DT) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Mike McGlinchey (T) as Questionable; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Caleb Lohner (TE) as IR; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Dee Alford (DB) as IR; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Dorian Strong (CB) as PUP; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Frank Crum (OT) as IR; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sleeper lists Greg Gaines (DT) as IR; verify the official team report",
-          "url": "https://api.sleeper.app/v1/players/nfl",
-          "publisher": "Sleeper",
-          "published_at": null,
-          "role": "injuries"
-        },
-        {
-          "title": "Sources: Broncos' Singleton, NFL's leading tackler, has surgery, eyes playoffs",
-          "url": "https://www.espn.com/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs",
-          "publisher": "ESPN",
-          "published_at": "2026-12-25T19:16:56Z",
-          "role": "news"
-        },
-        {
-          "title": "Revenge game? No. 1 seed? Bills aren't feeding into hype ahead of Broncos matchup",
-          "url": "https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
-          "publisher": "ESPN",
-          "published_at": "2026-12-25T14:53:53Z",
-          "role": "news"
-        },
-        {
-          "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
-          "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-packers-bears-bills-broncos-nfl-christmas-day/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-25T17:16:11Z",
-          "role": "news"
-        },
-        {
-          "title": "Use DraftKings promo code to get $150 bonus bets for Packers-Bears, Bills-Broncos, Rams-Seahawks NFL Christmas",
-          "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-packers-bears-bills-broncos-rams-seahawks-nfl-christmas/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-25T17:14:53Z",
-          "role": "news"
-        },
-        {
-          "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL",
-          "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-packers-bears-bills-broncos-seahawks-rams-nfl/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-25T17:07:37Z",
-          "role": "news"
-        },
-        {
-          "title": "Use FanDuel promo code to get $150 in bonus bets on Bills vs. Broncos, Rams vs. Seahawks, NFL Christmas Day",
-          "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-on-bills-vs-broncos-rams-vs-seahawks-nfl-christmas-day/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-25T15:29:20Z",
-          "role": "news"
-        },
-        {
-          "title": "Bills vs. Broncos prediction: AFC's top seed on the line in Christmas Day showdown",
-          "url": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-25T14:28:57Z",
-          "role": "news"
-        },
-        {
-          "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
-          "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-24T19:16:38Z",
-          "role": "news"
-        },
-        {
-          "title": "NFL Week 16 picks: Our experts face off on Packers at Bears, Bills at Broncos and more",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-25T17:28:23Z",
-          "role": "news"
-        },
-        {
-          "title": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-23T14:20:51Z",
-          "role": "news"
-        },
-        {
-          "title": "Broncos elevate ILB Red Murdock, OLB Johnny Walker Jr. from practice squad",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-elevate-ilb-red-murdock-olb-johnny-walker-jr-from-practice-squad",
-          "publisher": "NBC Sports",
-          "published_at": "2026-12-24T22:19:32Z",
-          "role": "news"
-        },
-        {
-          "title": "Broncos OT Mike McGlinchey is questionable",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-ot-mike-mcglinchey-is-questionable",
-          "publisher": "NBC Sports",
-          "published_at": "2026-12-24T22:09:23Z",
-          "role": "news"
-        },
-        {
-          "title": "Kickoff forecast near Empower Field at Mile High: 50\u00b0F, wind 5 mph SW, precipitation 0%",
-          "url": "https://api.weather.gov/gridpoints/BOU/62,62/forecast/hourly",
-          "publisher": "National Weather Service",
-          "published_at": null,
-          "role": "weather"
-        },
-        {
-          "title": "Rest: Buffalo Bills 6 days; Denver Broncos 5 days. Away-city to venue: about 1,373 straight-line miles (not team itinerary).",
-          "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-          "publisher": "nflverse schedule",
-          "published_at": null,
-          "role": "travel"
-        },
-        {
-          "title": "Current-season scores: Buffalo Bills 14 games, 30.3 points for and 22.1 allowed per game; Denver Broncos 14 games, 24.1 points for and 21.4 allowed per game",
-          "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-          "publisher": "nflverse schedule",
-          "published_at": null,
-          "role": "stats"
-        }
-      ],
-      "scoring": {
-        "home": {
-          "team": "Denver Broncos",
-          "team_strength": 6.405483870967741,
-          "expected_lineup_units": {
-            "pass_offense": 6.245161290322581,
-            "rush_offense": 5.138709677419355,
-            "pass_defense": 6.8999999999999995,
-            "rush_defense": 6.719354838709677,
-            "special_teams": 7.238709677419355
-          },
-          "unit_adjustments": [],
-          "data_confidence": 7.8,
-          "status": "complete",
-          "category_matchups": {
-            "pass_offense": 6.741935483870968,
-            "rush_offense": 6.425806451612903,
-            "pass_defense": 4.585483870967742,
-            "rush_defense": 5.2064516129032254,
-            "special_teams": 5.47741935483871
-          },
-          "matchup_base": 5.722983870967742,
-          "situational_adjustment": 0.15000000000000002,
-          "weekly_matchup": 5.872983870967742
-        },
-        "away": {
-          "team": "Buffalo Bills",
-          "team_strength": 6.160483870967742,
-          "expected_lineup_units": {
-            "pass_offense": 8.729032258064516,
-            "rush_offense": 7.306451612903226,
-            "pass_defense": 3.7612903225806456,
-            "rush_defense": 3.2870967741935484,
-            "special_teams": 7.283870967741936
-          },
-          "unit_adjustments": [],
-          "data_confidence": 7.8,
-          "status": "complete",
-          "category_matchups": {
-            "pass_offense": 6.414516129032258,
-            "rush_offense": 5.7935483870967746,
-            "pass_defense": 4.258064516129032,
-            "rush_defense": 4.574193548387097,
-            "special_teams": 5.52258064516129
-          },
-          "matchup_base": 5.337983870967742,
-          "situational_adjustment": 0.05,
-          "weekly_matchup": 5.387983870967742
-        },
-        "matchup_difference_home_minus_away": 0.4850000000000003,
-        "scoring_version": "nfl-scoring-1.0"
-      },
-      "rating_side": "Denver Broncos",
-      "pass": 6.741935483870968,
-      "rush": 6.425806451612903,
-      "offense": 5.913225806451612,
-      "defense": 6.859856630824371,
-      "confidence": 7.8,
-      "summary": "Current-season play-data comparison. Passing/rushing advantages are from the home team's perspective. Special-teams baseline is provisional; verify injuries and expected lineups.",
-      "model": {
-        "nflverse_game_id": "2026_16_BUF_DEN",
-        "fair_home_margin": -4.6,
-        "fair_home_spread": 4.6,
-        "fair_total": 53.6,
-        "market_home_spread": 3.0,
-        "market_total": 53.0,
-        "anchor_source": "Bovada",
-        "spread_edge_points": -1.6,
-        "total_edge_points": 0.64,
-        "projected_home_points": 24.5,
-        "projected_away_points": 29.1
-      },
-      "paper_forecast": {
-        "game_id": "126f27c71e8130ef87de0d137e833d9b",
-        "nflverse_game_id": "2026_16_BUF_DEN",
-        "week": 16,
-        "home": "Denver Broncos",
-        "away": "Buffalo Bills",
-        "kickoff": "2026-12-25T21:30:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
-        "model_version": "paper-2026-w15-55041c3fb2",
-        "projection": {
-          "margin": 0.2081727945359706,
-          "total": 53.92148886659098,
-          "projected_home_points": 27.064830830563473,
-          "projected_away_points": 26.856658036027504,
-          "fair_home_spread": -0.2081727945359706,
-          "model_status": "provisional_unapproved"
-        },
-        "outcome_probabilities": {
-          "home": 0.4908606200711868,
-          "tie": 0.03130829759206144,
-          "away": 0.47783108233675176
-        },
-        "status": "paper_only_uncalibrated",
-        "origin": "prospective",
-        "injury_adjustments_applied": false
-      }
-    },
     {
       "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
       "away": "Los Angeles Rams",
@@ -474,17 +139,10 @@
           "role": "injuries"
         },
         {
-          "title": "Seahawks rule out RB Charbonnet, CB Jobe for Christmas game against Rams",
-          "url": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
-          "publisher": "ESPN",
-          "published_at": "2026-12-25T19:16:56Z",
-          "role": "news"
-        },
-        {
-          "title": "Can Sam Darnold and the Seahawks' offense stay hot in a pivotal matchup vs. the Rams?",
-          "url": "https://www.espn.com/nfl/story/_/id/50861825/nfl-seattle-seahawks-sam-darnold-offense-rams-week-16",
-          "publisher": "ESPN",
-          "published_at": "2026-12-24T17:29:56Z",
+          "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day",
+          "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/",
+          "publisher": "CBS Sports",
+          "published_at": "2026-12-25T20:20:00Z",
           "role": "news"
         },
         {
@@ -534,20 +192,6 @@
           "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
           "publisher": "NBC Sports",
           "published_at": "2026-12-25T14:18:23Z",
-          "role": "news"
-        },
-        {
-          "title": "Rams OLB Myles Garrett questionable",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-olb-myles-garrett-questionable",
-          "publisher": "NBC Sports",
-          "published_at": "2026-12-24T21:14:18Z",
-          "role": "news"
-        },
-        {
-          "title": "Seahawks rule out RB Zach Charbonnet",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-out-rb-zach-charbonnet",
-          "publisher": "NBC Sports",
-          "published_at": "2026-12-24T21:08:04Z",
           "role": "news"
         },
         {
@@ -640,7 +284,7 @@
         "market_total": 38.0,
         "anchor_source": "Bovada",
         "spread_edge_points": -1.69,
-        "total_edge_points": -0.21,
+        "total_edge_points": -0.22,
         "projected_home_points": 19.8,
         "projected_away_points": 18.0
       },
@@ -651,8 +295,8 @@
         "home": "Seattle Seahawks",
         "away": "Los Angeles Rams",
         "kickoff": "2026-12-26T01:15:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 7.162786466535683,
@@ -884,7 +528,7 @@
         "market_total": 53.5,
         "anchor_source": "Bovada",
         "spread_edge_points": -1.57,
-        "total_edge_points": 0.54,
+        "total_edge_points": 0.53,
         "projected_home_points": 22.0,
         "projected_away_points": 32.1
       },
@@ -895,8 +539,8 @@
         "home": "Indianapolis Colts",
         "away": "Cincinnati Bengals",
         "kickoff": "2026-12-26T21:30:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -0.13426322076178465,
@@ -1046,20 +690,6 @@
           "role": "injuries"
         },
         {
-          "title": "Bears debuting Rivalries and Vikings' 'Winter Warrior' top Week 16 uniforms",
-          "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
-          "publisher": "ESPN",
-          "published_at": "2026-12-24T23:31:16Z",
-          "role": "news"
-        },
-        {
-          "title": "NFL Week 16 picks, best bets: Jaguars steamroll Cowboys, Vikings and Browns bounce back",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-23T14:41:07Z",
-          "role": "news"
-        },
-        {
           "title": "After Texans' first win over Eagles, Vikings are the last team Houston hasn't beaten",
           "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-texans-first-win-over-eagles-vikings-are-the-last-team-houston-hasnt-beaten",
           "publisher": "NBC Sports",
@@ -1167,8 +797,8 @@
         "home": "Minnesota Vikings",
         "away": "Washington Commanders",
         "kickoff": "2026-12-27T01:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 6.317548656709723,
@@ -1318,10 +948,10 @@
           "role": "injuries"
         },
         {
-          "title": "Cardinals activate RB Love from IR, setting stage for possible Sunday return",
-          "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
-          "publisher": "ESPN",
-          "published_at": "2026-12-25T19:16:56Z",
+          "title": "Jeremiyah Love will play for the Cardinals on Sunday",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-will-play-for-the-cardinals-on-sunday",
+          "publisher": "NBC Sports",
+          "published_at": "2026-12-25T20:31:46Z",
           "role": "news"
         },
         {
@@ -1414,7 +1044,7 @@
         "market_total": 45.0,
         "anchor_source": "Bovada",
         "spread_edge_points": -0.79,
-        "total_edge_points": 1.31,
+        "total_edge_points": 1.32,
         "projected_home_points": 26.0,
         "projected_away_points": 20.3
       },
@@ -1425,8 +1055,8 @@
         "home": "New Orleans Saints",
         "away": "Arizona Cardinals",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 5.10678960436997,
@@ -1676,8 +1306,8 @@
         "home": "Atlanta Falcons",
         "away": "Tampa Bay Buccaneers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -8.401262993630038,
@@ -1834,10 +1464,10 @@
           "role": "news"
         },
         {
-          "title": "NFL Week 16 picks, best bets: Jaguars steamroll Cowboys, Vikings and Browns bounce back",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-23T14:41:07Z",
+          "title": "Mike Green ruled out, Kyle Hamilton listed as questionable for Ravens",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-green-ruled-out-kyle-hamilton-listed-as-questionable-for-ravens",
+          "publisher": "NBC Sports",
+          "published_at": "2026-12-25T20:23:39Z",
           "role": "news"
         },
         {
@@ -1930,9 +1560,9 @@
         "market_total": 41.5,
         "anchor_source": "Bovada",
         "spread_edge_points": 1.16,
-        "total_edge_points": 0.57,
+        "total_edge_points": 0.56,
         "projected_home_points": 23.1,
-        "projected_away_points": 19.0
+        "projected_away_points": 18.9
       },
       "paper_forecast": {
         "game_id": "0f23afce92c2f0af28973c0a7533763e",
@@ -1941,8 +1571,8 @@
         "home": "Baltimore Ravens",
         "away": "Cleveland Browns",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -3.315898993456642,
@@ -2192,8 +1822,8 @@
         "home": "Pittsburgh Steelers",
         "away": "Carolina Panthers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -3.3228539962733192,
@@ -2432,7 +2062,7 @@
         "market_total": 42.0,
         "anchor_source": "Bovada",
         "spread_edge_points": -0.65,
-        "total_edge_points": 0.12,
+        "total_edge_points": 0.13,
         "projected_home_points": 18.7,
         "projected_away_points": 23.4
       },
@@ -2443,8 +2073,8 @@
         "home": "Miami Dolphins",
         "away": "Los Angeles Chargers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -1.8761759528891204,
@@ -2601,21 +2231,14 @@
           "role": "news"
         },
         {
-          "title": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
-          "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-23T14:41:31Z",
+          "title": "Patriots list Tommy DeVito, Rhamondre Stevenson as questionable",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-list-tommy-devito-rhamondre-stevenson-as-questionable",
+          "publisher": "NBC Sports",
+          "published_at": "2026-12-25T21:42:59Z",
           "role": "news"
         },
         {
-          "title": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-23T14:20:51Z",
-          "role": "news"
-        },
-        {
-          "title": "Kickoff forecast near MetLife Stadium: 46\u00b0F, wind 2 mph SE, precipitation 11%",
+          "title": "Kickoff forecast near MetLife Stadium: 46\u00b0F, wind 7 mph SE, precipitation 11%",
           "url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly",
           "publisher": "National Weather Service",
           "published_at": null,
@@ -2704,7 +2327,7 @@
         "market_total": 41.5,
         "anchor_source": "Bovada",
         "spread_edge_points": 1.36,
-        "total_edge_points": -0.48,
+        "total_edge_points": -0.49,
         "projected_home_points": 22.7,
         "projected_away_points": 18.3
       },
@@ -2715,8 +2338,8 @@
         "home": "New York Jets",
         "away": "New England Patriots",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 1.9052975272573096,
@@ -2934,7 +2557,7 @@
         "market_total": 51.5,
         "anchor_source": "Bovada",
         "spread_edge_points": -0.29,
-        "total_edge_points": 0.64,
+        "total_edge_points": 0.65,
         "projected_home_points": 27.4,
         "projected_away_points": 24.7
       },
@@ -2945,8 +2568,8 @@
         "home": "Las Vegas Raiders",
         "away": "Tennessee Titans",
         "kickoff": "2026-12-27T21:05:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -0.6740206935192345,
@@ -3096,13 +2719,6 @@
           "role": "injuries"
         },
         {
-          "title": "Can any team beat the 49ers in the playoffs? Barnwell sizes up 12 other Super Bowl contenders",
-          "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
-          "publisher": "ESPN",
-          "published_at": "2026-12-23T23:24:26Z",
-          "role": "news"
-        },
-        {
           "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
           "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
           "publisher": "CBS Sports",
@@ -3128,20 +2744,6 @@
           "url": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams/",
           "publisher": "CBS Sports",
           "published_at": "2026-12-24T14:13:22Z",
-          "role": "news"
-        },
-        {
-          "title": "Mike Evans, Deebo Samuel remain out of 49ers practice",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-remain-out-of-49ers-practice",
-          "publisher": "NBC Sports",
-          "published_at": "2026-12-24T23:43:29Z",
-          "role": "news"
-        },
-        {
-          "title": "Chiefs C Creed Humphrey remains out of practice",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-remains-out-of-practice",
-          "publisher": "NBC Sports",
-          "published_at": "2026-12-24T22:33:45Z",
           "role": "news"
         },
         {
@@ -3245,8 +2847,8 @@
         "home": "Kansas City Chiefs",
         "away": "San Francisco 49ers",
         "kickoff": "2026-12-27T21:25:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -6.331364146965322,
@@ -3410,13 +3012,6 @@
           "role": "news"
         },
         {
-          "title": "NFL Week 16 picks, best bets: Jaguars steamroll Cowboys, Vikings and Browns bounce back",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-23T14:41:07Z",
-          "role": "news"
-        },
-        {
           "title": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
           "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/university-of-new-mexico-finds-cowboys-game-plan-before-bowl-game-at-the-ford-center",
           "publisher": "NBC Sports",
@@ -3506,7 +3101,7 @@
         "market_total": 55.0,
         "anchor_source": "Bovada",
         "spread_edge_points": 0.78,
-        "total_edge_points": 0.31,
+        "total_edge_points": 0.3,
         "projected_home_points": 26.0,
         "projected_away_points": 29.3
       },
@@ -3517,8 +3112,8 @@
         "home": "Dallas Cowboys",
         "away": "Jacksonville Jaguars",
         "kickoff": "2026-12-28T01:20:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -3.329749531000358,
@@ -3668,20 +3263,6 @@
           "role": "injuries"
         },
         {
-          "title": "Lions' St. Brown hopes to play through broken rib with NFC North up for grabs",
-          "url": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants",
-          "publisher": "ESPN",
-          "published_at": "2026-12-25T19:16:56Z",
-          "role": "news"
-        },
-        {
-          "title": "Giants tear-jerker? 'Mr. Irrelevant' movie hits home",
-          "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
-          "publisher": "ESPN",
-          "published_at": "2026-12-24T23:31:16Z",
-          "role": "news"
-        },
-        {
           "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
           "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
           "publisher": "CBS Sports",
@@ -3689,17 +3270,10 @@
           "role": "news"
         },
         {
-          "title": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
-          "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
-          "publisher": "CBS Sports",
-          "published_at": "2026-12-23T14:41:31Z",
-          "role": "news"
-        },
-        {
-          "title": "Amon-Ra St. Brown: Lions pay me a lot of money, I'll try to play through broken rib",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-lions-pay-me-a-lot-of-money-ill-try-to-play-through-broken-rib",
+          "title": "Lions clinch playoff berth due to Packers loss",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-clinch-playoff-berth-due-to-packers-loss",
           "publisher": "NBC Sports",
-          "published_at": "2026-12-24T21:54:18Z",
+          "published_at": "2026-12-25T21:33:26Z",
           "role": "news"
         },
         {
@@ -3792,7 +3366,7 @@
         "market_total": 50.0,
         "anchor_source": "Bovada",
         "spread_edge_points": 1.75,
-        "total_edge_points": 1.48,
+        "total_edge_points": 1.47,
         "projected_home_points": 29.6,
         "projected_away_points": 21.9
       },
@@ -3803,8 +3377,8 @@
         "home": "Detroit Lions",
         "away": "New York Giants",
         "kickoff": "2026-12-29T01:15:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 9.406857799977416,
@@ -3954,6 +3528,13 @@
           "role": "injuries"
         },
         {
+          "title": "Mike Green ruled out, Kyle Hamilton listed as questionable for Ravens",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-green-ruled-out-kyle-hamilton-listed-as-questionable-for-ravens",
+          "publisher": "NBC Sports",
+          "published_at": "2026-12-25T20:23:39Z",
+          "role": "news"
+        },
+        {
           "title": "Kickoff forecast near Paycor Stadium: 38\u00b0F, wind 0 mph , precipitation 9%",
           "url": "https://api.weather.gov/gridpoints/ILN/35,38/forecast/hourly",
           "publisher": "National Weather Service",
@@ -4054,8 +3635,8 @@
         "home": "Cincinnati Bengals",
         "away": "Baltimore Ravens",
         "kickoff": "2027-01-01T01:15:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 2.680333644922091,
@@ -4082,8 +3663,73 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "status": "scheduled",
       "score": null,
-      "head_to_head": [],
-      "evidence": [],
+      "head_to_head": [
+        {
+          "date": "2022-09-11",
+          "score": "Jacksonville Jaguars 22\u2013Washington Commanders 28",
+          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
+          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "bovada_lines": []
+        },
+        {
+          "date": "2018-12-16",
+          "score": "Washington Commanders 16\u2013Jacksonville Jaguars 13",
+          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
+          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "bovada_lines": []
+        },
+        {
+          "date": "2014-09-14",
+          "score": "Jacksonville Jaguars 10\u2013Washington Commanders 41",
+          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
+          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "bovada_lines": []
+        },
+        {
+          "date": "2010-12-26",
+          "score": "Washington Commanders 20\u2013Jacksonville Jaguars 17",
+          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
+          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "bovada_lines": []
+        },
+        {
+          "date": "2006-10-01",
+          "score": "Jacksonville Jaguars 30\u2013Washington Commanders 36",
+          "performance": "Score source: nflverse. Historical Bovada lines and individual performances unavailable.",
+          "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "bovada_lines": []
+        }
+      ],
+      "evidence": [
+        {
+          "title": "NFL odds, picks, predictions: Week 16 parlays for favorites, underdogs includes Jaguars, Chiefs",
+          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-16-parlays-for-favorites-underdogs-includes-jaguars-chiefs/",
+          "publisher": "CBS Sports",
+          "published_at": "2026-12-24T21:55:53Z",
+          "role": "news"
+        },
+        {
+          "title": "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night Football'",
+          "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
+          "publisher": "CBS Sports",
+          "published_at": "2026-12-24T20:42:15Z",
+          "role": "news"
+        },
+        {
+          "title": "Rest: Washington Commanders 7 days; Jacksonville Jaguars 6 days. Away-city to venue: about 652 straight-line miles (not team itinerary).",
+          "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "publisher": "nflverse schedule",
+          "published_at": null,
+          "role": "travel"
+        },
+        {
+          "title": "Current-season scores: Washington Commanders 14 games, 22.0 points for and 23.4 allowed per game; Jacksonville Jaguars 14 games, 26.9 points for and 16.6 allowed per game",
+          "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "publisher": "nflverse schedule",
+          "published_at": null,
+          "role": "stats"
+        }
+      ],
       "scoring": {
         "home": {
           "team": "Jacksonville Jaguars",
@@ -4106,8 +3752,8 @@
             "special_teams": 6.143548387096773
           },
           "matchup_base": 6.451209677419355,
-          "situational_adjustment": 0.0,
-          "weekly_matchup": 6.451209677419355
+          "situational_adjustment": 0.15000000000000002,
+          "weekly_matchup": 6.601209677419355
         },
         "away": {
           "team": "Washington Commanders",
@@ -4130,10 +3776,10 @@
             "special_teams": 4.856451612903227
           },
           "matchup_base": 4.434758064516129,
-          "situational_adjustment": 0.0,
-          "weekly_matchup": 4.434758064516129
+          "situational_adjustment": 0.05,
+          "weekly_matchup": 4.484758064516129
         },
-        "matchup_difference_home_minus_away": 2.016451612903226,
+        "matchup_difference_home_minus_away": 2.1164516129032265,
         "scoring_version": "nfl-scoring-1.0"
       },
       "rating_side": "Jacksonville Jaguars",
@@ -4163,21 +3809,21 @@
         "home": "Jacksonville Jaguars",
         "away": "Washington Commanders",
         "kickoff": "2027-01-02T21:30:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
-          "margin": 9.213242773676562,
-          "total": 42.623740791653255,
-          "projected_home_points": 25.91849178266491,
-          "projected_away_points": 16.705249008988346,
-          "fair_home_spread": -9.213242773676562,
+          "margin": 8.497373239900858,
+          "total": 42.15817296829159,
+          "projected_home_points": 25.327773104096224,
+          "projected_away_points": 16.830399864195364,
+          "fair_home_spread": -8.497373239900858,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.7530335990443582,
-          "tie": 0.02410824640312903,
-          "away": 0.22285815455251273
+          "home": 0.7349537970934006,
+          "tie": 0.025068366753652094,
+          "away": 0.23997783615294727
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -4272,8 +3918,8 @@
         "home": "Los Angeles Chargers",
         "away": "Kansas City Chiefs",
         "kickoff": "2027-01-03T01:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -14.176194464888907,
@@ -4381,8 +4027,8 @@
         "home": "Atlanta Falcons",
         "away": "New Orleans Saints",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -3.890222561661754,
@@ -4470,19 +4116,6 @@
       "defense": 2.5996415770609316,
       "confidence": 7.8,
       "summary": "Current-season play-data comparison. Passing/rushing advantages are from the home team's perspective. Special-teams baseline is provisional; verify injuries and expected lineups.",
-      "model": {
-        "nflverse_game_id": "2026_17_BUF_MIA",
-        "fair_home_margin": -16.97,
-        "fair_home_spread": 17.0,
-        "fair_total": 46.9,
-        "market_home_spread": 15.5,
-        "market_total": 46.5,
-        "anchor_source": "nflverse consensus",
-        "spread_edge_points": -1.47,
-        "total_edge_points": 0.43,
-        "projected_home_points": 15.0,
-        "projected_away_points": 32.0
-      },
       "paper_forecast": {
         "game_id": "d9a186d988a3ede2a33e504f4890fe52",
         "nflverse_game_id": "2026_17_BUF_MIA",
@@ -4490,8 +4123,8 @@
         "home": "Miami Dolphins",
         "away": "Buffalo Bills",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -13.192304803057324,
@@ -4588,7 +4221,7 @@
         "market_total": 46.5,
         "anchor_source": "nflverse consensus",
         "spread_edge_points": -0.18,
-        "total_edge_points": 0.52,
+        "total_edge_points": 0.51,
         "projected_home_points": 21.7,
         "projected_away_points": 25.3
       },
@@ -4599,8 +4232,8 @@
         "home": "Carolina Panthers",
         "away": "Seattle Seahawks",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -2.243288949387251,
@@ -4697,7 +4330,7 @@
         "market_total": 40.5,
         "anchor_source": "nflverse consensus",
         "spread_edge_points": -0.32,
-        "total_edge_points": 0.93,
+        "total_edge_points": 0.92,
         "projected_home_points": 23.6,
         "projected_away_points": 17.9
       },
@@ -4708,8 +4341,8 @@
         "home": "Cleveland Browns",
         "away": "Indianapolis Colts",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 6.657732862281893,
@@ -4806,7 +4439,7 @@
         "market_total": 52.5,
         "anchor_source": "nflverse consensus",
         "spread_edge_points": 1.74,
-        "total_edge_points": -0.17,
+        "total_edge_points": -0.18,
         "projected_home_points": 28.3,
         "projected_away_points": 24.0
       },
@@ -4817,8 +4450,8 @@
         "home": "Dallas Cowboys",
         "away": "New York Giants",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 3.0802822570657282,
@@ -4926,8 +4559,8 @@
         "home": "Tampa Bay Buccaneers",
         "away": "Los Angeles Rams",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 0.757496922047903,
@@ -5024,7 +4657,7 @@
         "market_total": 42.5,
         "anchor_source": "nflverse consensus",
         "spread_edge_points": 1.33,
-        "total_edge_points": 0.19,
+        "total_edge_points": 0.18,
         "projected_home_points": 20.3,
         "projected_away_points": 22.4
       },
@@ -5035,8 +4668,8 @@
         "home": "New York Jets",
         "away": "Minnesota Vikings",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -1.0081413401915125,
@@ -5144,8 +4777,8 @@
         "home": "Tennessee Titans",
         "away": "Pittsburgh Steelers",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -0.7145377189361357,
@@ -5253,8 +4886,8 @@
         "home": "Arizona Cardinals",
         "away": "Las Vegas Raiders",
         "kickoff": "2027-01-03T21:05:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -0.5944965501196069,
@@ -5351,7 +4984,7 @@
         "market_total": 46.5,
         "anchor_source": "nflverse consensus",
         "spread_edge_points": 2.88,
-        "total_edge_points": 0.18,
+        "total_edge_points": 0.17,
         "projected_home_points": 33.0,
         "projected_away_points": 13.6
       },
@@ -5362,8 +4995,8 @@
         "home": "San Francisco 49ers",
         "away": "Philadelphia Eagles",
         "kickoff": "2027-01-03T21:05:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 19.812631431960178,
@@ -5451,19 +5084,6 @@
       "defense": 6.29032258064516,
       "confidence": 7.8,
       "summary": "Current-season play-data comparison. Passing/rushing advantages are from the home team's perspective. Special-teams baseline is provisional; verify injuries and expected lineups.",
-      "model": {
-        "nflverse_game_id": "2026_17_DEN_NE",
-        "fair_home_margin": -2.68,
-        "fair_home_spread": 2.7,
-        "fair_total": 39.5,
-        "market_home_spread": 3.5,
-        "market_total": 39.5,
-        "anchor_source": "nflverse consensus",
-        "spread_edge_points": 0.82,
-        "total_edge_points": -0.03,
-        "projected_home_points": 18.4,
-        "projected_away_points": 21.1
-      },
       "paper_forecast": {
         "game_id": "f62dba1e231083f489c391271a1f171c",
         "nflverse_game_id": "2026_17_DEN_NE",
@@ -5471,8 +5091,8 @@
         "home": "New England Patriots",
         "away": "Denver Broncos",
         "kickoff": "2027-01-04T01:20:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -1.3816895743924298,
@@ -5495,138 +5115,6 @@
   ],
   "markets": [
     {
-      "id": "a4f538540f518f61effb",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Moneyline",
-      "selection": "Buffalo Bills",
-      "line": null,
-      "odds": -168,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
-      "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
-      "sportsbook": "Bovada",
-      "model": {
-        "market": "moneyline",
-        "p_win": 0.6381,
-        "p_push": 0.0029,
-        "p_loss": 0.359,
-        "ev": 0.0208,
-        "conservative_ev": -0.0111,
-        "value_score": 1,
-        "break_even": 0.6269
-      }
-    },
-    {
-      "id": "4dd195f3d24a57961d89",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Moneyline",
-      "selection": "Denver Broncos",
-      "line": null,
-      "odds": 143,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
-      "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
-      "sportsbook": "Bovada",
-      "model": {
-        "market": "moneyline",
-        "p_win": 0.359,
-        "p_push": 0.0029,
-        "p_loss": 0.6381,
-        "ev": -0.1247,
-        "conservative_ev": -0.1733,
-        "value_score": 1,
-        "break_even": 0.4115
-      }
-    },
-    {
-      "id": "7901295890b02d281660",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Spread",
-      "selection": "Buffalo Bills",
-      "line": -3.0,
-      "odds": -108,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
-      "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
-      "sportsbook": "Bovada",
-      "model": {
-        "market": "spread",
-        "p_win": 0.501,
-        "p_push": 0.0925,
-        "p_loss": 0.4065,
-        "ev": 0.0574,
-        "conservative_ev": 0.0188,
-        "value_score": 3,
-        "break_even": 0.5192
-      }
-    },
-    {
-      "id": "3b68c2ad5abc37bc41b0",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Spread",
-      "selection": "Denver Broncos",
-      "line": 3.0,
-      "odds": -112,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
-      "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
-      "sportsbook": "Bovada",
-      "model": {
-        "market": "spread",
-        "p_win": 0.4065,
-        "p_push": 0.0925,
-        "p_loss": 0.501,
-        "ev": -0.138,
-        "conservative_ev": -0.1759,
-        "value_score": 1,
-        "break_even": 0.5283
-      }
-    },
-    {
-      "id": "a649dc0b734fa5351fb1",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Total",
-      "selection": "Over",
-      "line": 53.0,
-      "odds": -108,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
-      "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
-      "sportsbook": "Bovada",
-      "model": {
-        "market": "total",
-        "p_win": 0.5156,
-        "p_push": 0.0296,
-        "p_loss": 0.4548,
-        "ev": 0.0225,
-        "conservative_ev": -0.016,
-        "value_score": 1,
-        "break_even": 0.5192
-      }
-    },
-    {
-      "id": "13d2d3e9d3534486a638",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Total",
-      "selection": "Under",
-      "line": 53.0,
-      "odds": -112,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
-      "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
-      "sportsbook": "Bovada",
-      "model": {
-        "market": "total",
-        "p_win": 0.4548,
-        "p_push": 0.0296,
-        "p_loss": 0.5156,
-        "ev": -0.1095,
-        "conservative_ev": -0.1473,
-        "value_score": 1,
-        "break_even": 0.5283
-      }
-    },
-    {
       "id": "b4a1e2877ec8e547380b",
       "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
       "category": "Moneyline",
@@ -5634,16 +5122,16 @@
       "line": null,
       "odds": 165,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.4451,
+        "p_win": 0.445,
         "p_push": 0.0042,
-        "p_loss": 0.5506,
-        "ev": 0.1838,
-        "conservative_ev": 0.1308,
+        "p_loss": 0.5507,
+        "ev": 0.1836,
+        "conservative_ev": 0.1306,
         "value_score": 10,
         "break_even": 0.3774
       }
@@ -5656,16 +5144,16 @@
       "line": null,
       "odds": -190,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.5506,
+        "p_win": 0.5507,
         "p_push": 0.0042,
-        "p_loss": 0.4451,
-        "ev": -0.1553,
-        "conservative_ev": -0.1858,
+        "p_loss": 0.445,
+        "ev": -0.1552,
+        "conservative_ev": -0.1857,
         "value_score": 1,
         "break_even": 0.6552
       }
@@ -5678,16 +5166,16 @@
       "line": 3.5,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.5854,
+        "p_win": 0.5855,
         "p_push": 0,
-        "p_loss": 0.4146,
-        "ev": 0.1275,
-        "conservative_ev": 0.089,
+        "p_loss": 0.4145,
+        "ev": 0.1276,
+        "conservative_ev": 0.0891,
         "value_score": 9,
         "break_even": 0.5192
       }
@@ -5700,16 +5188,16 @@
       "line": -3.5,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4146,
+        "p_win": 0.4145,
         "p_push": 0,
-        "p_loss": 0.5854,
-        "ev": -0.2153,
-        "conservative_ev": -0.2531,
+        "p_loss": 0.5855,
+        "ev": -0.2154,
+        "conservative_ev": -0.2533,
         "value_score": 1,
         "break_even": 0.5283
       }
@@ -5722,7 +5210,7 @@
       "line": 38.0,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5744,7 +5232,7 @@
       "line": 38.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5766,7 +5254,7 @@
       "line": null,
       "odds": -410,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5788,7 +5276,7 @@
       "line": null,
       "odds": 315,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5810,7 +5298,7 @@
       "line": -8.5,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5832,7 +5320,7 @@
       "line": 8.5,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5854,7 +5342,7 @@
       "line": 53.5,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5876,7 +5364,7 @@
       "line": 53.5,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5898,7 +5386,7 @@
       "line": null,
       "odds": -350,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5920,7 +5408,7 @@
       "line": null,
       "odds": 275,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5942,7 +5430,7 @@
       "line": -7.0,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5964,7 +5452,7 @@
       "line": 7.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -5986,12 +5474,12 @@
       "line": 43.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "total",
-        "p_win": 0.5205,
+        "p_win": 0.5204,
         "p_push": 0.0399,
         "p_loss": 0.4397,
         "ev": 0.0422,
@@ -6008,14 +5496,14 @@
       "line": 43.0,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "total",
         "p_win": 0.4397,
         "p_push": 0.0399,
-        "p_loss": 0.5205,
+        "p_loss": 0.5204,
         "ev": -0.1279,
         "conservative_ev": -0.1657,
         "value_score": 1,
@@ -6030,7 +5518,7 @@
       "line": null,
       "odds": 225,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6038,8 +5526,8 @@
         "p_win": 0.2907,
         "p_push": 0.0039,
         "p_loss": 0.7054,
-        "ev": -0.0513,
-        "conservative_ev": -0.1163,
+        "ev": -0.0514,
+        "conservative_ev": -0.1164,
         "value_score": 1,
         "break_even": 0.3077
       }
@@ -6052,7 +5540,7 @@
       "line": null,
       "odds": -275,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6061,7 +5549,7 @@
         "p_push": 0.0039,
         "p_loss": 0.2907,
         "ev": -0.0342,
-        "conservative_ev": -0.0615,
+        "conservative_ev": -0.0614,
         "value_score": 1,
         "break_even": 0.7333
       }
@@ -6074,7 +5562,7 @@
       "line": 6.5,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6083,7 +5571,7 @@
         "p_push": 0,
         "p_loss": 0.4684,
         "ev": 0.0062,
-        "conservative_ev": -0.0317,
+        "conservative_ev": -0.0316,
         "value_score": 1,
         "break_even": 0.5283
       }
@@ -6096,7 +5584,7 @@
       "line": -6.5,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6104,8 +5592,8 @@
         "p_win": 0.4684,
         "p_push": 0,
         "p_loss": 0.5316,
-        "ev": -0.0978,
-        "conservative_ev": -0.1363,
+        "ev": -0.0979,
+        "conservative_ev": -0.1364,
         "value_score": 1,
         "break_even": 0.5192
       }
@@ -6118,16 +5606,16 @@
       "line": 45.0,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "total",
-        "p_win": 0.501,
+        "p_win": 0.5008,
         "p_push": 0.0253,
-        "p_loss": 0.4737,
-        "ev": -0.0263,
-        "conservative_ev": -0.0642,
+        "p_loss": 0.474,
+        "ev": -0.0269,
+        "conservative_ev": -0.0647,
         "value_score": 1,
         "break_even": 0.5283
       }
@@ -6140,16 +5628,16 @@
       "line": 45.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "total",
-        "p_win": 0.4737,
+        "p_win": 0.474,
         "p_push": 0.0253,
-        "p_loss": 0.501,
-        "ev": -0.0624,
-        "conservative_ev": -0.101,
+        "p_loss": 0.5008,
+        "ev": -0.0619,
+        "conservative_ev": -0.1004,
         "value_score": 1,
         "break_even": 0.5192
       }
@@ -6162,16 +5650,16 @@
       "line": null,
       "odds": 135,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.419,
+        "p_win": 0.4188,
         "p_push": 0.0046,
-        "p_loss": 0.5764,
-        "ev": -0.0108,
-        "conservative_ev": -0.0578,
+        "p_loss": 0.5766,
+        "ev": -0.0112,
+        "conservative_ev": -0.0582,
         "value_score": 1,
         "break_even": 0.4255
       }
@@ -6184,16 +5672,16 @@
       "line": null,
       "odds": -160,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.5764,
+        "p_win": 0.5766,
         "p_push": 0.0046,
-        "p_loss": 0.419,
-        "ev": -0.0587,
-        "conservative_ev": -0.0912,
+        "p_loss": 0.4188,
+        "ev": -0.0585,
+        "conservative_ev": -0.091,
         "value_score": 1,
         "break_even": 0.6154
       }
@@ -6206,16 +5694,16 @@
       "line": 3.0,
       "odds": -115,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4744,
+        "p_win": 0.4746,
         "p_push": 0.0872,
-        "p_loss": 0.4383,
-        "ev": -0.0258,
-        "conservative_ev": -0.0632,
+        "p_loss": 0.4382,
+        "ev": -0.0254,
+        "conservative_ev": -0.0628,
         "value_score": 1,
         "break_even": 0.5349
       }
@@ -6228,16 +5716,16 @@
       "line": -3.0,
       "odds": -105,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4383,
+        "p_win": 0.4382,
         "p_push": 0.0872,
-        "p_loss": 0.4744,
-        "ev": -0.057,
-        "conservative_ev": -0.096,
+        "p_loss": 0.4746,
+        "ev": -0.0574,
+        "conservative_ev": -0.0964,
         "value_score": 1,
         "break_even": 0.5122
       }
@@ -6250,7 +5738,7 @@
       "line": 42.5,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6272,7 +5760,7 @@
       "line": 42.5,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6294,16 +5782,16 @@
       "line": null,
       "odds": -178,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.6274,
+        "p_win": 0.6277,
         "p_push": 0.003,
-        "p_loss": 0.3696,
-        "ev": -0.0171,
-        "conservative_ev": -0.0483,
+        "p_loss": 0.3693,
+        "ev": -0.0167,
+        "conservative_ev": -0.0479,
         "value_score": 1,
         "break_even": 0.6403
       }
@@ -6316,16 +5804,16 @@
       "line": null,
       "odds": 153,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.3696,
+        "p_win": 0.3693,
         "p_push": 0.003,
-        "p_loss": 0.6274,
-        "ev": -0.062,
-        "conservative_ev": -0.1126,
+        "p_loss": 0.6277,
+        "ev": -0.0626,
+        "conservative_ev": -0.1132,
         "value_score": 1,
         "break_even": 0.3953
       }
@@ -6338,16 +5826,16 @@
       "line": -3.0,
       "odds": -117,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4912,
-        "p_push": 0.0919,
-        "p_loss": 0.4169,
-        "ev": 0.0029,
-        "conservative_ev": -0.0342,
+        "p_win": 0.4909,
+        "p_push": 0.0918,
+        "p_loss": 0.4173,
+        "ev": 0.0023,
+        "conservative_ev": -0.0348,
         "value_score": 1,
         "break_even": 0.5392
       }
@@ -6360,16 +5848,16 @@
       "line": 3.0,
       "odds": -103,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4169,
-        "p_push": 0.0919,
-        "p_loss": 0.4912,
-        "ev": -0.0865,
-        "conservative_ev": -0.1259,
+        "p_win": 0.4173,
+        "p_push": 0.0918,
+        "p_loss": 0.4909,
+        "ev": -0.0858,
+        "conservative_ev": -0.1252,
         "value_score": 1,
         "break_even": 0.5074
       }
@@ -6382,7 +5870,7 @@
       "line": 41.5,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6404,7 +5892,7 @@
       "line": 41.5,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6426,16 +5914,16 @@
       "line": null,
       "odds": -160,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.5966,
+        "p_win": 0.5969,
         "p_push": 0.004,
-        "p_loss": 0.3994,
-        "ev": -0.0265,
-        "conservative_ev": -0.059,
+        "p_loss": 0.3991,
+        "ev": -0.0261,
+        "conservative_ev": -0.0586,
         "value_score": 1,
         "break_even": 0.6154
       }
@@ -6448,16 +5936,16 @@
       "line": null,
       "odds": 135,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.3994,
+        "p_win": 0.3991,
         "p_push": 0.004,
-        "p_loss": 0.5966,
-        "ev": -0.0575,
-        "conservative_ev": -0.1045,
+        "p_loss": 0.5969,
+        "ev": -0.058,
+        "conservative_ev": -0.105,
         "value_score": 1,
         "break_even": 0.4255
       }
@@ -6470,16 +5958,16 @@
       "line": -3.0,
       "odds": -103,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4598,
+        "p_win": 0.4596,
         "p_push": 0.0888,
-        "p_loss": 0.4513,
-        "ev": -0.0049,
-        "conservative_ev": -0.0443,
+        "p_loss": 0.4516,
+        "ev": -0.0055,
+        "conservative_ev": -0.0449,
         "value_score": 1,
         "break_even": 0.5074
       }
@@ -6492,16 +5980,16 @@
       "line": 3.0,
       "odds": -117,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4513,
+        "p_win": 0.4516,
         "p_push": 0.0888,
-        "p_loss": 0.4598,
-        "ev": -0.0741,
-        "conservative_ev": -0.1112,
+        "p_loss": 0.4596,
+        "ev": -0.0736,
+        "conservative_ev": -0.1106,
         "value_score": 1,
         "break_even": 0.5392
       }
@@ -6514,7 +6002,7 @@
       "line": 43.0,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6536,7 +6024,7 @@
       "line": 43.0,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6558,16 +6046,16 @@
       "line": null,
       "odds": -230,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.6507,
+        "p_win": 0.6509,
         "p_push": 0.0029,
-        "p_loss": 0.3464,
-        "ev": -0.0635,
-        "conservative_ev": -0.0922,
+        "p_loss": 0.3462,
+        "ev": -0.0632,
+        "conservative_ev": -0.0919,
         "value_score": 1,
         "break_even": 0.697
       }
@@ -6580,16 +6068,16 @@
       "line": null,
       "odds": 190,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.3464,
+        "p_win": 0.3462,
         "p_push": 0.0029,
-        "p_loss": 0.6507,
-        "ev": 0.0074,
-        "conservative_ev": -0.0506,
+        "p_loss": 0.6509,
+        "ev": 0.007,
+        "conservative_ev": -0.051,
         "value_score": 1,
         "break_even": 0.3448
       }
@@ -6602,16 +6090,16 @@
       "line": -4.0,
       "odds": -115,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4811,
+        "p_win": 0.4808,
         "p_push": 0.0312,
-        "p_loss": 0.4877,
-        "ev": -0.0694,
-        "conservative_ev": -0.1068,
+        "p_loss": 0.488,
+        "ev": -0.0699,
+        "conservative_ev": -0.1073,
         "value_score": 1,
         "break_even": 0.5349
       }
@@ -6624,16 +6112,16 @@
       "line": 4.0,
       "odds": -105,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4877,
+        "p_win": 0.488,
         "p_push": 0.0312,
-        "p_loss": 0.4811,
-        "ev": -0.0165,
-        "conservative_ev": -0.0556,
+        "p_loss": 0.4808,
+        "ev": -0.0161,
+        "conservative_ev": -0.0551,
         "value_score": 1,
         "break_even": 0.5122
       }
@@ -6646,16 +6134,16 @@
       "line": 42.0,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "total",
-        "p_win": 0.483,
-        "p_push": 0.0232,
-        "p_loss": 0.4938,
-        "ev": -0.0548,
-        "conservative_ev": -0.093,
+        "p_win": 0.4871,
+        "p_push": 0.0228,
+        "p_loss": 0.49,
+        "ev": -0.0472,
+        "conservative_ev": -0.0853,
         "value_score": 1,
         "break_even": 0.5238
       }
@@ -6668,16 +6156,16 @@
       "line": 42.0,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "total",
-        "p_win": 0.4938,
-        "p_push": 0.0232,
-        "p_loss": 0.483,
-        "ev": -0.034,
-        "conservative_ev": -0.0722,
+        "p_win": 0.49,
+        "p_push": 0.0228,
+        "p_loss": 0.4871,
+        "ev": -0.0417,
+        "conservative_ev": -0.0798,
         "value_score": 1,
         "break_even": 0.5238
       }
@@ -6690,16 +6178,16 @@
       "line": null,
       "odds": 135,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.3696,
+        "p_win": 0.3693,
         "p_push": 0.003,
-        "p_loss": 0.6274,
-        "ev": -0.1285,
-        "conservative_ev": -0.1755,
+        "p_loss": 0.6277,
+        "ev": -0.1291,
+        "conservative_ev": -0.1761,
         "value_score": 1,
         "break_even": 0.4255
       }
@@ -6712,16 +6200,16 @@
       "line": null,
       "odds": -160,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.6274,
+        "p_win": 0.6277,
         "p_push": 0.003,
-        "p_loss": 0.3696,
-        "ev": 0.0226,
-        "conservative_ev": -0.0099,
+        "p_loss": 0.3693,
+        "ev": 0.023,
+        "conservative_ev": -0.0095,
         "value_score": 1,
         "break_even": 0.6154
       }
@@ -6734,16 +6222,16 @@
       "line": 3.0,
       "odds": -115,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4169,
-        "p_push": 0.0919,
-        "p_loss": 0.4912,
-        "ev": -0.1287,
-        "conservative_ev": -0.1661,
+        "p_win": 0.4173,
+        "p_push": 0.0918,
+        "p_loss": 0.4909,
+        "ev": -0.1281,
+        "conservative_ev": -0.1655,
         "value_score": 1,
         "break_even": 0.5349
       }
@@ -6756,16 +6244,16 @@
       "line": -3.0,
       "odds": -105,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4912,
-        "p_push": 0.0919,
-        "p_loss": 0.4169,
-        "ev": 0.0509,
-        "conservative_ev": 0.0119,
+        "p_win": 0.4909,
+        "p_push": 0.0918,
+        "p_loss": 0.4173,
+        "ev": 0.0503,
+        "conservative_ev": 0.0112,
         "value_score": 3,
         "break_even": 0.5122
       }
@@ -6778,7 +6266,7 @@
       "line": 41.5,
       "odds": -105,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6800,7 +6288,7 @@
       "line": 41.5,
       "odds": -115,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6822,16 +6310,16 @@
       "line": null,
       "odds": -160,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.5836,
+        "p_win": 0.5838,
         "p_push": 0.0044,
-        "p_loss": 0.4119,
-        "ev": -0.0472,
-        "conservative_ev": -0.0797,
+        "p_loss": 0.4118,
+        "ev": -0.0469,
+        "conservative_ev": -0.0794,
         "value_score": 1,
         "break_even": 0.6154
       }
@@ -6844,16 +6332,16 @@
       "line": null,
       "odds": 135,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.4119,
+        "p_win": 0.4118,
         "p_push": 0.0044,
-        "p_loss": 0.5836,
-        "ev": -0.0275,
-        "conservative_ev": -0.0745,
+        "p_loss": 0.5838,
+        "ev": -0.0279,
+        "conservative_ev": -0.0749,
         "value_score": 1,
         "break_even": 0.4255
       }
@@ -6866,16 +6354,16 @@
       "line": -3.0,
       "odds": -105,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4457,
+        "p_win": 0.4455,
         "p_push": 0.0877,
-        "p_loss": 0.4665,
-        "ev": -0.042,
-        "conservative_ev": -0.081,
+        "p_loss": 0.4668,
+        "ev": -0.0424,
+        "conservative_ev": -0.0815,
         "value_score": 1,
         "break_even": 0.5122
       }
@@ -6888,16 +6376,16 @@
       "line": 3.0,
       "odds": -115,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4665,
+        "p_win": 0.4668,
         "p_push": 0.0877,
-        "p_loss": 0.4457,
-        "ev": -0.0401,
-        "conservative_ev": -0.0775,
+        "p_loss": 0.4455,
+        "ev": -0.0397,
+        "conservative_ev": -0.077,
         "value_score": 1,
         "break_even": 0.5349
       }
@@ -6910,7 +6398,7 @@
       "line": 51.5,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6932,7 +6420,7 @@
       "line": 51.5,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -6954,16 +6442,16 @@
       "line": null,
       "odds": 143,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.3933,
+        "p_win": 0.393,
         "p_push": 0.0037,
-        "p_loss": 0.603,
-        "ev": -0.0406,
-        "conservative_ev": -0.0892,
+        "p_loss": 0.6032,
+        "ev": -0.0412,
+        "conservative_ev": -0.0898,
         "value_score": 1,
         "break_even": 0.4115
       }
@@ -6976,16 +6464,16 @@
       "line": null,
       "odds": -168,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.603,
+        "p_win": 0.6032,
         "p_push": 0.0037,
-        "p_loss": 0.3933,
-        "ev": -0.0344,
-        "conservative_ev": -0.0663,
+        "p_loss": 0.393,
+        "ev": -0.034,
+        "conservative_ev": -0.0659,
         "value_score": 1,
         "break_even": 0.6269
       }
@@ -6998,16 +6486,16 @@
       "line": 3.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4437,
+        "p_win": 0.4441,
         "p_push": 0.0895,
-        "p_loss": 0.4668,
-        "ev": -0.0559,
-        "conservative_ev": -0.0944,
+        "p_loss": 0.4665,
+        "ev": -0.0553,
+        "conservative_ev": -0.0938,
         "value_score": 1,
         "break_even": 0.5192
       }
@@ -7020,16 +6508,16 @@
       "line": -3.0,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.4668,
+        "p_win": 0.4665,
         "p_push": 0.0895,
-        "p_loss": 0.4437,
-        "ev": -0.027,
-        "conservative_ev": -0.0648,
+        "p_loss": 0.4441,
+        "ev": -0.0276,
+        "conservative_ev": -0.0654,
         "value_score": 1,
         "break_even": 0.5283
       }
@@ -7042,16 +6530,16 @@
       "line": 47.0,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "total",
-        "p_win": 0.4698,
-        "p_push": 0.0277,
-        "p_loss": 0.5025,
-        "ev": -0.083,
-        "conservative_ev": -0.1209,
+        "p_win": 0.4693,
+        "p_push": 0.0276,
+        "p_loss": 0.503,
+        "ev": -0.084,
+        "conservative_ev": -0.1219,
         "value_score": 1,
         "break_even": 0.5283
       }
@@ -7064,16 +6552,16 @@
       "line": 47.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "total",
-        "p_win": 0.5025,
-        "p_push": 0.0277,
-        "p_loss": 0.4698,
-        "ev": -0.0046,
-        "conservative_ev": -0.0431,
+        "p_win": 0.503,
+        "p_push": 0.0276,
+        "p_loss": 0.4693,
+        "ev": -0.0035,
+        "conservative_ev": -0.0421,
         "value_score": 1,
         "break_even": 0.5192
       }
@@ -7086,16 +6574,16 @@
       "line": null,
       "odds": 172,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.3994,
+        "p_win": 0.3991,
         "p_push": 0.004,
-        "p_loss": 0.5966,
-        "ev": 0.0903,
-        "conservative_ev": 0.0359,
+        "p_loss": 0.5969,
+        "ev": 0.0896,
+        "conservative_ev": 0.0352,
         "value_score": 5,
         "break_even": 0.3676
       }
@@ -7108,16 +6596,16 @@
       "line": null,
       "odds": -205,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "moneyline",
-        "p_win": 0.5966,
+        "p_win": 0.5969,
         "p_push": 0.004,
-        "p_loss": 0.3994,
-        "ev": -0.1083,
-        "conservative_ev": -0.1381,
+        "p_loss": 0.3991,
+        "ev": -0.108,
+        "conservative_ev": -0.1377,
         "value_score": 1,
         "break_even": 0.6721
       }
@@ -7130,16 +6618,16 @@
       "line": 4.0,
       "odds": -115,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.5402,
+        "p_win": 0.5404,
         "p_push": 0.0268,
-        "p_loss": 0.433,
-        "ev": 0.0367,
-        "conservative_ev": -0.0007,
+        "p_loss": 0.4327,
+        "ev": 0.0372,
+        "conservative_ev": -0.0002,
         "value_score": 1,
         "break_even": 0.5349
       }
@@ -7152,16 +6640,16 @@
       "line": -4.0,
       "odds": -105,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
         "market": "spread",
-        "p_win": 0.433,
+        "p_win": 0.4327,
         "p_push": 0.0268,
-        "p_loss": 0.5402,
-        "ev": -0.1278,
-        "conservative_ev": -0.1668,
+        "p_loss": 0.5404,
+        "ev": -0.1283,
+        "conservative_ev": -0.1674,
         "value_score": 1,
         "break_even": 0.5122
       }
@@ -7174,7 +6662,7 @@
       "line": 55.0,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -7196,7 +6684,7 @@
       "line": 55.0,
       "odds": -110,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -7218,7 +6706,7 @@
       "line": null,
       "odds": -270,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -7240,7 +6728,7 @@
       "line": null,
       "odds": 220,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -7262,7 +6750,7 @@
       "line": -6.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -7284,7 +6772,7 @@
       "line": 6.0,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -7306,7 +6794,7 @@
       "line": 50.0,
       "odds": -112,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -7328,7 +6816,7 @@
       "line": 50.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "status": "live",
+      "status": "stale",
       "source_url": "https://the-odds-api.com/sports-odds-data/nfl-odds.html",
       "sportsbook": "Bovada",
       "model": {
@@ -7353,20 +6841,21 @@
       "line": null,
       "odds": 165,
       "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.4451,
+      "win_probability": 0.445,
       "push_probability": 0.0042,
       "break_even_probability": 0.3774,
-      "ev": 0.1838,
-      "conservative_ev": 0.1308,
+      "ev": 0.1836,
+      "conservative_ev": 0.1306,
       "win_rating": 5,
       "value_rating": 10,
       "model_version": "market-model-1.0",
       "status": "lean",
       "suggested_stake": 0.0,
       "blockers": [
-        "moneyline model has not passed the backtest gate"
+        "moneyline model has not passed the backtest gate",
+        "quote is stale"
       ],
-      "rationale": "Research lean only: moneyline model has not passed the backtest gate."
+      "rationale": "Research lean only: moneyline model has not passed the backtest gate; quote is stale."
     },
     {
       "id": "817e351ebbe4fefa5b7a",
@@ -7376,20 +6865,21 @@
       "line": 3.5,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.5854,
+      "win_probability": 0.5855,
       "push_probability": 0,
       "break_even_probability": 0.5192,
-      "ev": 0.1275,
-      "conservative_ev": 0.089,
+      "ev": 0.1276,
+      "conservative_ev": 0.0891,
       "win_rating": 6,
       "value_rating": 9,
       "model_version": "market-model-1.0",
       "status": "lean",
       "suggested_stake": 0.0,
       "blockers": [
-        "spread model has not passed the backtest gate"
+        "spread model has not passed the backtest gate",
+        "quote is stale"
       ],
-      "rationale": "Research lean only: spread model has not passed the backtest gate."
+      "rationale": "Research lean only: spread model has not passed the backtest gate; quote is stale."
     },
     {
       "id": "e401ff36f33c8a73041a",
@@ -7399,11 +6889,11 @@
       "line": null,
       "odds": 172,
       "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.3994,
+      "win_probability": 0.3991,
       "push_probability": 0.004,
       "break_even_probability": 0.3676,
-      "ev": 0.0903,
-      "conservative_ev": 0.0359,
+      "ev": 0.0896,
+      "conservative_ev": 0.0352,
       "win_rating": 4,
       "value_rating": 5,
       "model_version": "market-model-1.0",
@@ -7411,9 +6901,10 @@
       "suggested_stake": 0.0,
       "blockers": [
         "moneyline model has not passed the backtest gate",
+        "quote is stale",
         "value score below 7"
       ],
-      "rationale": "Research lean only: moneyline model has not passed the backtest gate; value score below 7."
+      "rationale": "Research lean only: moneyline model has not passed the backtest gate; quote is stale; value score below 7."
     },
     {
       "id": "b69dcd9315b4866c857f",
@@ -7435,33 +6926,10 @@
       "suggested_stake": 0.0,
       "blockers": [
         "spread model has not passed the backtest gate",
+        "quote is stale",
         "value score below 7"
       ],
-      "rationale": "Research lean only: spread model has not passed the backtest gate; value score below 7."
-    },
-    {
-      "id": "7901295890b02d281660",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Spread",
-      "selection": "Buffalo Bills",
-      "line": -3.0,
-      "odds": -108,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.501,
-      "push_probability": 0.0925,
-      "break_even_probability": 0.5192,
-      "ev": 0.0574,
-      "conservative_ev": 0.0188,
-      "win_rating": 6,
-      "value_rating": 3,
-      "model_version": "market-model-1.0",
-      "status": "lean",
-      "suggested_stake": 0.0,
-      "blockers": [
-        "spread model has not passed the backtest gate",
-        "value score below 7"
-      ],
-      "rationale": "Research lean only: spread model has not passed the backtest gate; value score below 7."
+      "rationale": "Research lean only: spread model has not passed the backtest gate; quote is stale; value score below 7."
     },
     {
       "id": "bf02caab9203376cef4a",
@@ -7471,11 +6939,11 @@
       "line": -3.0,
       "odds": -105,
       "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.4912,
-      "push_probability": 0.0919,
+      "win_probability": 0.4909,
+      "push_probability": 0.0918,
       "break_even_probability": 0.5122,
-      "ev": 0.0509,
-      "conservative_ev": 0.0119,
+      "ev": 0.0503,
+      "conservative_ev": 0.0112,
       "win_rating": 5,
       "value_rating": 3,
       "model_version": "market-model-1.0",
@@ -7483,9 +6951,10 @@
       "suggested_stake": 0.0,
       "blockers": [
         "spread model has not passed the backtest gate",
+        "quote is stale",
         "value score below 7"
       ],
-      "rationale": "Research lean only: spread model has not passed the backtest gate; value score below 7."
+      "rationale": "Research lean only: spread model has not passed the backtest gate; quote is stale; value score below 7."
     },
     {
       "id": "1aac2f06b819d9e66f9f",
@@ -7495,7 +6964,7 @@
       "line": 43.0,
       "odds": -108,
       "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.5205,
+      "win_probability": 0.5204,
       "push_probability": 0.0399,
       "break_even_probability": 0.5192,
       "ev": 0.0422,
@@ -7507,9 +6976,10 @@
       "suggested_stake": 0.0,
       "blockers": [
         "total model has not passed the backtest gate",
+        "quote is stale",
         "value score below 7"
       ],
-      "rationale": "Research lean only: total model has not passed the backtest gate; value score below 7."
+      "rationale": "Research lean only: total model has not passed the backtest gate; quote is stale; value score below 7."
     },
     {
       "id": "666b9ab513714109bbed",
@@ -7531,9 +7001,10 @@
       "suggested_stake": 0.0,
       "blockers": [
         "total model has not passed the backtest gate",
+        "quote is stale",
         "value score below 7"
       ],
-      "rationale": "Research lean only: total model has not passed the backtest gate; value score below 7."
+      "rationale": "Research lean only: total model has not passed the backtest gate; quote is stale; value score below 7."
     },
     {
       "id": "4b7e3625121cebfcda4b",
@@ -7543,11 +7014,11 @@
       "line": 4.0,
       "odds": -115,
       "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.5402,
+      "win_probability": 0.5404,
       "push_probability": 0.0268,
       "break_even_probability": 0.5349,
-      "ev": 0.0367,
-      "conservative_ev": -0.0007,
+      "ev": 0.0372,
+      "conservative_ev": -0.0002,
       "win_rating": 6,
       "value_rating": 1,
       "model_version": "market-model-1.0",
@@ -7555,10 +7026,11 @@
       "suggested_stake": 0.0,
       "blockers": [
         "spread model has not passed the backtest gate",
+        "quote is stale",
         "not positive under conservative assumptions",
         "value score below 7"
       ],
-      "rationale": "Research lean only: spread model has not passed the backtest gate; not positive under conservative assumptions; value score below 7."
+      "rationale": "Research lean only: spread model has not passed the backtest gate; quote is stale; not positive under conservative assumptions; value score below 7."
     },
     {
       "id": "4f0bcaafc843c093cbac",
@@ -7580,9 +7052,10 @@
       "suggested_stake": 0.0,
       "blockers": [
         "moneyline model has not passed the backtest gate",
+        "quote is stale",
         "value score below 7"
       ],
-      "rationale": "Research lean only: moneyline model has not passed the backtest gate; value score below 7."
+      "rationale": "Research lean only: moneyline model has not passed the backtest gate; quote is stale; value score below 7."
     },
     {
       "id": "245da24014e450f74ab9",
@@ -7604,10 +7077,11 @@
       "suggested_stake": 0.0,
       "blockers": [
         "total model has not passed the backtest gate",
+        "quote is stale",
         "not positive under conservative assumptions",
         "value score below 7"
       ],
-      "rationale": "Research lean only: total model has not passed the backtest gate; not positive under conservative assumptions; value score below 7."
+      "rationale": "Research lean only: total model has not passed the backtest gate; quote is stale; not positive under conservative assumptions; value score below 7."
     },
     {
       "id": "9a317654337b7cab207b",
@@ -7617,11 +7091,11 @@
       "line": null,
       "odds": -160,
       "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.6274,
+      "win_probability": 0.6277,
       "push_probability": 0.003,
       "break_even_probability": 0.6154,
-      "ev": 0.0226,
-      "conservative_ev": -0.0099,
+      "ev": 0.023,
+      "conservative_ev": -0.0095,
       "win_rating": 7,
       "value_rating": 1,
       "model_version": "market-model-1.0",
@@ -7629,60 +7103,11 @@
       "suggested_stake": 0.0,
       "blockers": [
         "moneyline model has not passed the backtest gate",
+        "quote is stale",
         "not positive under conservative assumptions",
         "value score below 7"
       ],
-      "rationale": "Research lean only: moneyline model has not passed the backtest gate; not positive under conservative assumptions; value score below 7."
-    },
-    {
-      "id": "a649dc0b734fa5351fb1",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Total",
-      "selection": "Over",
-      "line": 53.0,
-      "odds": -108,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.5156,
-      "push_probability": 0.0296,
-      "break_even_probability": 0.5192,
-      "ev": 0.0225,
-      "conservative_ev": -0.016,
-      "win_rating": 6,
-      "value_rating": 1,
-      "model_version": "market-model-1.0",
-      "status": "lean",
-      "suggested_stake": 0.0,
-      "blockers": [
-        "total model has not passed the backtest gate",
-        "not positive under conservative assumptions",
-        "value score below 7"
-      ],
-      "rationale": "Research lean only: total model has not passed the backtest gate; not positive under conservative assumptions; value score below 7."
-    },
-    {
-      "id": "a4f538540f518f61effb",
-      "game_id": "126f27c71e8130ef87de0d137e833d9b",
-      "category": "Moneyline",
-      "selection": "Buffalo Bills",
-      "line": null,
-      "odds": -168,
-      "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.6381,
-      "push_probability": 0.0029,
-      "break_even_probability": 0.6269,
-      "ev": 0.0208,
-      "conservative_ev": -0.0111,
-      "win_rating": 7,
-      "value_rating": 1,
-      "model_version": "market-model-1.0",
-      "status": "lean",
-      "suggested_stake": 0.0,
-      "blockers": [
-        "moneyline model has not passed the backtest gate",
-        "not positive under conservative assumptions",
-        "value score below 7"
-      ],
-      "rationale": "Research lean only: moneyline model has not passed the backtest gate; not positive under conservative assumptions; value score below 7."
+      "rationale": "Research lean only: moneyline model has not passed the backtest gate; quote is stale; not positive under conservative assumptions; value score below 7."
     },
     {
       "id": "ddc11e12a01d4d76512a",
@@ -7692,11 +7117,11 @@
       "line": null,
       "odds": 190,
       "observed_at": "2026-12-25T19:40:22Z",
-      "win_probability": 0.3464,
+      "win_probability": 0.3462,
       "push_probability": 0.0029,
       "break_even_probability": 0.3448,
-      "ev": 0.0074,
-      "conservative_ev": -0.0506,
+      "ev": 0.007,
+      "conservative_ev": -0.051,
       "win_rating": 4,
       "value_rating": 1,
       "model_version": "market-model-1.0",
@@ -7704,10 +7129,89 @@
       "suggested_stake": 0.0,
       "blockers": [
         "moneyline model has not passed the backtest gate",
+        "quote is stale",
         "not positive under conservative assumptions",
         "value score below 7"
       ],
-      "rationale": "Research lean only: moneyline model has not passed the backtest gate; not positive under conservative assumptions; value score below 7."
+      "rationale": "Research lean only: moneyline model has not passed the backtest gate; quote is stale; not positive under conservative assumptions; value score below 7."
+    },
+    {
+      "id": "869ceb18f6fe6c4fc99b",
+      "game_id": "8fd00347b6d77ce384d83cba814430d7",
+      "category": "Spread",
+      "selection": "Arizona Cardinals",
+      "line": 6.5,
+      "odds": -112,
+      "observed_at": "2026-12-25T19:40:22Z",
+      "win_probability": 0.5316,
+      "push_probability": 0,
+      "break_even_probability": 0.5283,
+      "ev": 0.0062,
+      "conservative_ev": -0.0316,
+      "win_rating": 6,
+      "value_rating": 1,
+      "model_version": "market-model-1.0",
+      "status": "lean",
+      "suggested_stake": 0.0,
+      "blockers": [
+        "spread model has not passed the backtest gate",
+        "quote is stale",
+        "not positive under conservative assumptions",
+        "value score below 7"
+      ],
+      "rationale": "Research lean only: spread model has not passed the backtest gate; quote is stale; not positive under conservative assumptions; value score below 7."
+    },
+    {
+      "id": "9a2ec0aeb65e15c91033",
+      "game_id": "ca8982dccb6c3ae01525800317287f02",
+      "category": "Moneyline",
+      "selection": "Cincinnati Bengals",
+      "line": null,
+      "odds": -410,
+      "observed_at": "2026-12-25T19:40:22Z",
+      "win_probability": 0.8057,
+      "push_probability": 0.0017,
+      "break_even_probability": 0.8039,
+      "ev": 0.004,
+      "conservative_ev": -0.0209,
+      "win_rating": 9,
+      "value_rating": 1,
+      "model_version": "market-model-1.0",
+      "status": "lean",
+      "suggested_stake": 0.0,
+      "blockers": [
+        "moneyline model has not passed the backtest gate",
+        "quote is stale",
+        "not positive under conservative assumptions",
+        "value score below 7"
+      ],
+      "rationale": "Research lean only: moneyline model has not passed the backtest gate; quote is stale; not positive under conservative assumptions; value score below 7."
+    },
+    {
+      "id": "5412d49d7fc046def93a",
+      "game_id": "0f23afce92c2f0af28973c0a7533763e",
+      "category": "Spread",
+      "selection": "Baltimore Ravens",
+      "line": -3.0,
+      "odds": -117,
+      "observed_at": "2026-12-25T19:40:22Z",
+      "win_probability": 0.4909,
+      "push_probability": 0.0918,
+      "break_even_probability": 0.5392,
+      "ev": 0.0023,
+      "conservative_ev": -0.0348,
+      "win_rating": 5,
+      "value_rating": 1,
+      "model_version": "market-model-1.0",
+      "status": "lean",
+      "suggested_stake": 0.0,
+      "blockers": [
+        "spread model has not passed the backtest gate",
+        "quote is stale",
+        "not positive under conservative assumptions",
+        "value score below 7"
+      ],
+      "rationale": "Research lean only: spread model has not passed the backtest gate; quote is stale; not positive under conservative assumptions; value score below 7."
     }
   ],
   "model": {
@@ -11761,145 +11265,12 @@
     }
   },
   "scoring_version": "nfl-scoring-1.0",
-  "alerts": [
-    {
-      "id": "line-a4f538540f518f61effb",
-      "title": "Bovada line or price changed",
-      "detail": "Buffalo Bills: None -178 \u2192 None -168",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-4dd195f3d24a57961d89",
-      "title": "Bovada line or price changed",
-      "detail": "Denver Broncos: None 153 \u2192 None 143",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-7901295890b02d281660",
-      "title": "Bovada line or price changed",
-      "detail": "Buffalo Bills: -3.0 -117 \u2192 -3.0 -108",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-3b68c2ad5abc37bc41b0",
-      "title": "Bovada line or price changed",
-      "detail": "Denver Broncos: 3.0 -103 \u2192 3.0 -112",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-a649dc0b734fa5351fb1",
-      "title": "Bovada line or price changed",
-      "detail": "Over: 52.5 -110 \u2192 53.0 -108",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-13d2d3e9d3534486a638",
-      "title": "Bovada line or price changed",
-      "detail": "Under: 52.5 -110 \u2192 53.0 -112",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-bf4acd1be5eb88d689a2",
-      "title": "Bovada line or price changed",
-      "detail": "Over: 39.0 -108 \u2192 38.0 -112",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-e1fe6e6574c967c03762",
-      "title": "Bovada line or price changed",
-      "detail": "Under: 39.0 -112 \u2192 38.0 -108",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-9a2ec0aeb65e15c91033",
-      "title": "Bovada line or price changed",
-      "detail": "Cincinnati Bengals: None -390 \u2192 None -410",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-bc32f4cee8fa2592ac53",
-      "title": "Bovada line or price changed",
-      "detail": "Indianapolis Colts: None 300 \u2192 None 315",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-d9168054a423c07eefcf",
-      "title": "Bovada line or price changed",
-      "detail": "Cincinnati Bengals: -8.0 -110 \u2192 -8.5 -108",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-6eb892eeedeba7e4b697",
-      "title": "Bovada line or price changed",
-      "detail": "Indianapolis Colts: 8.0 -110 \u2192 8.5 -112",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-25a0911f4ef67173ea51",
-      "title": "Bovada line or price changed",
-      "detail": "Over: 53.5 -108 \u2192 53.5 -110",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-5db0eb33d8030d665521",
-      "title": "Bovada line or price changed",
-      "detail": "Under: 53.5 -112 \u2192 53.5 -110",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-4af173e4893a39af3425",
-      "title": "Bovada line or price changed",
-      "detail": "Baltimore Ravens: None -180 \u2192 None -178",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-c9c6cefe2008ef323390",
-      "title": "Bovada line or price changed",
-      "detail": "Cleveland Browns: None 155 \u2192 None 153",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-5412d49d7fc046def93a",
-      "title": "Bovada line or price changed",
-      "detail": "Baltimore Ravens: -3.0 -120 \u2192 -3.0 -117",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-307b09e0231718bad451",
-      "title": "Bovada line or price changed",
-      "detail": "Cleveland Browns: 3.0 100 \u2192 3.0 -103",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-7b1a90ab73ea8ea2a3bd",
-      "title": "Bovada line or price changed",
-      "detail": "Carolina Panthers: -3.0 100 \u2192 -3.0 -103",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-6cd4287ab1de8cc78cf6",
-      "title": "Bovada line or price changed",
-      "detail": "Pittsburgh Steelers: 3.0 -120 \u2192 3.0 -117",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-430ff9abac965c70790e",
-      "title": "Bovada line or price changed",
-      "detail": "New England Patriots: 3.0 -117 \u2192 3.0 -115",
-      "at": "2026-12-25T19:40:22Z"
-    },
-    {
-      "id": "line-bf02caab9203376cef4a",
-      "title": "Bovada line or price changed",
-      "detail": "New York Jets: -3.0 -103 \u2192 -3.0 -105",
-      "at": "2026-12-25T19:40:22Z"
-    }
-  ],
+  "alerts": [],
   "sources": {
     "Bovada odds": {
-      "status": "ok",
+      "status": "stale",
       "checked_at": "2026-12-25T19:41:41Z",
-      "detail": "Bovada markets returned by The Odds API; provider coverage may omit Bovada website offers; player props were not requested in this test"
+      "detail": "Source check is overdue"
     },
     "Injuries": {
       "status": "ok",
@@ -11908,23 +11279,23 @@
     },
     "News": {
       "status": "ok",
-      "checked_at": "2026-12-25T19:41:44Z",
-      "detail": "NFL RSS headlines from ESPN, CBS Sports, NBC Sports matched to teams; player-only stories may be missed."
+      "checked_at": "2026-12-25T21:57:02Z",
+      "detail": "NFL RSS headlines from CBS Sports, NBC Sports matched to teams; player-only stories may be missed."
     },
     "Weather": {
       "status": "ok",
-      "checked_at": "2026-12-25T19:41:42Z",
-      "detail": "NWS hourly forecasts for 12 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
+      "checked_at": "2026-12-25T21:56:59Z",
+      "detail": "NWS hourly forecasts for 11 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
     },
     "Travel": {
       "status": "ok",
-      "checked_at": "2026-12-25T19:41:41Z",
+      "checked_at": "2026-12-25T21:56:58Z",
       "detail": "Rest days and approximate distances from nflverse; no verified team itinerary."
     },
     "Statistics": {
       "status": "ok",
-      "checked_at": "2026-12-25T19:41:41.174819Z",
-      "detail": "Current-season nflverse play data for 225 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties."
+      "checked_at": "2026-12-25T21:56:58.375595Z",
+      "detail": "Current-season nflverse play data for 225 completed games; 1 missing. Special-teams baseline is provisional; no automatic injury or weather penalties."
     },
     "Historical Bovada": {
       "status": "unavailable",
@@ -11933,7 +11304,7 @@
     },
     "Matchup": {
       "status": "ok",
-      "checked_at": "2026-12-25T19:41:47Z",
+      "checked_at": "2026-12-25T21:57:04Z",
       "detail": "Deterministic team matchup ratings active. Paid AI narrative agents remain disabled."
     },
     "Player props": {
@@ -11948,54 +11319,27 @@
     },
     "Scoring engine": {
       "status": "ok",
-      "checked_at": "2026-12-25T19:41:47Z",
+      "checked_at": "2026-12-25T21:57:04Z",
       "detail": "Calculated 32 team ratings; missing components are explicitly flagged."
     },
     "Probability & value": {
       "status": "ok",
-      "checked_at": "2026-12-25T19:41:47Z",
-      "detail": "Internal model market-model-1.0: 28 games, 84 markets scored. No market type has passed the backtest gate; showing research leans only."
+      "checked_at": "2026-12-25T21:57:05Z",
+      "detail": "Internal model market-model-1.0: 25 games, 78 markets scored. No market type has passed the backtest gate; showing research leans only."
     },
     "Paper predictions": {
       "status": "ok",
-      "checked_at": "2026-12-25T19:41:47.413510Z",
+      "checked_at": "2026-12-25T21:57:05.434350Z",
       "detail": "Uncalibrated point forecasts; first pregame predictions are frozen for prospective evaluation. No bets recommended."
     }
   },
   "ai_status": "Disabled pending cost approval",
-  "changed_market_count": 22,
+  "changed_market_count": 0,
   "paper_tracking": {
     "status": "paper_only_uncalibrated",
     "model_version": "paper-2026-w15-55041c3fb2",
-    "forecast_count": 28,
+    "forecast_count": 27,
     "forecasts": [
-      {
-        "game_id": "126f27c71e8130ef87de0d137e833d9b",
-        "nflverse_game_id": "2026_16_BUF_DEN",
-        "week": 16,
-        "home": "Denver Broncos",
-        "away": "Buffalo Bills",
-        "kickoff": "2026-12-25T21:30:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
-        "model_version": "paper-2026-w15-55041c3fb2",
-        "projection": {
-          "margin": 0.2081727945359706,
-          "total": 53.92148886659098,
-          "projected_home_points": 27.064830830563473,
-          "projected_away_points": 26.856658036027504,
-          "fair_home_spread": -0.2081727945359706,
-          "model_status": "provisional_unapproved"
-        },
-        "outcome_probabilities": {
-          "home": 0.4908606200711868,
-          "tie": 0.03130829759206144,
-          "away": 0.47783108233675176
-        },
-        "status": "paper_only_uncalibrated",
-        "origin": "prospective",
-        "injury_adjustments_applied": false
-      },
       {
         "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
         "nflverse_game_id": "2026_16_LA_SEA",
@@ -12003,8 +11347,8 @@
         "home": "Seattle Seahawks",
         "away": "Los Angeles Rams",
         "kickoff": "2026-12-26T01:15:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 7.162786466535683,
@@ -12030,8 +11374,8 @@
         "home": "Indianapolis Colts",
         "away": "Cincinnati Bengals",
         "kickoff": "2026-12-26T21:30:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -0.13426322076178465,
@@ -12057,8 +11401,8 @@
         "home": "Minnesota Vikings",
         "away": "Washington Commanders",
         "kickoff": "2026-12-27T01:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 6.317548656709723,
@@ -12084,8 +11428,8 @@
         "home": "New Orleans Saints",
         "away": "Arizona Cardinals",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 5.10678960436997,
@@ -12111,8 +11455,8 @@
         "home": "Atlanta Falcons",
         "away": "Tampa Bay Buccaneers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -8.401262993630038,
@@ -12138,8 +11482,8 @@
         "home": "Baltimore Ravens",
         "away": "Cleveland Browns",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -3.315898993456642,
@@ -12165,8 +11509,8 @@
         "home": "Pittsburgh Steelers",
         "away": "Carolina Panthers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -3.3228539962733192,
@@ -12192,8 +11536,8 @@
         "home": "Miami Dolphins",
         "away": "Los Angeles Chargers",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -1.8761759528891204,
@@ -12219,8 +11563,8 @@
         "home": "New York Jets",
         "away": "New England Patriots",
         "kickoff": "2026-12-27T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 1.9052975272573096,
@@ -12246,8 +11590,8 @@
         "home": "Las Vegas Raiders",
         "away": "Tennessee Titans",
         "kickoff": "2026-12-27T21:05:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -0.6740206935192345,
@@ -12273,8 +11617,8 @@
         "home": "Kansas City Chiefs",
         "away": "San Francisco 49ers",
         "kickoff": "2026-12-27T21:25:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -6.331364146965322,
@@ -12300,8 +11644,8 @@
         "home": "Dallas Cowboys",
         "away": "Jacksonville Jaguars",
         "kickoff": "2026-12-28T01:20:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -3.329749531000358,
@@ -12327,8 +11671,8 @@
         "home": "Detroit Lions",
         "away": "New York Giants",
         "kickoff": "2026-12-29T01:15:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 9.406857799977416,
@@ -12354,8 +11698,8 @@
         "home": "Cincinnati Bengals",
         "away": "Baltimore Ravens",
         "kickoff": "2027-01-01T01:15:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 2.680333644922091,
@@ -12381,21 +11725,21 @@
         "home": "Jacksonville Jaguars",
         "away": "Washington Commanders",
         "kickoff": "2027-01-02T21:30:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
-          "margin": 9.213242773676562,
-          "total": 42.623740791653255,
-          "projected_home_points": 25.91849178266491,
-          "projected_away_points": 16.705249008988346,
-          "fair_home_spread": -9.213242773676562,
+          "margin": 8.497373239900858,
+          "total": 42.15817296829159,
+          "projected_home_points": 25.327773104096224,
+          "projected_away_points": 16.830399864195364,
+          "fair_home_spread": -8.497373239900858,
           "model_status": "provisional_unapproved"
         },
         "outcome_probabilities": {
-          "home": 0.7530335990443582,
-          "tie": 0.02410824640312903,
-          "away": 0.22285815455251273
+          "home": 0.7349537970934006,
+          "tie": 0.025068366753652094,
+          "away": 0.23997783615294727
         },
         "status": "paper_only_uncalibrated",
         "origin": "prospective",
@@ -12408,8 +11752,8 @@
         "home": "Los Angeles Chargers",
         "away": "Kansas City Chiefs",
         "kickoff": "2027-01-03T01:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -14.176194464888907,
@@ -12435,8 +11779,8 @@
         "home": "Atlanta Falcons",
         "away": "New Orleans Saints",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -3.890222561661754,
@@ -12462,8 +11806,8 @@
         "home": "Miami Dolphins",
         "away": "Buffalo Bills",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -13.192304803057324,
@@ -12489,8 +11833,8 @@
         "home": "Carolina Panthers",
         "away": "Seattle Seahawks",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -2.243288949387251,
@@ -12516,8 +11860,8 @@
         "home": "Cleveland Browns",
         "away": "Indianapolis Colts",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 6.657732862281893,
@@ -12543,8 +11887,8 @@
         "home": "Dallas Cowboys",
         "away": "New York Giants",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 3.0802822570657282,
@@ -12570,8 +11914,8 @@
         "home": "Tampa Bay Buccaneers",
         "away": "Los Angeles Rams",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 0.757496922047903,
@@ -12597,8 +11941,8 @@
         "home": "New York Jets",
         "away": "Minnesota Vikings",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -1.0081413401915125,
@@ -12624,8 +11968,8 @@
         "home": "Tennessee Titans",
         "away": "Pittsburgh Steelers",
         "kickoff": "2027-01-03T18:00:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -0.7145377189361357,
@@ -12651,8 +11995,8 @@
         "home": "Arizona Cardinals",
         "away": "Las Vegas Raiders",
         "kickoff": "2027-01-03T21:05:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -0.5944965501196069,
@@ -12678,8 +12022,8 @@
         "home": "San Francisco 49ers",
         "away": "Philadelphia Eagles",
         "kickoff": "2027-01-03T21:05:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": 19.812631431960178,
@@ -12705,8 +12049,8 @@
         "home": "New England Patriots",
         "away": "Denver Broncos",
         "kickoff": "2027-01-04T01:20:00Z",
-        "forecast_as_of": "2026-12-25T19:41:47.413510Z",
-        "statistics_as_of": "2026-12-25T19:41:41.174819Z",
+        "forecast_as_of": "2026-12-25T21:57:05.434350Z",
+        "statistics_as_of": "2026-12-25T21:56:58.375595Z",
         "model_version": "paper-2026-w15-55041c3fb2",
         "projection": {
           "margin": -1.3816895743924298,
@@ -12736,17 +12080,17 @@
     },
     "evaluation": {
       "prospective_predictions": 177,
-      "settled_predictions": 146,
-      "mean_three_outcome_brier": 0.4516245375117517,
-      "margin_mae": 10.028265065075596,
-      "total_mae": 11.45746714612313,
+      "settled_predictions": 147,
+      "mean_three_outcome_brier": 0.4498838026761167,
+      "margin_mae": 9.989107912706022,
+      "total_mae": 11.41940604989905,
       "calibration_status": "pending_separate_market_validation"
     },
     "detail": "Uncalibrated point forecasts; first pregame predictions are frozen for prospective evaluation. No bets recommended."
   },
   "prediction_results": {
     "season": 2026,
-    "updated_at": "2026-12-25T19:41:47.413510Z",
+    "updated_at": "2026-12-25T21:57:05.434350Z",
     "basis": "first_saved_pregame_forecast",
     "records": [
       {
@@ -13490,7 +12834,7 @@
         "predicted_side": "away",
         "predicted_winner": "Buffalo Bills",
         "winner_probability": 0.5832575450395341,
-        "status": "upcoming",
+        "status": "awaiting_final",
         "winner_result": "pending",
         "final_home_score": null,
         "final_away_score": null,
@@ -13515,14 +12859,14 @@
         "predicted_side": "home",
         "predicted_winner": "Chicago Bears",
         "winner_probability": 0.6742453431455251,
-        "status": "awaiting_final",
-        "winner_result": "pending",
-        "final_home_score": null,
-        "final_away_score": null,
-        "actual_total": null,
-        "margin_error": null,
-        "total_error": null,
-        "settled_at": null
+        "status": "final",
+        "winner_result": "win",
+        "final_home_score": 21,
+        "final_away_score": 19,
+        "actual_total": 40,
+        "margin_error": -4.272163666747982,
+        "total_error": -5.862486001183299,
+        "settled_at": "2026-12-25T21:57:05.434350Z"
       },
       {
         "id": "2026_16_HOU_PHI",
@@ -17177,13 +16521,13 @@
     ],
     "summary": {
       "tracked": 177,
-      "final": 146,
-      "wins": 90,
+      "final": 147,
+      "wins": 91,
       "losses": 55,
       "ties": 1,
-      "winner_accuracy": 0.6206896551724138,
-      "margin_mae": 10.028265065075596,
-      "total_mae": 11.45746714612313
+      "winner_accuracy": 0.6232876712328768,
+      "margin_mae": 9.989107912706022,
+      "total_mae": 11.41940604989905
     }
   }
 }
