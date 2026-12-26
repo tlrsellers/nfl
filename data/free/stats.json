@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-26T02:51:52.886809Z",
-  "checked_at": "2026-12-26T02:51:52.886809Z",
+  "as_of": "2026-12-26T09:52:20.703612Z",
+  "checked_at": "2026-12-26T09:52:20.703612Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -1947,7 +1947,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_16_LA_SEA"
+      ]
     },
     {
       "team": "Los Angeles Chargers",
@@ -3201,7 +3203,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 1,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_16_LA_SEA"
+      ]
     },
     {
       "team": "San Francisco 49ers",
@@ -3889,7 +3893,8 @@
   ],
   "missing_game_ids": [
     "2026_16_BUF_DEN",
-    "2026_16_GB_CHI"
+    "2026_16_GB_CHI",
+    "2026_16_LA_SEA"
   ],
   "metric_method": {
     "version": "nflverse-pbp-1",
@@ -3902,7 +3907,7 @@
     "return_coverage": "Team-perspective EPA per punt/kickoff opportunity; provisional combined return/coverage metric",
     "opponent_adjusted": false
   },
-  "coverage_note": "Current-season nflverse play data for 225 completed games; 2 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
+  "coverage_note": "Current-season nflverse play data for 225 completed games; 3 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
     "ca8982dccb6c3ae01525800317287f02": {
       "neutral_site": false,
