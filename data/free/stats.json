@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-25T21:56:58.375595Z",
-  "checked_at": "2026-12-25T21:56:58.375595Z",
+  "as_of": "2026-12-26T02:18:53.414661Z",
+  "checked_at": "2026-12-26T02:18:53.414661Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -457,7 +457,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 0,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_16_BUF_DEN"
+      ]
     },
     {
       "team": "Carolina Panthers",
@@ -1143,7 +1145,9 @@
         "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
       ],
       "field_goal_unrated_attempts": 1,
-      "missing_game_ids": []
+      "missing_game_ids": [
+        "2026_16_BUF_DEN"
+      ]
     },
     {
       "team": "Detroit Lions",
@@ -3884,6 +3888,7 @@
     "2026_16_HOU_PHI"
   ],
   "missing_game_ids": [
+    "2026_16_BUF_DEN",
     "2026_16_GB_CHI"
   ],
   "metric_method": {
@@ -3897,12 +3902,8 @@
     "return_coverage": "Team-perspective EPA per punt/kickoff opportunity; provisional combined return/coverage metric",
     "opponent_adjusted": false
   },
-  "coverage_note": "Current-season nflverse play data for 225 completed games; 1 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
+  "coverage_note": "Current-season nflverse play data for 225 completed games; 2 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
-    "f1af9705dbd2bbe4f1555f080ad06ba2": {
-      "neutral_site": false,
-      "rest_days_difference": 1.0
-    },
     "ca8982dccb6c3ae01525800317287f02": {
       "neutral_site": false,
       "rest_days_difference": 0.0
@@ -3958,15 +3959,13 @@
     "c96a3e9e40569b4ed5a546dff131c61d": {
       "neutral_site": false,
       "rest_days_difference": -1.0
+    },
+    "67d842cb73300ef923959105698b63bb": {
+      "neutral_site": false,
+      "rest_days_difference": 0.0
     }
   },
   "findings": [
-    {
-      "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-      "title": "Current-season scores: Los Angeles Rams 14 games, 23.3 points for and 19.1 allowed per game; Seattle Seahawks 14 games, 24.2 points for and 16.6 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
     {
       "game_id": "ca8982dccb6c3ae01525800317287f02",
       "title": "Current-season scores: Cincinnati Bengals 14 games, 26.9 points for and 22.6 allowed per game; Indianapolis Colts 14 games, 20.1 points for and 25.1 allowed per game",
@@ -4048,6 +4047,12 @@
     {
       "game_id": "c96a3e9e40569b4ed5a546dff131c61d",
       "title": "Current-season scores: Washington Commanders 14 games, 22.0 points for and 23.4 allowed per game; Jacksonville Jaguars 14 games, 26.9 points for and 16.6 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "67d842cb73300ef923959105698b63bb",
+      "title": "Current-season scores: Kansas City Chiefs 14 games, 24.1 points for and 17.1 allowed per game; Los Angeles Chargers 14 games, 18.0 points for and 26.4 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
