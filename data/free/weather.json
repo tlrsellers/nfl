@@ -1,12 +1,6 @@
 {
-  "checked_at": "2026-12-27T00:42:18Z",
+  "checked_at": "2026-12-27T02:24:06Z",
   "findings": [
-    {
-      "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
-      "title": "U.S. Bank Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
     {
       "game_id": "8fd00347b6d77ce384d83cba814430d7",
       "title": "Caesars Superdome: enclosed roof listed in schedule; outdoor forecast not applied",
@@ -60,6 +54,12 @@
       "title": "Kickoff forecast near Paycor Stadium: 42°F, wind 1 mph S, precipitation 7%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/ILN/35,38/forecast/hourly"
+    },
+    {
+      "game_id": "67d842cb73300ef923959105698b63bb",
+      "title": "SoFi Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
   ],
   "coverage_note": "NWS hourly forecasts for 10 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
