@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "as_of": "2026-12-26T20:50:53.339406Z",
-  "checked_at": "2026-12-26T20:50:53.339406Z",
+  "as_of": "2026-12-27T00:42:17.866247Z",
+  "checked_at": "2026-12-27T00:42:17.866247Z",
   "teams": [
     {
       "team": "Arizona Cardinals",
@@ -3896,10 +3896,6 @@
   },
   "coverage_note": "Current-season nflverse play data for 228 completed games; 0 missing. Special-teams baseline is provisional; no automatic injury or weather penalties.",
   "scoring_context": {
-    "ca8982dccb6c3ae01525800317287f02": {
-      "neutral_site": false,
-      "rest_days_difference": 0.0
-    },
     "cf5cefa5556bcd0156bd394171ef6c8e": {
       "neutral_site": false,
       "rest_days_difference": 0.0
@@ -3987,15 +3983,21 @@
     "d0ffa5ed13cbd7610f9176041464404a": {
       "neutral_site": false,
       "rest_days_difference": 0.0
+    },
+    "08abdb683fcb6d77f66baed136f47283": {
+      "neutral_site": false,
+      "rest_days_difference": 0.0
+    },
+    "e7820b1226edbb1ef1fddce6b20f963d": {
+      "neutral_site": false,
+      "rest_days_difference": -3.0
+    },
+    "12089441cea51add4694cdde98b4a5b7": {
+      "neutral_site": false,
+      "rest_days_difference": 3.0
     }
   },
   "findings": [
-    {
-      "game_id": "ca8982dccb6c3ae01525800317287f02",
-      "title": "Current-season scores: Cincinnati Bengals 14 games, 26.9 points for and 22.6 allowed per game; Indianapolis Colts 14 games, 20.1 points for and 25.1 allowed per game",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
     {
       "game_id": "cf5cefa5556bcd0156bd394171ef6c8e",
       "title": "Current-season scores: Washington Commanders 14 games, 22.0 points for and 23.4 allowed per game; Minnesota Vikings 14 games, 19.9 points for and 16.3 allowed per game",
@@ -4125,6 +4127,24 @@
     {
       "game_id": "d0ffa5ed13cbd7610f9176041464404a",
       "title": "Current-season scores: Pittsburgh Steelers 14 games, 19.7 points for and 18.3 allowed per game; Tennessee Titans 14 games, 20.6 points for and 28.0 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "08abdb683fcb6d77f66baed136f47283",
+      "title": "Current-season scores: Las Vegas Raiders 14 games, 24.2 points for and 29.4 allowed per game; Arizona Cardinals 14 games, 18.6 points for and 30.2 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "e7820b1226edbb1ef1fddce6b20f963d",
+      "title": "Current-season scores: Philadelphia Eagles 15 games, 18.3 points for and 25.5 allowed per game; San Francisco 49ers 14 games, 30.5 points for and 19.9 allowed per game",
+      "publisher": "nflverse schedule",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    },
+    {
+      "game_id": "12089441cea51add4694cdde98b4a5b7",
+      "title": "Current-season scores: Detroit Lions 14 games, 28.6 points for and 22.8 allowed per game; Chicago Bears 15 games, 27.1 points for and 21.1 allowed per game",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
