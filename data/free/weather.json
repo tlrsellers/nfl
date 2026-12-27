@@ -1,36 +1,6 @@
 {
-  "checked_at": "2026-12-27T14:30:38Z",
+  "checked_at": "2026-12-27T18:47:09Z",
   "findings": [
-    {
-      "game_id": "8fd00347b6d77ce384d83cba814430d7",
-      "title": "Caesars Superdome: enclosed roof listed in schedule; outdoor forecast not applied",
-      "publisher": "nflverse schedule",
-      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
-    },
-    {
-      "game_id": "0f23afce92c2f0af28973c0a7533763e",
-      "title": "Kickoff forecast near M&T Bank Stadium: 45°F, wind 3 mph E, precipitation 5%",
-      "publisher": "National Weather Service",
-      "url": "https://api.weather.gov/gridpoints/LWX/109,90/forecast/hourly"
-    },
-    {
-      "game_id": "74cb0e112d069cdbda1671ae85531f43",
-      "title": "Kickoff forecast near Acrisure Stadium: 42°F, wind 5 mph SE, precipitation 0%",
-      "publisher": "National Weather Service",
-      "url": "https://api.weather.gov/gridpoints/PBZ/77,66/forecast/hourly"
-    },
-    {
-      "game_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-      "title": "Kickoff forecast near Hard Rock Stadium: 78°F, wind 2 mph SE, precipitation 9%",
-      "publisher": "National Weather Service",
-      "url": "https://api.weather.gov/gridpoints/MFL/107,58/forecast/hourly"
-    },
-    {
-      "game_id": "669a7b568c2a64f9a136dadb0eda1da8",
-      "title": "Kickoff forecast near MetLife Stadium: 47°F, wind 2 mph S, precipitation 2%",
-      "publisher": "National Weather Service",
-      "url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly"
-    },
     {
       "game_id": "29425f5c68826d615277cf9be2b82e00",
       "title": "Allegiant Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
@@ -50,8 +20,8 @@
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
-      "title": "Kickoff forecast near Paycor Stadium: 40°F, wind 1 mph S, precipitation 9%",
+      "game_id": "nflverse-2026_17_BAL_CIN",
+      "title": "Kickoff forecast near Paycor Stadium: 40°F, wind 0 mph , precipitation 16%",
       "publisher": "National Weather Service",
       "url": "https://api.weather.gov/gridpoints/ILN/35,38/forecast/hourly"
     },
@@ -62,11 +32,11 @@
       "url": "https://api.weather.gov/gridpoints/JAX/66,64/forecast/hourly"
     },
     {
-      "game_id": "67d842cb73300ef923959105698b63bb",
+      "game_id": "nflverse-2026_17_KC_LAC",
       "title": "SoFi Stadium: enclosed roof listed in schedule; outdoor forecast not applied",
       "publisher": "nflverse schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     }
   ],
-  "coverage_note": "NWS hourly forecasts for 11 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
+  "coverage_note": "NWS hourly forecasts for 6 matched venues; 0 forecast requests failed. Neutral and unknown roofs excluded."
 }
